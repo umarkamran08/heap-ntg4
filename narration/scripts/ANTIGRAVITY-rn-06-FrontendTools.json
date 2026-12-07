@@ -1,0 +1,46 @@
+{
+ "clip": "ANTIGRAVITY-rn-06-FrontendTools",
+ "segments": [
+  {
+   "at": "doc",
+   "text": "Alright, frontend tools page, Google Antigravity on React Native, and umm, there's a crash here I want to show."
+  },
+  {
+   "at": "evidence",
+   "text": "It lists the libraries the chat needs, but no versions, so you just get whatever's newest."
+  },
+  {
+   "at": "ide",
+   "text": "So this is my app, the task list and the tool are copied from the page."
+  },
+  {
+   "at": "demo",
+   "text": "Ok, let's fire it up."
+  },
+  {
+   "at": "action#2",
+   "text": "I'm asking it to show only the open tasks."
+  },
+  {
+   "at": "sent",
+   "text": "Hmm, give it a second."
+  },
+  {
+   "at": "result",
+   "text": "And there it goes, a red error box instead of the reply, something in the worklets library."
+  },
+  {
+   "at": "+",
+   "text": "Uh, and it's the same on the other pages using this chat, markdown, prebuilt components, tool rendering and a few more."
+  },
+  {
+   "at": "notepad",
+   "text": "So basically, installing the packages the page names gives you today's versions, and with those every reply crashes, while the older set works fine."
+  },
+  {
+   "at": "+",
+   "text": "That's what's going on here, could someone take a look?"
+  }
+ ],
+ "page": "frontend-tools"
+}
