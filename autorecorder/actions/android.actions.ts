@@ -448,16 +448,18 @@ export async function runAndroidChat(page: Page, config: PageRecordConfig, root:
       }
       const now = JSON.stringify(texts(nodesNow));
       if (now !== last) { last = now; stableSince = Date.now(); }
-      // v2 (AUTORECORDER §2c): once a reply is on screen it only has to stay still ~3.5 s, and polling goes on
-      // while the `result` line plays (a late crash still counts), stopping ~3 s before the line ends.
+      // v2 (AUTORECORDER §2c): once a reply is on screen it only has to stay still ~3.5 s, and the poll stops
+      // while ~9 s of the `result` lines are left at the latest: the banner check, reveal, final dump and logcat
+      // below (~8-11 s on CI) then run under the voice. The final dump still catches a late crash.
       else if (isFlowV2() && replySeenAt) {
-        if (Date.now() - stableSince >= V2_TIMING.rnSettleMs && voiceHoldMs('result') < 3000) break;
+        if (Date.now() - stableSince >= V2_TIMING.rnSettleMs || voiceHoldMs('result') < 9000) break;
       }
       // Settle: visible text stops changing for settleMs (after a reply: until streaming ends), or the timeout.
       else if (Date.now() - stableSince >= settleMs) break;
     }
     // HARNESS (recorder): the Fast Refresh banner can come back while the reply streams; dismiss it and make sure
     // the reply is fully on screen (dismissFastRefreshBanner, revealReply).
+    if (isFlowV2() && replySeenAt) console.log(`   ⏱️ v2: poll ended ${((Date.now() - replySeenAt) / 1000).toFixed(1)}s after the reply, result voice left ${(voiceHoldMs('result') / 1000).toFixed(1)}s`);
     if (sentAt) { await dismissFastRefreshBanner(page, 'after the reply'); await revealReply(afterSend, cfg.prompt); }
     // VOICE §4: no reply seen before the screen settled or the timeout ran out: the `result` line is judged here.
     if (sentMarkAt && !resultMarked) { await voiceGate('result'); mark('result'); }
@@ -498,6 +500,7 @@ export async function runAndroidChat(page: Page, config: PageRecordConfig, root:
       }
     }
     // The demo stays up until the `result` line (and its `+` lines) ended, then the take goes on.
+    if (isFlowV2()) console.log(`   ⏱️ v2: post-reply checks done, result voice left ${(voiceHoldMs('result') / 1000).toFixed(1)}s`);
     // v2: only the line's hold, no fixed minimum.
     await sleep(isFlowV2() ? voiceHoldMs('result') : Math.max(1500, voiceHoldMs('result')));
     return finalTexts;
