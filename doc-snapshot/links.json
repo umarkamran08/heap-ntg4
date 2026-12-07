@@ -95,6 +95,7 @@
   "/react-native/google-antigravity/inspector": [
    "/react-native/google-antigravity/AG-UI-Streams",
    "/react-native/google-antigravity/agent-config",
+   "/react-native/google-antigravity/agentic-protocols/ag-ui",
    "/react-native/google-antigravity/backend/copilot-runtime",
    "/react-native/google-antigravity/backend/runtime-endpoints",
    "/react-native/google-antigravity/frontend-tools",
