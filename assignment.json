@@ -5,13 +5,13 @@
  "repo": "Antigravity-ReactNative",
  "docBase": "https://docs.copilotkit.ai/react-native/google-antigravity/",
  "versions": {
-  "@copilotkit/react-native": "1.89.0",
-  "@copilotkit/runtime": "1.89.0",
+  "@copilotkit/react-native": "1.91.0",
+  "@copilotkit/runtime": "1.91.0",
   "react-native": "0.88.1",
   "zod": "3.25.76",
   "ag-ui-antigravity": "0.2.1",
   "google-antigravity": "0.1.24",
-  "google-genai": "3.6.1"
+  "google-genai": "3.7.0"
  },
  "testedContext": {
   "os": "Microsoft Windows 11 Pro",
@@ -113,8 +113,8 @@
     {
      "text": null,
      "clip": "ANTIGRAVITY-rn-01-Quickstart",
-     "loom": "https://www.loom.com/share/136d09ca93b645fda0e0e5951894fdcf",
-     "filmed": "2026-12-04",
+     "loom": "https://www.loom.com/share/200c708c338c4ee58f7c950a955082cc",
+     "filmed": "2026-12-07",
      "narration": "narration/scripts/ANTIGRAVITY-rn-01-Quickstart.json"
     }
    ],
@@ -164,7 +164,8 @@
      "text": "Issue (same as Frontend Tools)",
      "clip": "ANTIGRAVITY-rn-06-FrontendTools",
      "loom": null,
-     "narration": "narration/scripts/ANTIGRAVITY-rn-06-FrontendTools.json"
+     "narration": "narration/scripts/ANTIGRAVITY-rn-06-FrontendTools.json",
+     "shared": true
     }
    ],
    "finding": {
@@ -174,7 +175,7 @@
     "evidence": [
      {
       "text": "needs @gorhom/bottom-sheet, react-native-gesture-handler, react-native-reanimated, and react-native-streamdown",
-      "caption": "Peers listed with no versions (FINDINGS.md #17)"
+      "caption": "Peers listed with no versions: today that installs CopilotKit 1.91.0 and every reply crashes; the same reanimated/worklets peers work on 1.89 (FINDINGS.md #17)"
      }
     ],
     "note": [
@@ -182,7 +183,7 @@
      "installed today that is copilotkit 1.91, reanimated 4.8 and worklets 0.14",
      "every reply crashes with a red box, worklets tried to synchronously call a remote function on the remend processor runtime",
      "same app with the streamdown bundle mode setup works on the older lockfile, copilotkit 1.89",
-     "so following the page today the prebuilt chat crashes and the page pins nothing to avoid it"
+     "following the page today installs copilotkit 1.91.0 and every reply crashes, the same reanimated and worklets peers work on 1.89"
     ]
    }
   },
@@ -215,7 +216,8 @@
      "text": "Issue (same as Frontend Tools)",
      "clip": "ANTIGRAVITY-rn-06-FrontendTools",
      "loom": null,
-     "narration": "narration/scripts/ANTIGRAVITY-rn-06-FrontendTools.json"
+     "narration": "narration/scripts/ANTIGRAVITY-rn-06-FrontendTools.json",
+     "shared": true
     }
    ],
    "finding": {
@@ -225,7 +227,7 @@
     "evidence": [
      {
       "text": "needs @gorhom/bottom-sheet, react-native-gesture-handler, react-native-reanimated, and react-native-streamdown",
-      "caption": "Peers listed with no versions (FINDINGS.md #17)"
+      "caption": "Peers listed with no versions: today that installs CopilotKit 1.91.0 and every reply crashes; the same reanimated/worklets peers work on 1.89 (FINDINGS.md #17)"
      }
     ],
     "note": [
@@ -233,7 +235,7 @@
      "installed today that is copilotkit 1.91, reanimated 4.8 and worklets 0.14",
      "every reply crashes with a red box, worklets tried to synchronously call a remote function on the remend processor runtime",
      "same app with the streamdown bundle mode setup works on the older lockfile, copilotkit 1.89",
-     "so following the page today the prebuilt chat crashes and the page pins nothing to avoid it"
+     "following the page today installs copilotkit 1.91.0 and every reply crashes, the same reanimated and worklets peers work on 1.89"
     ]
    }
   },
@@ -259,8 +261,8 @@
     {
      "text": null,
      "clip": "ANTIGRAVITY-rn-04-HeadlessUi",
-     "loom": "https://www.loom.com/share/fa55c328faad424ab6eed95fe421cb4e",
-     "filmed": "2026-12-03"
+     "loom": "https://www.loom.com/share/5bd2393cf4b041c09c5c459fc864fb2f",
+     "filmed": "2026-12-07"
     }
    ]
   },
@@ -288,8 +290,8 @@
     {
      "text": null,
      "clip": "ANTIGRAVITY-rn-05-MultimodalAttachments",
-     "loom": "https://www.loom.com/share/7982c8840c73454abe5aec3d4fa5c89d",
-     "filmed": "2026-12-03"
+     "loom": "https://www.loom.com/share/192931dc9bec48f0bfe6c1b52b3a07d2",
+     "filmed": "2026-12-07"
     }
    ]
   },
@@ -322,7 +324,8 @@
      "text": "Issue",
      "clip": "ANTIGRAVITY-rn-06-FrontendTools",
      "loom": null,
-     "narration": "narration/scripts/ANTIGRAVITY-rn-06-FrontendTools.json"
+     "narration": "narration/scripts/ANTIGRAVITY-rn-06-FrontendTools.json",
+     "shared": true
     }
    ],
    "finding": {
@@ -330,7 +333,7 @@
     "evidence": [
      {
       "text": "needs @gorhom/bottom-sheet, react-native-gesture-handler, react-native-reanimated, and react-native-streamdown",
-      "caption": "Peers listed with no versions (FINDINGS.md #17)"
+      "caption": "Peers listed with no versions: today that installs CopilotKit 1.91.0 and every reply crashes; the same reanimated/worklets peers work on 1.89 (FINDINGS.md #17)"
      }
     ],
     "note": [
@@ -338,7 +341,7 @@
      "installed today that is copilotkit 1.91, reanimated 4.8 and worklets 0.14",
      "every reply crashes with a red box, worklets tried to synchronously call a remote function on the remend processor runtime",
      "same app with the streamdown bundle mode setup works on the older lockfile, copilotkit 1.89",
-     "so following the page today the prebuilt chat crashes and the page pins nothing to avoid it"
+     "following the page today installs copilotkit 1.91.0 and every reply crashes, the same reanimated and worklets peers work on 1.89"
     ]
    }
   },
@@ -392,7 +395,8 @@
      "text": "Issue (same as Frontend Tools)",
      "clip": "ANTIGRAVITY-rn-06-FrontendTools",
      "loom": null,
-     "narration": "narration/scripts/ANTIGRAVITY-rn-06-FrontendTools.json"
+     "narration": "narration/scripts/ANTIGRAVITY-rn-06-FrontendTools.json",
+     "shared": true
     }
    ],
    "finding": {
@@ -402,7 +406,7 @@
     "evidence": [
      {
       "text": "needs @gorhom/bottom-sheet, react-native-gesture-handler, react-native-reanimated, and react-native-streamdown",
-      "caption": "Peers listed with no versions (FINDINGS.md #17)"
+      "caption": "Peers listed with no versions: today that installs CopilotKit 1.91.0 and every reply crashes; the same reanimated/worklets peers work on 1.89 (FINDINGS.md #17)"
      }
     ],
     "note": [
@@ -410,7 +414,7 @@
      "installed today that is copilotkit 1.91, reanimated 4.8 and worklets 0.14",
      "every reply crashes with a red box, worklets tried to synchronously call a remote function on the remend processor runtime",
      "same app with the streamdown bundle mode setup works on the older lockfile, copilotkit 1.89",
-     "so following the page today the prebuilt chat crashes and the page pins nothing to avoid it"
+     "following the page today installs copilotkit 1.91.0 and every reply crashes, the same reanimated and worklets peers work on 1.89"
     ]
    }
   },
@@ -442,7 +446,8 @@
      "text": "Issue (same as Frontend Tools)",
      "clip": "ANTIGRAVITY-rn-06-FrontendTools",
      "loom": null,
-     "narration": "narration/scripts/ANTIGRAVITY-rn-06-FrontendTools.json"
+     "narration": "narration/scripts/ANTIGRAVITY-rn-06-FrontendTools.json",
+     "shared": true
     }
    ],
    "finding": {
@@ -452,7 +457,7 @@
     "evidence": [
      {
       "text": "needs @gorhom/bottom-sheet, react-native-gesture-handler, react-native-reanimated, and react-native-streamdown",
-      "caption": "Peers listed with no versions (FINDINGS.md #17)"
+      "caption": "Peers listed with no versions: today that installs CopilotKit 1.91.0 and every reply crashes; the same reanimated/worklets peers work on 1.89 (FINDINGS.md #17)"
      }
     ],
     "note": [
@@ -460,7 +465,7 @@
      "installed today that is copilotkit 1.91, reanimated 4.8 and worklets 0.14",
      "every reply crashes with a red box, worklets tried to synchronously call a remote function on the remend processor runtime",
      "same app with the streamdown bundle mode setup works on the older lockfile, copilotkit 1.89",
-     "so following the page today the prebuilt chat crashes and the page pins nothing to avoid it"
+     "following the page today installs copilotkit 1.91.0 and every reply crashes, the same reanimated and worklets peers work on 1.89"
     ]
    }
   },
@@ -486,8 +491,8 @@
     {
      "text": null,
      "clip": "ANTIGRAVITY-rn-10-SharedState",
-     "loom": "https://www.loom.com/share/9c0c3a44fe524704a76703715bf98c80",
-     "filmed": "2026-12-03"
+     "loom": "https://www.loom.com/share/5dc79bdf1580494e91d370ac937f02bd",
+     "filmed": "2026-12-07"
     }
    ]
   },
@@ -519,7 +524,8 @@
      "text": "Issue (same as Frontend Tools)",
      "clip": "ANTIGRAVITY-rn-06-FrontendTools",
      "loom": null,
-     "narration": "narration/scripts/ANTIGRAVITY-rn-06-FrontendTools.json"
+     "narration": "narration/scripts/ANTIGRAVITY-rn-06-FrontendTools.json",
+     "shared": true
     }
    ],
    "finding": {
@@ -529,7 +535,7 @@
     "evidence": [
      {
       "text": "needs @gorhom/bottom-sheet, react-native-gesture-handler, react-native-reanimated, and react-native-streamdown",
-      "caption": "Peers listed with no versions (FINDINGS.md #17)"
+      "caption": "Peers listed with no versions: today that installs CopilotKit 1.91.0 and every reply crashes; the same reanimated/worklets peers work on 1.89 (FINDINGS.md #17)"
      }
     ],
     "note": [
@@ -537,7 +543,7 @@
      "installed today that is copilotkit 1.91, reanimated 4.8 and worklets 0.14",
      "every reply crashes with a red box, worklets tried to synchronously call a remote function on the remend processor runtime",
      "same app with the streamdown bundle mode setup works on the older lockfile, copilotkit 1.89",
-     "so following the page today the prebuilt chat crashes and the page pins nothing to avoid it"
+     "following the page today installs copilotkit 1.91.0 and every reply crashes, the same reanimated and worklets peers work on 1.89"
     ]
    }
   },
@@ -563,8 +569,8 @@
     {
      "text": null,
      "clip": "ANTIGRAVITY-rn-12-AgentReadOnlyContext",
-     "loom": "https://www.loom.com/share/d2fe0e39bf5c4c0b9df32459497b71bc",
-     "filmed": "2026-12-03"
+     "loom": "https://www.loom.com/share/fa32c75eae5745198b049773d58cc025",
+     "filmed": "2026-12-07"
     }
    ]
   },
@@ -594,8 +600,8 @@
     {
      "text": null,
      "clip": "ANTIGRAVITY-rn-13-HitlOverview",
-     "loom": "https://www.loom.com/share/380fbc82e2cb495ebd7e2c654aee6425",
-     "filmed": "2026-12-04",
+     "loom": "https://www.loom.com/share/ca439cd29a80431bad163e62a48d7c77",
+     "filmed": "2026-12-07",
      "narration": "narration/scripts/ANTIGRAVITY-rn-13-HitlOverview.json"
     }
    ],
@@ -662,8 +668,8 @@
     {
      "text": null,
      "clip": "ANTIGRAVITY-rn-15-HeadlessInterrupts",
-     "loom": "https://www.loom.com/share/22e156a388f8493896e823c441c0cf62",
-     "filmed": "2026-12-03"
+     "loom": "https://www.loom.com/share/ad1a26a4cd4248f1a411fec7ed30832f",
+     "filmed": "2026-12-07"
     }
    ]
   },
@@ -695,7 +701,8 @@
      "text": "Issue (same as Frontend Tools)",
      "clip": "ANTIGRAVITY-rn-06-FrontendTools",
      "loom": null,
-     "narration": "narration/scripts/ANTIGRAVITY-rn-06-FrontendTools.json"
+     "narration": "narration/scripts/ANTIGRAVITY-rn-06-FrontendTools.json",
+     "shared": true
     }
    ],
    "finding": {
@@ -705,7 +712,7 @@
     "evidence": [
      {
       "text": "needs @gorhom/bottom-sheet, react-native-gesture-handler, react-native-reanimated, and react-native-streamdown",
-      "caption": "Peers listed with no versions (FINDINGS.md #17)"
+      "caption": "Peers listed with no versions: today that installs CopilotKit 1.91.0 and every reply crashes; the same reanimated/worklets peers work on 1.89 (FINDINGS.md #17)"
      }
     ],
     "note": [
@@ -713,7 +720,7 @@
      "installed today that is copilotkit 1.91, reanimated 4.8 and worklets 0.14",
      "every reply crashes with a red box, worklets tried to synchronously call a remote function on the remend processor runtime",
      "same app with the streamdown bundle mode setup works on the older lockfile, copilotkit 1.89",
-     "so following the page today the prebuilt chat crashes and the page pins nothing to avoid it"
+     "following the page today installs copilotkit 1.91.0 and every reply crashes, the same reanimated and worklets peers work on 1.89"
     ]
    }
   },
@@ -766,8 +773,8 @@
     {
      "text": null,
      "clip": "ANTIGRAVITY-rn-18-SubAgents",
-     "loom": "https://www.loom.com/share/83c4ff7c879b4a07830dec7135d528b1",
-     "filmed": "2026-12-04",
+     "loom": "https://www.loom.com/share/69889ebc0726457da524aa19add9a76d",
+     "filmed": "2026-12-07",
      "narration": "narration/scripts/ANTIGRAVITY-rn-18-SubAgents.json"
     }
    ],

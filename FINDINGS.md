@@ -2,7 +2,7 @@
 
 Open doc defects on the React Native section of the Google Antigravity docs (Android emulator; iOS not testable on Windows).
 
-Stack: @copilotkit/react-native 1.89.0, @copilotkit/runtime 1.89.0, react-native 0.88.1, zod 3.25.76, react-native-get-random-values 2.1.0, react-native-streamdown 0.3.0, react-native-worklets 0.13.1, react-native-reanimated 4.7.2, expo-file-system 58.0.14 · ag-ui-antigravity 0.2.1, google-antigravity 0.1.24, google-genai 3.6.1 (backend/uv.lock, 2026-11-23) · Node 26.7.0, npm 11 · Windows 11 Pro, Android emulator API 36 x86_64 · docs https://docs.copilotkit.ai/react-native/google-antigravity, snapshot 2026-11-18
+Stack: @copilotkit/react-native 1.91.0, @copilotkit/runtime 1.91.0 (npm latest, CI 2026-12-07), react-native 0.88.1, zod 3.25.76, react-native-get-random-values 2.1.0, react-native-streamdown 0.3.0, react-native-worklets 0.14.1, react-native-reanimated 4.8.1, expo-file-system 58.0.16 · ag-ui-antigravity 0.2.1, google-antigravity 0.1.24, google-genai 3.7.0 (backend/uv.lock, 2026-12-07) · Node 26.7.0, npm 11 · Windows 11 Pro, Android emulator API 36 x86_64 · docs https://docs.copilotkit.ai/react-native/google-antigravity, snapshot 2026-11-18
 
 ### [React Native (Quickstart)](https://docs.copilotkit.ai/react-native/google-antigravity)
 
@@ -84,10 +84,10 @@ Stack: @copilotkit/react-native 1.89.0, @copilotkit/runtime 1.89.0, react-native
 **#14 The delegation log frontend is React web code only, and the server needs an uninstalled package.**
 - **Doc:** "On the frontend, the delegation log is a reactive render of the `delegations` slot." (no snippet follows); install step `pip install ag-ui-antigravity google-antigravity`.
 - **Result:** the reader has to write the whole React Native UI; the agent module imports `httpx`, which the install step never names (same as the web page). With a harness log (`useAgent` + `agent.state.delegations`) and `httpx` added, 3 delegations complete (research, writing, critique).
-- Minor: text refers to "The LangGraph excerpt above" and "the Built-in Agent example", neither on the page.
+- Minor: text refers to "the Built-in Agent example", which is not on the page.
 
 ### Dead links (several pages)
 
 **Minor notes**
-- #15 Sub-agents, Shared State, Render agent state in your app and Agent Read-Only Context link `/react-native/google-antigravity/shared-state/streaming`, a 404 (drift 2026-12-02).
-- #16 Generative UI links `/react-native/google-antigravity/generative-ui/state-rendering`, a 404 (drift 2026-12-02).
+- #15 Sub-agents, Shared State, Render agent state in your app and Agent Read-Only Context link `/react-native/google-antigravity/shared-state/streaming`, which redirects to Shared State (target page gone; drift 2026-12-02, re-checked 2026-12-07). Level 4.
+- #16 Generative UI links `/react-native/google-antigravity/generative-ui/state-rendering`, which redirects back to Generative UI itself (target page gone; drift 2026-12-02, re-checked 2026-12-07). Level 4.
