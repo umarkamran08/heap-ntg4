@@ -7,27 +7,39 @@
   },
   {
    "at": "evidence",
-   "text": "It lists the libraries the chat needs, but no versions, so you just get whatever's newest."
+   "text": "So this is the line that tells you what the chat needs. You install those, and today that pulls in the newest CopilotKit, which is, uh, where it breaks."
   },
   {
    "at": "ide",
-   "text": "So this is my app, the task list and the tool are copied from the page."
+   "text": "Ok so here's my app, the task list and the tool are copied straight from the page."
+  },
+  {
+   "at": "+",
+   "text": "Nothing extra added by me, and umm, these are the versions it installed today."
   },
   {
    "at": "demo",
-   "text": "Ok, let's fire it up."
+   "text": "Alright, let's fire it up."
+  },
+  {
+   "at": "action",
+   "text": "So the app's open on the frontend tools screen, the task list from the doc up top, and umm, the chat under it, which is where it goes wrong."
   },
   {
    "at": "action#2",
-   "text": "I'm asking it to show only the open tasks."
+   "text": "I'm asking it to show only the open tasks, so, uh, the agent should call the frontend tool from the page."
   },
   {
    "at": "sent",
-   "text": "Hmm, give it a second."
+   "text": "Ok, it's thinking."
+  },
+  {
+   "at": "waiting",
+   "text": "Hmm, taking a sec."
   },
   {
    "at": "result",
-   "text": "And there it goes, a red error box instead of the reply, something in the worklets library."
+   "text": "And yeah, there it goes, a red error box instead of the reply, something in the worklets library."
   },
   {
    "at": "+",
@@ -35,7 +47,7 @@
   },
   {
    "at": "notepad",
-   "text": "So basically, installing the packages the page names gives you today's versions, and with those every reply crashes, while the older set works fine."
+   "text": "So basically, following the page today gets you the newest CopilotKit, and with it every reply crashes, while the same reanimated and worklets setup works fine on the older CopilotKit."
   },
   {
    "at": "+",

@@ -1,0 +1,9 @@
+{
+ "text": "So basically, following the page today gets you the newest CopilotKit, and with it every reply crashes, while the same reanimated and worklets setup works fine on the older CopilotKit.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 13.839,
+ "file": "af9179b69106131ebbf3638fdd8428d9.mp3",
+ "clip": "ANTIGRAVITY-rn-06-FrontendTools",
+ "at": "notepad"
+}

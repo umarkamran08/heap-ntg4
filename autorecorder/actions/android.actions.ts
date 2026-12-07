@@ -16,6 +16,7 @@ import { type ActionContext, type PageActionHandler, type PageRecordConfig } fro
 import { humanClick, humanGlide, sleep } from '../core/overlays/cursor';
 import { checkpoint, logAction, mark } from '../core/timeline';
 import { voiceGate, voiceHoldMs } from '../core/voice';
+import { beforeNotepad, isFlowV2, V2_TIMING } from '../core/finding-flow';
 import { registerDocEvidence } from '../core/doc-evidence';
 import { loadFindings } from '../core/findings';
 import { closeNotepad, openNotepad, typeInNotepad } from '../core/overlays/notepad';
@@ -433,7 +434,8 @@ export async function runAndroidChat(page: Page, config: PageRecordConfig, root:
     while (Date.now() - t0 < timeoutMs) {
       // VOICE §4: one `waiting` mark ~8 s after the send, only while no reply has been seen. The gate can wait for
       // the `sent` line; the screen is checked again after it so `waiting` never plays over a visible reply.
-      if (sentMarkAt && !replySeenAt && !waitingMarked && Date.now() - sentMarkAt >= 8000) {
+      // v2 (AUTORECORDER §2c): ~7 s instead of 8 s, so the line covers more of the wait.
+      if (sentMarkAt && !replySeenAt && !waitingMarked && Date.now() - sentMarkAt >= (isFlowV2() ? V2_TIMING.waitingAfterMs : 8000)) {
         waitingMarked = true;
         await voiceGate('waiting');
         nodesNow = dump().nodes;
@@ -446,6 +448,11 @@ export async function runAndroidChat(page: Page, config: PageRecordConfig, root:
       }
       const now = JSON.stringify(texts(nodesNow));
       if (now !== last) { last = now; stableSince = Date.now(); }
+      // v2 (AUTORECORDER §2c): once a reply is on screen it only has to stay still ~3.5 s, and polling goes on
+      // while the `result` line plays (a late crash still counts), stopping ~3 s before the line ends.
+      else if (isFlowV2() && replySeenAt) {
+        if (Date.now() - stableSince >= V2_TIMING.rnSettleMs && voiceHoldMs('result') < 3000) break;
+      }
       // Settle: visible text stops changing for settleMs (after a reply: until streaming ends), or the timeout.
       else if (Date.now() - stableSince >= settleMs) break;
     }
@@ -491,16 +498,34 @@ export async function runAndroidChat(page: Page, config: PageRecordConfig, root:
       }
     }
     // The demo stays up until the `result` line (and its `+` lines) ended, then the take goes on.
-    await sleep(Math.max(1500, voiceHoldMs('result')));
+    // v2: only the line's hold, no fixed minimum.
+    await sleep(isFlowV2() ? voiceHoldMs('result') : Math.max(1500, voiceHoldMs('result')));
     return finalTexts;
   });
 }
 
 const TYPING = { charDelayMs: 34, jitter: 0.65, thinkChance: 0.05 };
 
+/**
+ * Sample-only override (2026-12-07, owner approval of the findings edit pending): an audit of finding #17
+ * found the 1.89 lockfile that works has the SAME reanimated 4.8.1 / worklets 0.14.1 as the crashing install,
+ * so the cause is CopilotKit 1.89 -> 1.91, not unpinned peers. The v2 sample take uses the corrected note;
+ * assignment.json keeps the old one until the owner approves. Remove this once the finding is updated.
+ */
+const SAMPLE_NOTE: Record<string, string> = {
+  'frontend-tools': [
+    'page says the chat from components needs bottom sheet, gesture handler, reanimated and streamdown',
+    'following the page today installs copilotkit 1.91',
+    'every agent reply crashes with a red box, worklets remend processor error',
+    'same reanimated and worklets peers work fine on copilotkit 1.89',
+    'so its copilotkit 1.91 that breaks the prebuilt chat, page as written gets u the crash',
+  ].join('\n'),
+};
+
 /** The Notepad note, with timeline marks (the doc highlight runs in the doc step, via core/doc-evidence). */
 async function writeFindingNote(page: Page, note: string | undefined, fileName: string): Promise<void> {
   if (!note) return;
+  await beforeNotepad(page); // v2 only: a server's error terminal, after `result` and before the note
   await voiceGate('notepad');
   mark('notepad');
   await openNotepad(page, fileName);
@@ -514,7 +539,7 @@ export const runAndroidStandard: PageActionHandler = async (page, config, root, 
     await runAndroidChat(page, config, root, ctx);
   } finally {
     if (FINDING_NOTES[config.id] && !KNOWN_ISSUE.has(config.id)) {
-      await writeFindingNote(page, FINDING_NOTES[config.id], `finding-${config.id}.txt`);
+      await writeFindingNote(page, SAMPLE_NOTE[config.id] ?? FINDING_NOTES[config.id], `finding-${config.id}.txt`);
     }
   }
 };

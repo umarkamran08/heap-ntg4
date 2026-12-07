@@ -118,6 +118,14 @@ export const PAGES = definePages([
       { filePath: 'MyCopilotApp/pages/frontend-tools/runtime.ts', startLine: 1, endLine: 14 },
       { filePath: 'MyCopilotApp/pages/frontend-tools/src/TaskScreen.tsx', startLine: 1, endLine: 26 },
     ],
+    // Owner trial (2026-12-07): the opt-in v2 finding flow (AUTORECORDER §2c) on this page only.
+    findingFlow: 'v2',
+    // Sample-only (2026-12-07): same text as finding #17's evidence, caption corrected by the audit (the cause is
+    // CopilotKit 1.89 -> 1.91, the peers are the same in both); assignment.json keeps the old caption until approved.
+    findingEvidence: [{
+      text: 'needs @gorhom/bottom-sheet, react-native-gesture-handler, react-native-reanimated, and react-native-streamdown',
+      caption: 'The install line the reader follows: today it brings CopilotKit 1.91, whose chat crashes every reply (#17)',
+    }],
     // Overridden per take by tools/probe-prompts.json when it has this page.
     prompt: "Say hello in one short sentence",
   },
