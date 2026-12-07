@@ -1,0 +1,9 @@
+{
+ "text": "Normally the agent would answer right after the tap, something like, ok, booked for Tuesday at nine.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 6.641,
+ "file": "3b98c61c5014e3f60673bda3f51f0bea.mp3",
+ "clip": "ANTIGRAVITY-rn-13-HitlOverview",
+ "at": "+"
+}

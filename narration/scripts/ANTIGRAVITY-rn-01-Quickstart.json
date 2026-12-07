@@ -11,7 +11,7 @@
   },
   {
    "at": "+",
-   "text": "Yeah, so keep that one in mind."
+   "text": "Yeah, so keep that one in mind, umm, because that's the only agent the whole quickstart ever sets up."
   },
   {
    "at": "ide",
@@ -23,7 +23,7 @@
   },
   {
    "at": "+",
-   "text": "So nothing in here talks to Antigravity at all."
+   "text": "So nothing in here talks to Antigravity at all, it's, uh, just the OpenAI model from the page."
   },
   {
    "at": "versions",
@@ -52,6 +52,10 @@
   {
    "at": "result",
    "text": "And yeah, it answers, but that's the built in OpenAI agent, not Antigravity."
+  },
+  {
+   "at": "+",
+   "text": "So the chat itself works fine, umm, it's just not the agent this page is supposed to be about."
   },
   {
    "at": "notepad",
