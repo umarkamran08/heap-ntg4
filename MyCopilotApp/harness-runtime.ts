@@ -7,17 +7,26 @@ import { createServer } from "node:http";
 import { createCopilotNodeListener } from "@copilotkit/runtime/v2/node";
 import { RUNTIMES } from "./pages/runtimes";
 
+// Each page gets both transports the provider can pick: multi-route (GET /info, POST /agent/:id/run, ...)
+// and single-route (one POST to the base path with a { method, params, body } envelope). The provider's
+// default "auto" transport falls back to single-route when its GET /info fails, and a multi-route-only
+// listener then rejects every request ("single-route request envelope ... matched no route", hitl 2026-12-06).
 const listeners = Object.fromEntries(
   Object.entries(RUNTIMES).map(([id, runtime]) => [
     id,
-    createCopilotNodeListener({ runtime, basePath: `/api/${id}/copilotkit`, cors: true }),
+    {
+      multi: createCopilotNodeListener({ runtime, basePath: `/api/${id}/copilotkit`, cors: true }),
+      single: createCopilotNodeListener({ runtime, basePath: `/api/${id}/copilotkit`, cors: true, mode: "single-route" }),
+    },
   ]),
 );
 
 const port = Number(process.env.PORT ?? 8153);
 createServer((req, res) => {
-  const id = req.url?.match(/^\/api\/([\w-]+)\/copilotkit/)?.[1];
-  const l = id ? listeners[id] : undefined;
+  const m = req.url?.match(/^\/api\/([\w-]+)\/copilotkit(\/[^?]*)?\/?(\?.*)?$/);
+  const l = m ? listeners[m[1]] : undefined;
   if (!l) { res.writeHead(404).end(`HARNESS: no runtime for ${req.url}`); return; }
-  return l(req, res);
+  // A POST to the bare base path is a single-route envelope; everything else is multi-route.
+  const bare = !m![2] || m![2] === "/";
+  return (req.method === "POST" && bare ? l.single : l.multi)(req, res);
 }).listen(port, () => console.log(`harness runtimes on :${port}: ${Object.keys(listeners).join(", ") || "(none)"}`));
