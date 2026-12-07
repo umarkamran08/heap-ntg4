@@ -175,15 +175,14 @@
     "evidence": [
      {
       "text": "needs @gorhom/bottom-sheet, react-native-gesture-handler, react-native-reanimated, and react-native-streamdown",
-      "caption": "Peers listed with no versions: today that installs CopilotKit 1.91.0 and every reply crashes; the same reanimated/worklets peers work on 1.89 (FINDINGS.md #17)"
+      "caption": "Install line the reader follows: today it installs CopilotKit 1.91.0 and every reply crashes; the same reanimated/worklets peers work on 1.89 (FINDINGS.md #17)"
      }
     ],
     "note": [
-     "page says the chat from components needs bottom sheet, gesture handler, reanimated and streamdown, no versions given",
-     "installed today that is copilotkit 1.91, reanimated 4.8 and worklets 0.14",
-     "every reply crashes with a red box, worklets tried to synchronously call a remote function on the remend processor runtime",
-     "same app with the streamdown bundle mode setup works on the older lockfile, copilotkit 1.89",
-     "following the page today installs copilotkit 1.91.0 and every reply crashes, the same reanimated and worklets peers work on 1.89"
+     "page says the chat from components needs bottom sheet, gesture handler, reanimated and streamdown",
+     "following the page today installs copilotkit@1.91.0 and every agent reply crashes with a red box, worklets remend processor error",
+     "the same reanimated and worklets peers work fine on copilotkit@1.89",
+     "so its the copilotkit@1.91 update that breaks the prebuilt chat, page as written gets u the crash"
     ]
    }
   },
@@ -227,15 +226,14 @@
     "evidence": [
      {
       "text": "needs @gorhom/bottom-sheet, react-native-gesture-handler, react-native-reanimated, and react-native-streamdown",
-      "caption": "Peers listed with no versions: today that installs CopilotKit 1.91.0 and every reply crashes; the same reanimated/worklets peers work on 1.89 (FINDINGS.md #17)"
+      "caption": "Install line the reader follows: today it installs CopilotKit 1.91.0 and every reply crashes; the same reanimated/worklets peers work on 1.89 (FINDINGS.md #17)"
      }
     ],
     "note": [
-     "page says the chat from components needs bottom sheet, gesture handler, reanimated and streamdown, no versions given",
-     "installed today that is copilotkit 1.91, reanimated 4.8 and worklets 0.14",
-     "every reply crashes with a red box, worklets tried to synchronously call a remote function on the remend processor runtime",
-     "same app with the streamdown bundle mode setup works on the older lockfile, copilotkit 1.89",
-     "following the page today installs copilotkit 1.91.0 and every reply crashes, the same reanimated and worklets peers work on 1.89"
+     "page says the chat from components needs bottom sheet, gesture handler, reanimated and streamdown",
+     "following the page today installs copilotkit@1.91.0 and every agent reply crashes with a red box, worklets remend processor error",
+     "the same reanimated and worklets peers work fine on copilotkit@1.89",
+     "so its the copilotkit@1.91 update that breaks the prebuilt chat, page as written gets u the crash"
     ]
    }
   },
@@ -405,15 +403,14 @@
     "evidence": [
      {
       "text": "needs @gorhom/bottom-sheet, react-native-gesture-handler, react-native-reanimated, and react-native-streamdown",
-      "caption": "Peers listed with no versions: today that installs CopilotKit 1.91.0 and every reply crashes; the same reanimated/worklets peers work on 1.89 (FINDINGS.md #17)"
+      "caption": "Install line the reader follows: today it installs CopilotKit 1.91.0 and every reply crashes; the same reanimated/worklets peers work on 1.89 (FINDINGS.md #17)"
      }
     ],
     "note": [
-     "page says the chat from components needs bottom sheet, gesture handler, reanimated and streamdown, no versions given",
-     "installed today that is copilotkit 1.91, reanimated 4.8 and worklets 0.14",
-     "every reply crashes with a red box, worklets tried to synchronously call a remote function on the remend processor runtime",
-     "same app with the streamdown bundle mode setup works on the older lockfile, copilotkit 1.89",
-     "following the page today installs copilotkit 1.91.0 and every reply crashes, the same reanimated and worklets peers work on 1.89"
+     "page says the chat from components needs bottom sheet, gesture handler, reanimated and streamdown",
+     "following the page today installs copilotkit@1.91.0 and every agent reply crashes with a red box, worklets remend processor error",
+     "the same reanimated and worklets peers work fine on copilotkit@1.89",
+     "so its the copilotkit@1.91 update that breaks the prebuilt chat, page as written gets u the crash"
     ]
    }
   },
@@ -456,15 +453,14 @@
     "evidence": [
      {
       "text": "needs @gorhom/bottom-sheet, react-native-gesture-handler, react-native-reanimated, and react-native-streamdown",
-      "caption": "Peers listed with no versions: today that installs CopilotKit 1.91.0 and every reply crashes; the same reanimated/worklets peers work on 1.89 (FINDINGS.md #17)"
+      "caption": "Install line the reader follows: today it installs CopilotKit 1.91.0 and every reply crashes; the same reanimated/worklets peers work on 1.89 (FINDINGS.md #17)"
      }
     ],
     "note": [
-     "page says the chat from components needs bottom sheet, gesture handler, reanimated and streamdown, no versions given",
-     "installed today that is copilotkit 1.91, reanimated 4.8 and worklets 0.14",
-     "every reply crashes with a red box, worklets tried to synchronously call a remote function on the remend processor runtime",
-     "same app with the streamdown bundle mode setup works on the older lockfile, copilotkit 1.89",
-     "following the page today installs copilotkit 1.91.0 and every reply crashes, the same reanimated and worklets peers work on 1.89"
+     "page says the chat from components needs bottom sheet, gesture handler, reanimated and streamdown",
+     "following the page today installs copilotkit@1.91.0 and every agent reply crashes with a red box, worklets remend processor error",
+     "the same reanimated and worklets peers work fine on copilotkit@1.89",
+     "so its the copilotkit@1.91 update that breaks the prebuilt chat, page as written gets u the crash"
     ]
    }
   },
@@ -534,15 +530,14 @@
     "evidence": [
      {
       "text": "needs @gorhom/bottom-sheet, react-native-gesture-handler, react-native-reanimated, and react-native-streamdown",
-      "caption": "Peers listed with no versions: today that installs CopilotKit 1.91.0 and every reply crashes; the same reanimated/worklets peers work on 1.89 (FINDINGS.md #17)"
+      "caption": "Install line the reader follows: today it installs CopilotKit 1.91.0 and every reply crashes; the same reanimated/worklets peers work on 1.89 (FINDINGS.md #17)"
      }
     ],
     "note": [
-     "page says the chat from components needs bottom sheet, gesture handler, reanimated and streamdown, no versions given",
-     "installed today that is copilotkit 1.91, reanimated 4.8 and worklets 0.14",
-     "every reply crashes with a red box, worklets tried to synchronously call a remote function on the remend processor runtime",
-     "same app with the streamdown bundle mode setup works on the older lockfile, copilotkit 1.89",
-     "following the page today installs copilotkit 1.91.0 and every reply crashes, the same reanimated and worklets peers work on 1.89"
+     "page says the chat from components needs bottom sheet, gesture handler, reanimated and streamdown",
+     "following the page today installs copilotkit@1.91.0 and every agent reply crashes with a red box, worklets remend processor error",
+     "the same reanimated and worklets peers work fine on copilotkit@1.89",
+     "so its the copilotkit@1.91 update that breaks the prebuilt chat, page as written gets u the crash"
     ]
    }
   },
@@ -711,15 +706,14 @@
     "evidence": [
      {
       "text": "needs @gorhom/bottom-sheet, react-native-gesture-handler, react-native-reanimated, and react-native-streamdown",
-      "caption": "Peers listed with no versions: today that installs CopilotKit 1.91.0 and every reply crashes; the same reanimated/worklets peers work on 1.89 (FINDINGS.md #17)"
+      "caption": "Install line the reader follows: today it installs CopilotKit 1.91.0 and every reply crashes; the same reanimated/worklets peers work on 1.89 (FINDINGS.md #17)"
      }
     ],
     "note": [
-     "page says the chat from components needs bottom sheet, gesture handler, reanimated and streamdown, no versions given",
-     "installed today that is copilotkit 1.91, reanimated 4.8 and worklets 0.14",
-     "every reply crashes with a red box, worklets tried to synchronously call a remote function on the remend processor runtime",
-     "same app with the streamdown bundle mode setup works on the older lockfile, copilotkit 1.89",
-     "following the page today installs copilotkit 1.91.0 and every reply crashes, the same reanimated and worklets peers work on 1.89"
+     "page says the chat from components needs bottom sheet, gesture handler, reanimated and streamdown",
+     "following the page today installs copilotkit@1.91.0 and every agent reply crashes with a red box, worklets remend processor error",
+     "the same reanimated and worklets peers work fine on copilotkit@1.89",
+     "so its the copilotkit@1.91 update that breaks the prebuilt chat, page as written gets u the crash"
     ]
    }
   },
