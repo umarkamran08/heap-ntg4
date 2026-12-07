@@ -27,4 +27,10 @@ What each `drift.mjs --sync` took into the snapshot (newest first).
 
 ## 2026-11-29 (inspector)
 
+## 2026-12-07 (webmcp, human-in-the-loop/governed-actions, shared-state/agent-readonly)
+
+- shared-state/agent-readonly: LOW prose (+1 / -1)
+- human-in-the-loop/governed-actions: LOW prose (+1 / -1)
+- webmcp: HIGH code, structure (+104 / -27)
+
 - inspector: LOW prose (+1 / -1)

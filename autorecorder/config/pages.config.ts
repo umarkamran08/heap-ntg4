@@ -301,6 +301,7 @@ export const PAGES = definePages([
     extraTabs: [
       { filePath: 'MyCopilotApp/pages/webmcp/runtime.ts', startLine: 1, endLine: 13 },
       { filePath: 'MyCopilotApp/pages/webmcp/webmcp.ts', startLine: 1, endLine: 26 },
+      { filePath: 'MyCopilotApp/pages/webmcp/DeleteOrder.tsx', startLine: 1, endLine: 20 },
     ],
     // Overridden per take by tools/probe-prompts.json when it has this page.
     prompt: "Say hello in one short sentence",

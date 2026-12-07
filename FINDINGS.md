@@ -40,7 +40,7 @@ Stack: @copilotkit/react-native 1.89.0, @copilotkit/runtime 1.89.0, react-native
 ### [WebMCP](https://docs.copilotkit.ai/react-native/google-antigravity/webmcp)
 
 **Build-only**
-- #8 The snippet calls `searchOrders(status)`, never defined (TS2304). The page itself says WebMCP is a no-op on React Native.
+- #8 The snippets call `searchOrders(status)` and `deleteOrder(orderId)`, never defined (TS2304); the `DeleteOrder.tsx` snippet (added 2026-12-07) imports the web package `@copilotkit/react-core/v2`. The page itself says WebMCP is a no-op on React Native.
 
 ### [Multimodal Attachments](https://docs.copilotkit.ai/react-native/google-antigravity/multimodal-attachments)
 
