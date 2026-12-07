@@ -3,43 +3,83 @@
  "segments": [
   {
    "at": "doc",
-   "text": "This is the human in the loop page, Google Antigravity on React Native, and it doesn't work right."
+   "text": "So this is the human in the loop page, Google Antigravity on React Native, and umm, it doesn't work the way it says."
   },
   {
    "at": "evidence",
-   "text": "It says tap a slot and the agent confirms the time you picked."
+   "text": "So right here it says, tap a slot, and the agent confirms the time you picked. That's the bit that, uh, never happens."
+  },
+  {
+   "at": "+",
+   "text": "Yeah, so keep that one in mind."
   },
   {
    "at": "ide",
-   "text": "My project, with the page's code."
+   "text": "Ok so here's my project, the app and the meeting approval hook are from the page."
   },
   {
    "at": "added",
-   "text": "The runtime file isn't on the page, so I added one."
+   "text": "And this runtime file isn't on the page at all, so, umm, I added one from the quickstart."
+  },
+  {
+   "at": "+",
+   "text": "And there's the meeting approval card, same as the doc."
+  },
+  {
+   "at": "versions",
+   "text": "And these are the versions it installed today."
   },
   {
    "at": "demo",
-   "text": "Ok, let's start the app."
+   "text": "Alright, let's start the app."
+  },
+  {
+   "at": "action",
+   "text": "So the app's open on the human in the loop screen, uh, just the chat, the slot card should show up in there."
   },
   {
    "at": "action#2",
-   "text": "I'm asking it to book a meeting."
+   "text": "I'm asking it to book a meeting with Alex, so the agent should pause and ask me to pick a time."
   },
   {
    "at": "sent",
    "text": "Ok, umm, let's see."
   },
   {
-   "at": "result",
-   "text": "The slot card comes up, but picking a time doesn't do anything, it just stays open."
+   "at": "waiting",
+   "text": "Hmm, taking a sec."
   },
   {
-   "at": "notepad",
-   "text": "So picking a slot should send the answer back and get a confirmation, but nothing goes back to the agent and the run stays paused."
+   "at": "result",
+   "text": "Ok, the slot card comes up fine, Tuesday nine, Wednesday two, or none of these work."
   },
   {
    "at": "+",
-   "text": "So yeah, please check it."
+   "text": "So now I'll tap one of the slots, and, uh, the agent should come back and confirm the time."
+  },
+  {
+   "at": "+",
+   "text": "And, hmm, nothing. No done line, no reply, the card just stays open."
+  },
+  {
+   "at": "+",
+   "text": "I'll give it a bit longer, just to be sure it's not, umm, just slow."
+  },
+  {
+   "at": "+",
+   "text": "Yeah, still nothing. The tap doesn't send anything back, so the agent never hears which slot I picked."
+  },
+  {
+   "at": "+",
+   "text": "And the run just sits there, paused, waiting for an answer that never comes."
+  },
+  {
+   "at": "notepad",
+   "text": "So basically, picking a slot should send the answer back and get a confirmation, but nothing goes back to the agent and the run stays paused."
+  },
+  {
+   "at": "+",
+   "text": "That's what I found here, could someone take a look, thanks."
   }
  ],
  "page": "hitl"

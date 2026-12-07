@@ -33,6 +33,8 @@ export const PAGES = definePages([
       { filePath: 'MyCopilotApp/server.ts', startLine: 1, endLine: 26 },
       { filePath: 'MyCopilotApp/index.js', startLine: 1, endLine: 10 },
     ],
+    // v2 rollout (2026-12-07): the v2 finding flow (AUTORECORDER §2c).
+    findingFlow: 'v2',
     // Overridden per take by tools/probe-prompts.json when it has this page.
     prompt: "Say hello in one short sentence",
   },
@@ -235,6 +237,8 @@ export const PAGES = definePages([
       { filePath: 'MyCopilotApp/pages/hitl/runtime.ts', startLine: 1, endLine: 13 },
       { filePath: 'MyCopilotApp/pages/hitl/src/MeetingApproval.tsx', startLine: 1, endLine: 44 },
     ],
+    // v2 rollout (2026-12-07): the v2 finding flow (AUTORECORDER §2c).
+    findingFlow: 'v2',
     // Overridden per take by tools/probe-prompts.json when it has this page.
     prompt: "Say hello in one short sentence",
   },

@@ -3,39 +3,63 @@
  "segments": [
   {
    "at": "doc",
-   "text": "So this is the React Native quickstart for Google Antigravity, and there's an issue I want to report."
+   "text": "So this is the React Native quickstart for Google Antigravity, and umm, there's an issue on it I want to report."
   },
   {
    "at": "evidence",
-   "text": "The runtime here only registers a built in OpenAI agent."
-  },
-  {
-   "at": "ide",
-   "text": "Here's the app, uh, the page's code copied in."
-  },
-  {
-   "at": "demo",
-   "text": "Ok, let's launch it."
-  },
-  {
-   "at": "action#2",
-   "text": "I'm asking it to say hello."
-  },
-  {
-   "at": "sent",
-   "text": "Alright, waiting on a reply."
-  },
-  {
-   "at": "result",
-   "text": "It answers, but that's the OpenAI agent, not Antigravity."
-  },
-  {
-   "at": "notepad",
-   "text": "So the quickstart should get you chatting with an Antigravity agent, but it never shows how to serve one or connect it."
+   "text": "So this is the runtime the page gives you, and it only registers a built in OpenAI agent, uh, there's no Antigravity agent anywhere in it."
   },
   {
    "at": "+",
-   "text": "Could you have a look, thanks."
+   "text": "Yeah, so keep that one in mind."
+  },
+  {
+   "at": "ide",
+   "text": "Ok so here's my app, the app file and the chat screen are copied straight from the page."
+  },
+  {
+   "at": "+",
+   "text": "And umm, the server file is the page's runtime, with that same OpenAI model, plus the index file from the page."
+  },
+  {
+   "at": "+",
+   "text": "So nothing in here talks to Antigravity at all."
+  },
+  {
+   "at": "versions",
+   "text": "And these are the versions it installed today."
+  },
+  {
+   "at": "demo",
+   "text": "Alright, let's launch it."
+  },
+  {
+   "at": "action",
+   "text": "So the app's open on the quickstart screen, uh, just the chat from the page, nothing else on it."
+  },
+  {
+   "at": "action#2",
+   "text": "I'm asking it to say hello, so, umm, an Antigravity agent should answer."
+  },
+  {
+   "at": "sent",
+   "text": "Ok, waiting on a reply."
+  },
+  {
+   "at": "waiting",
+   "text": "Hmm, taking a sec."
+  },
+  {
+   "at": "result",
+   "text": "And yeah, it answers, but that's the built in OpenAI agent, not Antigravity."
+  },
+  {
+   "at": "notepad",
+   "text": "So basically, the quickstart should get you chatting with an Antigravity agent, but it never shows how to serve one or hook it into the runtime, so I had to guess the backend."
+  },
+  {
+   "at": "+",
+   "text": "That's what's going on here, could you have a look, thanks."
   }
  ],
  "page": "quickstart"
