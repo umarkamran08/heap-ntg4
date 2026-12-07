@@ -10,12 +10,20 @@
    "text": "So this is the line that tells you what the chat needs. You install those, and today that pulls in the newest CopilotKit, which is, uh, where it breaks."
   },
   {
+   "at": "+",
+   "text": "Yeah, so, umm, keep that one in mind."
+  },
+  {
    "at": "ide",
    "text": "Ok so here's my app, the task list and the tool are copied straight from the page."
   },
   {
    "at": "+",
-   "text": "Nothing extra added by me, and umm, these are the versions it installed today."
+   "text": "Nothing extra added by me, umm, there's the runtime file and the task screen too, same as the doc."
+  },
+  {
+   "at": "versions",
+   "text": "And these are the versions it installed today."
   },
   {
    "at": "demo",
