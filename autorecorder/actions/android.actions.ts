@@ -514,14 +514,15 @@ const TYPING = { charDelayMs: 34, jitter: 0.65, thinkChance: 0.05 };
  * found the 1.89 lockfile that works has the SAME reanimated 4.8.1 / worklets 0.14.1 as the crashing install,
  * so the cause is CopilotKit 1.89 -> 1.91, not unpinned peers. The v2 sample take uses the corrected note;
  * assignment.json keeps the old one until the owner approves. Remove this once the finding is updated.
+ * Versions are written pkg@x.y: humanizeNote shortens a bare "1.91" to "1" (take 2 read "copilotkit 1" twice).
  */
 const SAMPLE_NOTE: Record<string, string> = {
   'frontend-tools': [
     'page says the chat from components needs bottom sheet, gesture handler, reanimated and streamdown',
-    'following the page today installs copilotkit 1.91',
+    'following the page today installs copilotkit@1.91',
     'every agent reply crashes with a red box, worklets remend processor error',
-    'same reanimated and worklets peers work fine on copilotkit 1.89',
-    'so its copilotkit 1.91 that breaks the prebuilt chat, page as written gets u the crash',
+    'same reanimated and worklets peers work fine on copilotkit@1.89',
+    'so its copilotkit@1.91 that breaks the prebuilt chat, page as written gets u the crash',
   ].join('\n'),
 };
 
