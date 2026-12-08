@@ -324,6 +324,7 @@ export const PAGES = definePages([
     extraTabs: [
       { filePath: 'MyCopilotApp/pages/subagents/runtime.ts', startLine: 1, endLine: 12 },
     ],
+    findingFlow: 'v2',
     // Overridden per take by tools/probe-prompts.json when it has this page.
     prompt: "Say hello in one short sentence",
   },

@@ -3,11 +3,11 @@
  "segments": [
   {
    "at": "doc",
-   "text": "So this is Sub-Agents for Antigravity on React Native."
+   "text": "Ok so this is the Sub-Agents page for Antigravity on React Native, and, umm, there's a problem on it I want to show."
   },
   {
    "at": "evidence",
-   "text": "The delegation log is the main thing, and here it's one sentence, no React Native code for it at all."
+   "text": "So the delegation log is the main thing on this page, and here it's just one sentence, there's no React Native code for it at all."
   },
   {
    "at": "+",
@@ -15,11 +15,11 @@
   },
   {
    "at": "notepad",
-   "text": "And the agent also needs httpx, which the install step never mentions."
+   "text": "And on top of that, the agent imports httpx, which the install step never mentions."
   },
   {
    "at": "+",
-   "text": "Ok, that's it for this one."
+   "text": "Ok, that's it for this one, please take a look."
   }
  ],
  "page": "subagents"
