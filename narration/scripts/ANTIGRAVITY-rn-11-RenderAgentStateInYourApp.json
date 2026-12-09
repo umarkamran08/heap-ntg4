@@ -1,0 +1,62 @@
+{
+ "clip": "ANTIGRAVITY-rn-11-RenderAgentStateInYourApp",
+ "segments": [
+  {
+   "at": "doc",
+   "text": "Ok, this is the render agent state in your app page, Google Antigravity on React Native, and umm, the chat on it crashes."
+  },
+  {
+   "at": "evidence",
+   "text": "So the page lays it out like this, the board as the main screen and the chat in a bottom sheet, uh, and that bottom sheet chat is the part that breaks."
+  },
+  {
+   "at": "ide",
+   "text": "Here's my app, the layout with the modal is from the page."
+  },
+  {
+   "at": "+",
+   "text": "And the task board reading the agent state, umm, pasted as written."
+  },
+  {
+   "at": "versions",
+   "text": "These are the versions today's install gave me."
+  },
+  {
+   "at": "demo",
+   "text": "Alright, let's run it."
+  },
+  {
+   "at": "action",
+   "text": "So the task board is on screen, umm, and I'm opening the assistant sheet at the bottom, which is the chat from the components entry."
+  },
+  {
+   "at": "action#2",
+   "text": "I'm asking it to add a task called write the launch post, so it should show up on the board."
+  },
+  {
+   "at": "sent",
+   "text": "Ok, sent."
+  },
+  {
+   "at": "waiting",
+   "text": "Hmm, still going."
+  },
+  {
+   "at": "result",
+   "text": "And yeah, a red worklets error box, the task never reaches the board."
+  },
+  {
+   "at": "+",
+   "text": "Uh, it's the very same crash I get on frontend tools and the other chat pages, so the board on this page never gets any new state."
+  },
+  {
+   "at": "notepad",
+   "text": "So basically, the bottom sheet chat this page uses crashes on every reply with today's install, so the board never updates, and the same setup was fine on the older CopilotKit."
+  },
+  {
+   "at": "+",
+   "text": "That's the problem here, please take a look."
+  }
+ ],
+ "page": "shared-state-rendering"
+}

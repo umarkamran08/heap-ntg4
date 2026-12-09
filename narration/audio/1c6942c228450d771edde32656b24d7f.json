@@ -1,0 +1,9 @@
+{
+ "text": "So here it says the rendered chat from components draws the approval card after the last message, umm, but that chat crashes first.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 9.985,
+ "file": "1c6942c228450d771edde32656b24d7f.mp3",
+ "clip": "ANTIGRAVITY-rn-16-GovernedActionApprovalUi",
+ "at": "evidence"
+}

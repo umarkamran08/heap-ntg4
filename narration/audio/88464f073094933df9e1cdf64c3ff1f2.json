@@ -1,0 +1,9 @@
+{
+ "text": "Uh, it's the very same crash I get on frontend tools and the other chat pages, so the board on this page never gets any new state.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 8.22,
+ "file": "88464f073094933df9e1cdf64c3ff1f2.mp3",
+ "clip": "ANTIGRAVITY-rn-11-RenderAgentStateInYourApp",
+ "at": "+"
+}

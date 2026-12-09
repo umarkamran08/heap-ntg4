@@ -1,0 +1,9 @@
+{
+ "text": "This agent file is mine though, uh, the page only gives a LangGraph agent, so I wrote the Antigravity one.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 6.92,
+ "file": "b3410e06306cacb842d8c5c1f1fe791e.mp3",
+ "clip": "ANTIGRAVITY-rn-16-GovernedActionApprovalUi",
+ "at": "added"
+}

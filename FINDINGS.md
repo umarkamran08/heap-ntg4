@@ -2,7 +2,7 @@
 
 Open doc defects on the React Native section of the Google Antigravity docs (Android emulator; iOS not testable on Windows).
 
-Stack: @copilotkit/react-native 1.91.0, @copilotkit/runtime 1.91.0 (npm latest, CI 2026-12-07), react-native 0.88.1, zod 3.25.76, react-native-get-random-values 2.1.0, react-native-streamdown 0.3.0, react-native-worklets 0.14.1, react-native-reanimated 4.8.1, expo-file-system 58.0.16 · ag-ui-antigravity 0.2.1, google-antigravity 0.1.24, google-genai 3.7.0 (backend/uv.lock, 2026-12-07) · Node 26.7.0, npm 11 · Windows 11 Pro, Android emulator API 36 x86_64 · docs https://docs.copilotkit.ai/react-native/google-antigravity, snapshot 2026-11-18
+Stack: @copilotkit/react-native 1.92.0, @copilotkit/runtime 1.92.0 (npm latest, CI 2026-12-09), react-native 0.88.1, zod 3.25.76, react-native-get-random-values 2.1.0, react-native-streamdown 0.3.0, react-native-worklets 0.14.1, react-native-reanimated 4.8.1, expo-file-system 58.0.17 · ag-ui-antigravity 0.2.1, google-antigravity 0.1.24, google-genai 3.8.0 (CI 2026-12-09) · Node 26.7.0, npm 11 · Windows 11 Pro, Android emulator API 36 x86_64 · docs https://docs.copilotkit.ai/react-native/google-antigravity, snapshot 2026-11-18
 
 ### [React Native (Quickstart)](https://docs.copilotkit.ai/react-native/google-antigravity)
 
@@ -34,6 +34,7 @@ Stack: @copilotkit/react-native 1.91.0, @copilotkit/runtime 1.91.0 (npm latest, 
 **#17 With today's package versions every reply in the `/components` chat crashes (Worklets).** Same on Prebuilt Components, Markdown Rendering, Components as Tools, Tool Call Rendering, Render agent state in your app and Governed Action Approval UI (Frontend Tools, Prebuilt Components, Markdown Rendering, Components as Tools and Tool Call Rendering have their own v2 clips since 2026-12-09; the other two link the Frontend Tools clip).
 - **Doc:** "`@copilotkit/react-native/components` needs `@gorhom/bottom-sheet`, `react-native-gesture-handler`, `react-native-reanimated`, and `react-native-streamdown`", with no versions or install command (#4); for streamdown it only points at the library's guide (#5).
 - **Result (2026-12-07):** with what an unpinned install gives today (`@copilotkit/react-native` / `runtime` 1.91.0, `react-native-reanimated` 4.8.1, `react-native-worklets` 0.14.1, `react-native-streamdown` 0.3.0) and the streamdown Bundle Mode setup in place, every reply shows a red box: "[Worklets] Tried to synchronously call a Remote Function. Called "vn" on the remend-processor Runtime" (run 47786501148, all 7 pages). The same app on the committed lockfile (CopilotKit 1.89.0 with reanimated 4.8.1 / worklets 0.14.1) works on all 7 (use_lockfile run 47795197267). Besides CopilotKit 1.89 -> 1.91 the two installs also differ in `babel-preset-expo` 58.0.26 -> 58.0.28 and `@babel/*` 7.29.13 -> 7.29.17.
+- **Re-checked 2026-12-09 on CopilotKit 1.92.0** (run 48255483418): still crashes with the same red Worklets box on every reply, on all 7 pages.
 
 **Minor notes**
 - #6 The agent step copies the Components as Tools chart agent ("call `render_bar_chart` or `render_pie_chart`") and never mentions `filter_tasks`; the tool is still called because the adapter forwards frontend tools.

@@ -15,7 +15,7 @@
   },
   {
    "at": "+",
-   "text": "The tool call card and the weather card are copied as written."
+   "text": "The tool call card and the weather card are copied as written, umm, those are the renderers the chat is supposed to use for each call."
   },
   {
    "at": "added",
@@ -31,7 +31,7 @@
   },
   {
    "at": "action",
-   "text": "So the tool rendering chat is open on the phone, empty for now."
+   "text": "So the tool rendering chat is open on the phone, empty for now, umm, the weather and catch-all renderers are registered behind it."
   },
   {
    "at": "action#2",
@@ -51,7 +51,7 @@
   },
   {
    "at": "+",
-   "text": "Uh, it's the same crash the other chat pages show."
+   "text": "And it's not just this page, uh, frontend tools, markdown and the other ones on this chat all crash the same way on every reply."
   },
   {
    "at": "notepad",

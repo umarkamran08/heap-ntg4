@@ -27,7 +27,7 @@
   },
   {
    "at": "action",
-   "text": "So the chat screen from the page is open, umm, ready for a prompt."
+   "text": "So the chat screen from the page is open, umm, ready for a prompt, the bar chart component is already registered behind it."
   },
   {
    "at": "action#2",
@@ -47,7 +47,7 @@
   },
   {
    "at": "+",
-   "text": "Same crash as frontend tools and the other pages on this chat."
+   "text": "Umm, same thing happens on frontend tools and the other pages built on this chat, so it's the chat breaking, not the chart component."
   },
   {
    "at": "notepad",
