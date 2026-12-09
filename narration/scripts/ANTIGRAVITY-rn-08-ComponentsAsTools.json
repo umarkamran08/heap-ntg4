@@ -7,7 +7,7 @@
   },
   {
    "at": "evidence",
-   "text": "The page says the rendered chat draws your registered components for you, uh, but that chat is the one that crashes."
+   "text": "The page says the rendered chat draws your registered components for you, uh, so you'd expect the chart to just appear in the conversation, but that chat is the one that crashes, umm, before anything gets drawn at all."
   },
   {
    "at": "ide",

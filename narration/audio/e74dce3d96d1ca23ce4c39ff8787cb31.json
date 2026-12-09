@@ -1,0 +1,9 @@
+{
+ "text": "The page says the rendered chat draws your registered components for you, uh, so you'd expect the chart to just appear in the conversation, but that chat is the one that crashes, umm, before anything gets drawn at all.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 14.025,
+ "file": "e74dce3d96d1ca23ce4c39ff8787cb31.mp3",
+ "clip": "ANTIGRAVITY-rn-08-ComponentsAsTools",
+ "at": "evidence"
+}

@@ -213,8 +213,6 @@ export const PAGES = definePages([
       { filePath: 'MyCopilotApp/pages/shared-state-rendering/runtime.ts', startLine: 1, endLine: 13 },
       { filePath: 'MyCopilotApp/pages/shared-state-rendering/src/TaskBoard.tsx', startLine: 1, endLine: 60 },
     ],
-    // v2 rollout (2026-12-09): the v2 finding flow (AUTORECORDER §2c).
-    findingFlow: 'v2',
     // Overridden per take by tools/probe-prompts.json when it has this page.
     prompt: "Say hello in one short sentence",
   },
@@ -302,8 +300,6 @@ export const PAGES = definePages([
       { filePath: 'MyCopilotApp/pages/governed-actions/src/GovernedActionCard.tsx', startLine: 1, endLine: 56 },
       { filePath: 'MyCopilotApp/pages/governed-actions/src/GovernedActionTool.tsx', startLine: 1, endLine: 37 },
     ],
-    // v2 rollout (2026-12-09): the v2 finding flow (AUTORECORDER §2c).
-    findingFlow: 'v2',
     // Overridden per take by tools/probe-prompts.json when it has this page.
     prompt: "Say hello in one short sentence",
   },

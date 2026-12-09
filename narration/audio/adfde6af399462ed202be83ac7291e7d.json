@@ -1,0 +1,9 @@
+{
+ "text": "And these are the versions it installed today, umm, the CopilotKit packages straight from npm and the Antigravity backend, nothing pinned by hand, so it's what a new reader would get right now, uh, if they followed the quickstart from the top this morning.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 16.951,
+ "file": "adfde6af399462ed202be83ac7291e7d.mp3",
+ "clip": "ANTIGRAVITY-rn-01-Quickstart",
+ "at": "versions"
+}

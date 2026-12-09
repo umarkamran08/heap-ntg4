@@ -3,68 +3,31 @@
  "segments": [
   {
    "at": "doc",
-   "text": "Alright, governed action approval page, Google Antigravity on React Native, and there's a crash before the card ever shows."
+   "text": "Ok so this is the governed action approval page for Google Antigravity on React Native, and I'm reporting a problem on this page."
   },
   {
    "at": "evidence",
-   "text": "So here it says the rendered chat from components draws the approval card after the last message, umm, but that chat crashes first."
+   "text": "So this is the problem, umm, the only agent code here is for LangGraph, nothing for Antigravity."
   },
   {
    "at": "ide",
-   "text": "So this is my app, the approval screen is from the page."
-  },
-  {
-   "at": "added",
-   "text": "This agent file is mine though, uh, the page only gives a LangGraph agent, so I wrote the Antigravity one."
+   "text": "This is my project, I've implemented the exact code from the doc."
   },
   {
    "at": "+",
-   "text": "And the runtime, the approval component, the card and the tool are copied from the page."
-  },
-  {
-   "at": "+",
-   "text": "Umm, nothing changed in those."
-  },
-  {
-   "at": "versions",
-   "text": "Here's what got installed today."
+   "text": "The Antigravity agent wasn't on the page, so I added it myself."
   },
   {
    "at": "demo",
-   "text": "Ok, let's start it."
-  },
-  {
-   "at": "action",
-   "text": "So the chat is up on the phone, umm, nothing in it yet, the approval component from the page is wired in behind it."
-  },
-  {
-   "at": "action#2",
-   "text": "I'm asking it to email alex that the launch is friday, so an approval card should pop up before anything is sent."
-  },
-  {
-   "at": "sent",
-   "text": "Alright, it's working."
-  },
-  {
-   "at": "waiting",
-   "text": "Uh, give it a sec."
-  },
-  {
-   "at": "result",
-   "text": "And there it is, a red worklets error box, no approval card."
-  },
-  {
-   "at": "+",
-   "text": "Umm, it's the same crash the other pages using this chat hit, so the approval flow on this page never gets anywhere at all."
+   "text": "Moving on to the demo. With my own agent the approval card shows, and reject works, the agent says the email wasn't sent."
   },
   {
    "at": "notepad",
-   "text": "So the rendered chat this page relies on crashes on every reply with today's install, so the approval card never shows, and on top of that the page only gives a LangGraph agent."
+   "text": "So basically, the page only gives you a LangGraph agent, so for Antigravity you have to write the whole agent yourself."
   },
   {
    "at": "+",
-   "text": "That's what I found, could someone check it?"
+   "text": "So umm, this one needs fixing, please look into it."
   }
- ],
- "page": "governed-actions"
+ ]
 }

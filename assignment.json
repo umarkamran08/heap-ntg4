@@ -505,10 +505,12 @@
    ],
    "links": [
     {
-     "text": null,
-     "clip": "ANTIGRAVITY-rn-11-RenderAgentStateInYourApp",
-     "filmed": "2026-12-09",
-     "narration": "narration/scripts/ANTIGRAVITY-rn-11-RenderAgentStateInYourApp.json"
+     "text": "Issue (same as Frontend Tools)",
+     "clip": "ANTIGRAVITY-rn-06-FrontendTools",
+     "loom": "https://www.loom.com/share/cc429f71c00d4daf94530d3e5e12ab06",
+     "narration": "narration/scripts/ANTIGRAVITY-rn-06-FrontendTools.json",
+     "shared": true,
+     "filmed": "2026-12-07"
     }
    ],
    "finding": {
@@ -678,10 +680,12 @@
    ],
    "links": [
     {
-     "text": null,
-     "clip": "ANTIGRAVITY-rn-16-GovernedActionApprovalUi",
-     "filmed": "2026-12-09",
-     "narration": "narration/scripts/ANTIGRAVITY-rn-16-GovernedActionApprovalUi.json"
+     "text": "Issue (same as Frontend Tools)",
+     "clip": "ANTIGRAVITY-rn-06-FrontendTools",
+     "loom": "https://www.loom.com/share/cc429f71c00d4daf94530d3e5e12ab06",
+     "narration": "narration/scripts/ANTIGRAVITY-rn-06-FrontendTools.json",
+     "shared": true,
+     "filmed": "2026-12-07"
     }
    ],
    "finding": {
