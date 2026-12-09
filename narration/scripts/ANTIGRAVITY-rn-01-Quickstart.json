@@ -18,16 +18,16 @@
    "text": "Ok so here's my app, the app file and the chat screen are copied straight from the page."
   },
   {
+   "at": "versions",
+   "text": "And these are the versions it installed today, umm, the CopilotKit packages straight from npm."
+  },
+  {
    "at": "+",
    "text": "And umm, the server file is the page's runtime, with that same OpenAI model, plus the index file from the page."
   },
   {
    "at": "+",
    "text": "So nothing in here talks to Antigravity at all, it's, uh, just the OpenAI model from the page."
-  },
-  {
-   "at": "versions",
-   "text": "And these are the versions it installed today, umm, the CopilotKit packages straight from npm and the Antigravity backend, nothing pinned by hand, so it's what a new reader would get right now, uh, if they followed the quickstart from the top this morning."
   },
   {
    "at": "demo",
