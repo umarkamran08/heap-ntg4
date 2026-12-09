@@ -7,7 +7,7 @@
   },
   {
    "at": "evidence",
-   "text": "Here it says the rendered chat draws tool calls with your renderers, and umm, that chat is what crashes."
+   "text": "Here it says the rendered chat draws tool calls with your renderers, and umm, the card does show, but that chat then crashes."
   },
   {
    "at": "ide",
@@ -47,7 +47,7 @@
   },
   {
    "at": "result",
-   "text": "And there it goes, a red worklets error box instead of the card."
+   "text": "So the weather card shows up, and then a red worklets error box replaces the whole chat as the reply comes in."
   },
   {
    "at": "+",
@@ -55,7 +55,7 @@
   },
   {
    "at": "notepad",
-   "text": "So the rendered chat crashes on every reply with what the page installs today, so no tool call ever renders, and the same setup was fine on the older CopilotKit."
+   "text": "So the renderer works, but the rendered chat crashes on every reply with what the page installs today, so the page is unusable, and the same setup was fine on the older CopilotKit."
   },
   {
    "at": "+",

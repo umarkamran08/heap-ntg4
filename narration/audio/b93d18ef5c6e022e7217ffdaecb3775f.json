@@ -1,0 +1,9 @@
+{
+ "text": "So basically, the component does render, but the chat this page relies on crashes on every reply with today's install, so you can't actually use it, while it worked on the older CopilotKit.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 12.771,
+ "file": "b93d18ef5c6e022e7217ffdaecb3775f.mp3",
+ "clip": "ANTIGRAVITY-rn-08-ComponentsAsTools",
+ "at": "notepad"
+}

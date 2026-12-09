@@ -1,0 +1,9 @@
+{
+ "text": "The page says the rendered chat draws your registered components for you, uh, and it does draw the chart, but that same chat crashes, umm, the moment the agent's text reply starts coming in.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 13.421,
+ "file": "ea3486e2138fc44928bb9b0aee12c496.mp3",
+ "clip": "ANTIGRAVITY-rn-08-ComponentsAsTools",
+ "at": "evidence"
+}

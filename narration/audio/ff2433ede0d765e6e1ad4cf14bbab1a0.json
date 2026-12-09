@@ -1,0 +1,9 @@
+{
+ "text": "So the renderer works, but the rendered chat crashes on every reply with what the page installs today, so the page is unusable, and the same setup was fine on the older CopilotKit.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 12.121,
+ "file": "ff2433ede0d765e6e1ad4cf14bbab1a0.mp3",
+ "clip": "ANTIGRAVITY-rn-09-ToolCallRendering",
+ "at": "notepad"
+}

@@ -1,0 +1,9 @@
+{
+ "text": "So the weather card shows up, and then a red worklets error box replaces the whole chat as the reply comes in.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 7.616,
+ "file": "ca53bf014e3190bd8d68abfb154c0fab.mp3",
+ "clip": "ANTIGRAVITY-rn-09-ToolCallRendering",
+ "at": "result"
+}

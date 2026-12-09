@@ -7,7 +7,7 @@
   },
   {
    "at": "evidence",
-   "text": "The page says the rendered chat draws your registered components for you, uh, so you'd expect the chart to just appear in the conversation, but that chat is the one that crashes, umm, before anything gets drawn at all."
+   "text": "The page says the rendered chat draws your registered components for you, uh, and it does draw the chart, but that same chat crashes, umm, the moment the agent's text reply starts coming in."
   },
   {
    "at": "ide",
@@ -43,7 +43,7 @@
   },
   {
    "at": "result",
-   "text": "And yep, red error box from worklets, no chart in the chat."
+   "text": "And there's the chart, but then a red worklets error box takes over the screen as the reply streams in."
   },
   {
    "at": "+",
@@ -51,7 +51,7 @@
   },
   {
    "at": "notepad",
-   "text": "So basically, the rendered chat this page relies on crashes on every reply with today's install, so the component is never drawn, while it worked on the older CopilotKit."
+   "text": "So basically, the component does render, but the chat this page relies on crashes on every reply with today's install, so you can't actually use it, while it worked on the older CopilotKit."
   },
   {
    "at": "+",

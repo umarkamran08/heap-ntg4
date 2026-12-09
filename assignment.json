@@ -395,14 +395,14 @@
     "evidence": [
      {
       "text": "draw registered components for you",
-      "caption": "The rendered chat that should draw the component crashes on every reply today (FINDINGS.md #17)"
+      "caption": "The rendered chat that should draw the component draws it, then crashes on every reply today (FINDINGS.md #17)"
      }
     ],
     "note": [
      "page says the rendered chat from components draws ur registered components",
      "following the install steps today gets the newest copilotkit and every agent reply crashes with a red box, worklets remote function error",
      "same crash as frontend tools, the same reanimated and worklets peers worked on the older copilotkit",
-     "so the page as written gets u the crash, nothing from the page ever renders"
+     "the component or card does render first, then the red box takes over as the text reply streams, so the page is unusable"
     ]
    }
   },
@@ -442,14 +442,14 @@
     "evidence": [
      {
       "text": "draw tool calls with your renderers",
-      "caption": "The rendered chat that should draw tool calls crashes on every reply today (FINDINGS.md #17)"
+      "caption": "The rendered chat that should draw tool calls draws it, then crashes on every reply today (FINDINGS.md #17)"
      }
     ],
     "note": [
      "page says the rendered chat from components draws tool calls with ur renderers",
      "following the install steps today gets the newest copilotkit and every agent reply crashes with a red box, worklets remote function error",
      "same crash as frontend tools, the same reanimated and worklets peers worked on the older copilotkit",
-     "so the page as written gets u the crash, nothing from the page ever renders"
+     "the component or card does render first, then the red box takes over as the text reply streams, so the page is unusable"
     ]
    }
   },
