@@ -1,0 +1,9 @@
+{
+ "text": "So basically, the page's own drop-in chat crashes on every reply with what the install steps give you today, while the same setup was fine on the older CopilotKit.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 11.564,
+ "file": "382ac38b95f2f759927fe7c09ff7b182.mp3",
+ "clip": "ANTIGRAVITY-rn-02-PrebuiltComponents",
+ "at": "notepad"
+}

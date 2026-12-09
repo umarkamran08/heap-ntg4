@@ -1,0 +1,62 @@
+{
+ "clip": "ANTIGRAVITY-rn-08-ComponentsAsTools",
+ "segments": [
+  {
+   "at": "doc",
+   "text": "Ok so this is components as tools, Google Antigravity on React Native, and umm, the chart never gets a chance here."
+  },
+  {
+   "at": "evidence",
+   "text": "The page says the rendered chat draws your registered components for you, uh, but that chat is the one that crashes."
+  },
+  {
+   "at": "ide",
+   "text": "So here's the app, the component registration is from the page."
+  },
+  {
+   "at": "+",
+   "text": "And the bar chart and the chat screen are pasted as written, umm, nothing changed."
+  },
+  {
+   "at": "versions",
+   "text": "These are today's installed versions."
+  },
+  {
+   "at": "demo",
+   "text": "Let's run it."
+  },
+  {
+   "at": "action",
+   "text": "So the chat screen from the page is open, umm, ready for a prompt."
+  },
+  {
+   "at": "action#2",
+   "text": "I'm asking for a bar chart of quarterly sales, so the agent should call the chart component."
+  },
+  {
+   "at": "sent",
+   "text": "Ok, sent it off."
+  },
+  {
+   "at": "waiting",
+   "text": "Uh, waiting on it."
+  },
+  {
+   "at": "result",
+   "text": "And yep, red error box from worklets, no chart in the chat."
+  },
+  {
+   "at": "+",
+   "text": "Same crash as frontend tools and the other pages on this chat."
+  },
+  {
+   "at": "notepad",
+   "text": "So basically, the rendered chat this page relies on crashes on every reply with today's install, so the component is never drawn, while it worked on the older CopilotKit."
+  },
+  {
+   "at": "+",
+   "text": "That's the problem, could someone check it?"
+  }
+ ],
+ "page": "tool-based"
+}

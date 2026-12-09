@@ -1,6 +1,6 @@
 {
  "root": "react-native/google-antigravity",
- "savedAt": "2026-12-07",
+ "savedAt": "2026-12-09",
  "pages": {
   "/react-native/google-antigravity": [
    "/react-native/google-antigravity/backend/copilot-runtime",
@@ -99,6 +99,7 @@
    "/react-native/google-antigravity/backend/copilot-runtime",
    "/react-native/google-antigravity/backend/runtime-endpoints",
    "/react-native/google-antigravity/frontend-tools",
+   "/react-native/google-antigravity/intelligence/learned-skills",
    "/react-native/google-antigravity/intelligence/overview",
    "/react-native/google-antigravity/intelligence/quickstart",
    "/react-native/google-antigravity/learning",

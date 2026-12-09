@@ -1,0 +1,9 @@
+{
+ "text": "I'm just asking what it can do, so any normal reply should show up in the chat.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 5.991,
+ "file": "f252f601d5f58ef5db4d474c293d482c.mp3",
+ "clip": "ANTIGRAVITY-rn-02-PrebuiltComponents",
+ "at": "action#2"
+}

@@ -1,0 +1,9 @@
+{
+ "text": "Right here it says the rendered chat from the components entry has streaming, tool calls and interrupts all wired up, which, uh, is exactly the part that falls over.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 12.771,
+ "file": "a193afd8c7e0d13dee9242d9ecdc54ea.mp3",
+ "clip": "ANTIGRAVITY-rn-02-PrebuiltComponents",
+ "at": "evidence"
+}

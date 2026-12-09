@@ -171,19 +171,17 @@
    ],
    "finding": {
     "level": 1,
-    "page": "frontend-tools",
-    "covers": "frontend-tools",
     "evidence": [
      {
-      "text": "needs @gorhom/bottom-sheet, react-native-gesture-handler, react-native-reanimated, and react-native-streamdown",
-      "caption": "Install line the reader follows: today it installs CopilotKit 1.91.0 and every reply crashes; the same reanimated/worklets peers work on 1.89 (FINDINGS.md #17)"
+      "text": "Streaming, tool calls, and interrupts are wired up",
+      "caption": "The rendered chat this page drops in crashes on every reply with today's install (FINDINGS.md #17)"
      }
     ],
     "note": [
-     "page says the chat from components needs bottom sheet, gesture handler, reanimated and streamdown",
-     "following the page today installs copilotkit@1.91.0 and every agent reply crashes with a red box, worklets remend processor error",
-     "the same reanimated and worklets peers work fine on copilotkit@1.89",
-     "so its the copilotkit@1.91 update that breaks the prebuilt chat, page as written gets u the crash"
+     "page says the drop in chat from components has streaming tool calls and interrupts wired up",
+     "following the install steps today gets the newest copilotkit and every agent reply crashes with a red box, worklets remote function error",
+     "same crash as frontend tools, the same reanimated and worklets peers worked on the older copilotkit",
+     "so the page as written gets u the crash, nothing from the page ever renders"
     ]
    }
   },
@@ -223,19 +221,17 @@
    ],
    "finding": {
     "level": 1,
-    "page": "frontend-tools",
-    "covers": "frontend-tools",
     "evidence": [
      {
-      "text": "needs @gorhom/bottom-sheet, react-native-gesture-handler, react-native-reanimated, and react-native-streamdown",
-      "caption": "Install line the reader follows: today it installs CopilotKit 1.91.0 and every reply crashes; the same reanimated/worklets peers work on 1.89 (FINDINGS.md #17)"
+      "text": "needs the react-native-streamdown peer dependency",
+      "caption": "The streamdown peer pulls in the /components chat, which crashes on every reply today (FINDINGS.md #17)"
      }
     ],
     "note": [
-     "page says the chat from components needs bottom sheet, gesture handler, reanimated and streamdown",
-     "following the page today installs copilotkit@1.91.0 and every agent reply crashes with a red box, worklets remend processor error",
-     "the same reanimated and worklets peers work fine on copilotkit@1.89",
-     "so its the copilotkit@1.91 update that breaks the prebuilt chat, page as written gets u the crash"
+     "page says copilotmarkdown needs react-native-streamdown, which brings in the components chat",
+     "following the install steps today gets the newest copilotkit and every agent reply crashes with a red box, worklets remote function error",
+     "same crash as frontend tools, the same reanimated and worklets peers worked on the older copilotkit",
+     "so the page as written gets u the crash, nothing from the page ever renders"
     ]
    }
   },
@@ -402,19 +398,17 @@
    ],
    "finding": {
     "level": 1,
-    "page": "frontend-tools",
-    "covers": "frontend-tools",
     "evidence": [
      {
-      "text": "needs @gorhom/bottom-sheet, react-native-gesture-handler, react-native-reanimated, and react-native-streamdown",
-      "caption": "Install line the reader follows: today it installs CopilotKit 1.91.0 and every reply crashes; the same reanimated/worklets peers work on 1.89 (FINDINGS.md #17)"
+      "text": "draw registered components for you",
+      "caption": "The rendered chat that should draw the component crashes on every reply today (FINDINGS.md #17)"
      }
     ],
     "note": [
-     "page says the chat from components needs bottom sheet, gesture handler, reanimated and streamdown",
-     "following the page today installs copilotkit@1.91.0 and every agent reply crashes with a red box, worklets remend processor error",
-     "the same reanimated and worklets peers work fine on copilotkit@1.89",
-     "so its the copilotkit@1.91 update that breaks the prebuilt chat, page as written gets u the crash"
+     "page says the rendered chat from components draws ur registered components",
+     "following the install steps today gets the newest copilotkit and every agent reply crashes with a red box, worklets remote function error",
+     "same crash as frontend tools, the same reanimated and worklets peers worked on the older copilotkit",
+     "so the page as written gets u the crash, nothing from the page ever renders"
     ]
    }
   },
@@ -453,19 +447,17 @@
    ],
    "finding": {
     "level": 1,
-    "page": "frontend-tools",
-    "covers": "frontend-tools",
     "evidence": [
      {
-      "text": "needs @gorhom/bottom-sheet, react-native-gesture-handler, react-native-reanimated, and react-native-streamdown",
-      "caption": "Install line the reader follows: today it installs CopilotKit 1.91.0 and every reply crashes; the same reanimated/worklets peers work on 1.89 (FINDINGS.md #17)"
+      "text": "draw tool calls with your renderers",
+      "caption": "The rendered chat that should draw tool calls crashes on every reply today (FINDINGS.md #17)"
      }
     ],
     "note": [
-     "page says the chat from components needs bottom sheet, gesture handler, reanimated and streamdown",
-     "following the page today installs copilotkit@1.91.0 and every agent reply crashes with a red box, worklets remend processor error",
-     "the same reanimated and worklets peers work fine on copilotkit@1.89",
-     "so its the copilotkit@1.91 update that breaks the prebuilt chat, page as written gets u the crash"
+     "page says the rendered chat from components draws tool calls with ur renderers",
+     "following the install steps today gets the newest copilotkit and every agent reply crashes with a red box, worklets remote function error",
+     "same crash as frontend tools, the same reanimated and worklets peers worked on the older copilotkit",
+     "so the page as written gets u the crash, nothing from the page ever renders"
     ]
    }
   },

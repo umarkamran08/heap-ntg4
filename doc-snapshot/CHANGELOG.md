@@ -27,6 +27,16 @@ What each `drift.mjs --sync` took into the snapshot (newest first).
 
 ## 2026-11-29 (inspector)
 
+## 2026-12-09 (webmcp, inspector)
+
+- webmcp: HIGH code, structure (+111 / -117)
+- inspector: LOW prose (+11 / -6)
+
+## 2026-12-09 (react-native/google-antigravity/webmcp, react-native/google-antigravity/inspector)
+
+- react-native/google-antigravity/inspector: live HTTP 404, snapshot left as is
+- react-native/google-antigravity/webmcp: live HTTP 404, snapshot left as is
+
 ## 2026-12-07 (webmcp, human-in-the-loop/governed-actions, shared-state/agent-readonly)
 
 - shared-state/agent-readonly: LOW prose (+1 / -1)

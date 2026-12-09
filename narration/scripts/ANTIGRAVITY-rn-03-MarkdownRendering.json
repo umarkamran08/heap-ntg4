@@ -1,0 +1,62 @@
+{
+ "clip": "ANTIGRAVITY-rn-03-MarkdownRendering",
+ "segments": [
+  {
+   "at": "doc",
+   "text": "Alright, markdown rendering page for Google Antigravity on React Native, and there's a crash I want to show."
+  },
+  {
+   "at": "evidence",
+   "text": "So this line says the markdown component needs streamdown, and that pulls in the whole components chat, umm, which is where things break today."
+  },
+  {
+   "at": "ide",
+   "text": "Here's my app, the setup's from the page."
+  },
+  {
+   "at": "+",
+   "text": "And this is the assistant bubble and the chat screen, uh, copied over as written."
+  },
+  {
+   "at": "versions",
+   "text": "These are the versions it pulled in today."
+  },
+  {
+   "at": "demo",
+   "text": "Ok, starting it up."
+  },
+  {
+   "at": "action",
+   "text": "So the markdown chat screen is up on the phone, nothing in it yet."
+  },
+  {
+   "at": "action#2",
+   "text": "I'm asking for a heading, a list, some bold and a link, so it should render nicely formatted text."
+  },
+  {
+   "at": "sent",
+   "text": "Ok, it's going."
+  },
+  {
+   "at": "waiting",
+   "text": "Umm, still working."
+  },
+  {
+   "at": "result",
+   "text": "And yeah, a red error box, no markdown at all, the worklets library throws."
+  },
+  {
+   "at": "+",
+   "text": "It's the same crash the other chat pages hit."
+  },
+  {
+   "at": "notepad",
+   "text": "So the page's markdown setup crashes on every reply with today's install, no formatted text ever shows, and the same peers worked on the older CopilotKit."
+  },
+  {
+   "at": "+",
+   "text": "That's the issue here, please take a look."
+  }
+ ],
+ "page": "markdown"
+}

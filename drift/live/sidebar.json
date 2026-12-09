@@ -52,11 +52,6 @@
    "group": "Basics > Chat"
   },
   {
-   "url": "/react-native/google-antigravity/multimodal-attachments",
-   "name": "Multimodal Attachments",
-   "group": "Basics > Custom Look and Feel"
-  },
-  {
    "url": "/react-native/google-antigravity/custom-look-and-feel/markdown",
    "name": "Markdown Rendering",
    "group": "Basics > Custom Look and Feel"
@@ -67,14 +62,9 @@
    "group": "Basics > Custom Look and Feel"
   },
   {
-   "url": "/react-native/google-antigravity/generative-ui/tool-based",
-   "name": "Components as Tools",
-   "group": "Generative UI > Controlled"
-  },
-  {
-   "url": "/react-native/google-antigravity/generative-ui/tool-rendering",
-   "name": "Tool Call Rendering",
-   "group": "Generative UI > Controlled"
+   "url": "/react-native/google-antigravity/multimodal-attachments",
+   "name": "Multimodal Attachments",
+   "group": "Basics > Custom Look and Feel"
   },
   {
    "url": "/react-native/google-antigravity/shared-state",
@@ -90,6 +80,16 @@
    "url": "/react-native/google-antigravity/shared-state/agent-readonly",
    "name": "Agent Read-Only Context",
    "group": "Interactivity > Shared state"
+  },
+  {
+   "url": "/react-native/google-antigravity/generative-ui/tool-based",
+   "name": "Components as Tools",
+   "group": "Generative UI > Controlled"
+  },
+  {
+   "url": "/react-native/google-antigravity/generative-ui/tool-rendering",
+   "name": "Tool Call Rendering",
+   "group": "Generative UI > Controlled"
   },
   {
    "url": "/react-native/google-antigravity/human-in-the-loop",

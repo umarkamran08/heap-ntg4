@@ -1,0 +1,66 @@
+{
+ "clip": "ANTIGRAVITY-rn-02-PrebuiltComponents",
+ "segments": [
+  {
+   "at": "doc",
+   "text": "Ok, this is the prebuilt components page, Google Antigravity on React Native, and umm, the drop-in chat crashes here."
+  },
+  {
+   "at": "evidence",
+   "text": "Right here it says the rendered chat from the components entry has streaming, tool calls and interrupts all wired up, which, uh, is exactly the part that falls over."
+  },
+  {
+   "at": "ide",
+   "text": "So this is my app, it switches between the page's examples."
+  },
+  {
+   "at": "+",
+   "text": "There's the bottom sheet one, the drop-in chat, the popup and the props example, all pasted from the doc."
+  },
+  {
+   "at": "+",
+   "text": "Plus the runtime file and the assistant popup component, umm, also straight off the page."
+  },
+  {
+   "at": "versions",
+   "text": "And here's what got installed today."
+  },
+  {
+   "at": "demo",
+   "text": "Ok, let's run it."
+  },
+  {
+   "at": "action",
+   "text": "So the drop-in chat from the page is open on the phone, umm, empty for now, waiting for a message."
+  },
+  {
+   "at": "action#2",
+   "text": "I'm just asking what it can do, so any normal reply should show up in the chat."
+  },
+  {
+   "at": "sent",
+   "text": "Alright, sent."
+  },
+  {
+   "at": "waiting",
+   "text": "Hmm, give it a moment."
+  },
+  {
+   "at": "result",
+   "text": "And there it is, a red error box instead of an answer, coming from the worklets library."
+  },
+  {
+   "at": "+",
+   "text": "Uh, same crash as on frontend tools and the other pages using this chat."
+  },
+  {
+   "at": "notepad",
+   "text": "So basically, the page's own drop-in chat crashes on every reply with what the install steps give you today, while the same setup was fine on the older CopilotKit."
+  },
+  {
+   "at": "+",
+   "text": "Anyway, that's what I found, could someone have a look?"
+  }
+ ],
+ "page": "prebuilt-components"
+}

@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-02T11:44:31.078Z",
+  "checkedAt": "2026-12-09T07:33:02.483Z",
   "root": "react-native/google-antigravity",
   "state": "drift",
   "unknown": [],
@@ -86,7 +86,13 @@
       "url": "https://docs.copilotkit.ai/react-native/google-antigravity/inspector",
       "tracked": true,
       "active": false,
-      "state": "same"
+      "state": "changed",
+      "kinds": [
+        "prose"
+      ],
+      "severity": "LOW",
+      "added": 11,
+      "removed": 6
     },
     {
       "docPath": "multi-agent/subagents",
@@ -135,7 +141,14 @@
       "url": "https://docs.copilotkit.ai/react-native/google-antigravity/webmcp",
       "tracked": true,
       "active": true,
-      "state": "same"
+      "state": "changed",
+      "kinds": [
+        "code",
+        "structure"
+      ],
+      "severity": "HIGH",
+      "added": 111,
+      "removed": 117
     }
   ],
   "sidebar": {
@@ -144,13 +157,7 @@
     "renamed": []
   },
   "reach": [],
-  "newPages": [
-    {
-      "url": "https://docs.copilotkit.ai/react-native/google-antigravity/agentic-protocols/ag-ui",
-      "docPath": "agentic-protocols/ag-ui",
-      "how": "linked from /react-native/google-antigravity/inspector"
-    }
-  ],
+  "newPages": [],
   "deadLinks": [
     {
       "url": "https://docs.copilotkit.ai/react-native/google-antigravity/shared-state/streaming",
@@ -161,5 +168,16 @@
       "how": "linked from /react-native/google-antigravity/generative-ui"
     }
   ],
-  "held": []
+  "held": [
+    {
+      "docPath": "webmcp",
+      "ids": [],
+      "reasons": [
+        "HIGH code, structure (+111 / -117)"
+      ],
+      "labels": [
+        "WebMCP"
+      ]
+    }
+  ]
 }

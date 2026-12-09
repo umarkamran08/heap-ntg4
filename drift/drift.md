@@ -1,10 +1,20 @@
 ## Doc drift
 
-**Drift.** 19 pages under /react-native/google-antigravity: 19 same, 0 changed, 0 gone, 0 moved, 0 unreadable, 0 without a snapshot.
+**Drift.** 19 pages under /react-native/google-antigravity: 17 same, 2 changed, 0 gone, 0 moved, 0 unreadable, 0 without a snapshot.
 
-### New pages to decide
+### Held: not recorded today (1 pages, 0 recorder ids)
 
-- [agentic-protocols/ag-ui](https://docs.copilotkit.ai/react-native/google-antigravity/agentic-protocols/ag-ui): linked from /react-native/google-antigravity/inspector
+Review each change (DRIFT.md), update the harness, then `drift.mjs --sync=<docPath>` and rerun those pages.
+
+| Page | Recorder ids | Why |
+|---|---|---|
+| [webmcp](https://docs.copilotkit.ai/react-native/google-antigravity/webmcp) | - | HIGH code, structure (+111 / -117) |
+
+### Changed, recorded anyway
+
+| Page | State | Detail |
+|---|---|---|
+| [inspector](https://docs.copilotkit.ai/react-native/google-antigravity/inspector) | changed | LOW prose (+11 / -6) |
 
 ### Dead links
 

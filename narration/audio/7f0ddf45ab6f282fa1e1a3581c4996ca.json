@@ -1,0 +1,9 @@
+{
+ "text": "So this line says the markdown component needs streamdown, and that pulls in the whole components chat, umm, which is where things break today.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 10.031,
+ "file": "7f0ddf45ab6f282fa1e1a3581c4996ca.mp3",
+ "clip": "ANTIGRAVITY-rn-03-MarkdownRendering",
+ "at": "evidence"
+}
