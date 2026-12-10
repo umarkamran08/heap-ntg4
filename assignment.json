@@ -180,7 +180,8 @@
      "page says the drop in chat from components has streaming tool calls and interrupts wired up",
      "following the install steps today gets the newest copilotkit and every agent reply crashes with a red box, worklets remote function error",
      "same crash as frontend tools, the same reanimated and worklets peers worked on the older copilotkit",
-     "so the page as written gets u the crash, nothing from the page ever renders"
+     "so the page as written gets u the crash, nothing from the page ever renders",
+     "also affects markdown rendering, same worklets crash on every reply"
     ]
    }
   },
@@ -231,7 +232,8 @@
      "same crash as frontend tools, the same reanimated and worklets peers worked on the older copilotkit",
      "so the page as written gets u the crash, nothing from the page ever renders"
     ]
-   }
+   },
+   "sameAs": "prebuilt-components"
   },
   {
    "id": "headless-ui",

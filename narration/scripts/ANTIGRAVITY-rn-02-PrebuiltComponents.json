@@ -54,6 +54,10 @@
    "text": "Uh, same crash as on frontend tools and the other pages using this chat."
   },
   {
+   "at": "also",
+   "text": "And the markdown rendering page goes the same way, umm, its chat throws that same worklets red box on the reply."
+  },
+  {
    "at": "notepad",
    "text": "So basically, the page's own drop-in chat crashes on every reply with what the install steps give you today, while the same setup was fine on the older CopilotKit."
   },
