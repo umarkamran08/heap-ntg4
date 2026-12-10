@@ -113,8 +113,8 @@
     {
      "text": null,
      "clip": "ANTIGRAVITY-rn-01-Quickstart",
-     "loom": "https://www.loom.com/share/93e24e89993745708323db72536fdd1f",
-     "filmed": "2026-12-07",
+     "loom": "https://www.loom.com/share/ecf3e5b55f96452c9f04269fb7c116dc",
+     "filmed": "2026-12-10",
      "narration": "narration/scripts/ANTIGRAVITY-rn-01-Quickstart.json"
     }
    ],
@@ -163,8 +163,9 @@
     {
      "text": null,
      "clip": "ANTIGRAVITY-rn-02-PrebuiltComponents",
-     "filmed": "2026-12-09",
-     "narration": "narration/scripts/ANTIGRAVITY-rn-02-PrebuiltComponents.json"
+     "filmed": "2026-12-10",
+     "narration": "narration/scripts/ANTIGRAVITY-rn-02-PrebuiltComponents.json",
+     "loom": "https://www.loom.com/share/bb5a0ed7b51b4ce7a3c39e325d117406"
     }
    ],
    "finding": {
@@ -211,8 +212,9 @@
     {
      "text": null,
      "clip": "ANTIGRAVITY-rn-03-MarkdownRendering",
-     "filmed": "2026-12-09",
-     "narration": "narration/scripts/ANTIGRAVITY-rn-03-MarkdownRendering.json"
+     "filmed": "2026-12-10",
+     "narration": "narration/scripts/ANTIGRAVITY-rn-03-MarkdownRendering.json",
+     "loom": "https://www.loom.com/share/8cf50451dc174585b10890a2c075d071"
     }
    ],
    "finding": {
@@ -253,8 +255,8 @@
     {
      "text": null,
      "clip": "ANTIGRAVITY-rn-04-HeadlessUi",
-     "loom": "https://www.loom.com/share/5bd2393cf4b041c09c5c459fc864fb2f",
-     "filmed": "2026-12-07"
+     "loom": "https://www.loom.com/share/4b86941728e6436a825296cbfe635128",
+     "filmed": "2026-12-10"
     }
    ]
   },
@@ -315,10 +317,10 @@
     {
      "text": "Issue",
      "clip": "ANTIGRAVITY-rn-06-FrontendTools",
-     "loom": "https://www.loom.com/share/cc429f71c00d4daf94530d3e5e12ab06",
+     "loom": "https://www.loom.com/share/50c88152189548a593684ba096c3ade6",
      "narration": "narration/scripts/ANTIGRAVITY-rn-06-FrontendTools.json",
      "shared": true,
-     "filmed": "2026-12-07"
+     "filmed": "2026-12-10"
     }
    ],
    "finding": {
@@ -386,8 +388,9 @@
     {
      "text": null,
      "clip": "ANTIGRAVITY-rn-08-ComponentsAsTools",
-     "filmed": "2026-12-09",
-     "narration": "narration/scripts/ANTIGRAVITY-rn-08-ComponentsAsTools.json"
+     "filmed": "2026-12-10",
+     "narration": "narration/scripts/ANTIGRAVITY-rn-08-ComponentsAsTools.json",
+     "loom": "https://www.loom.com/share/a1576996c1ee4e5eaa7a6afb2c714aef"
     }
    ],
    "finding": {
@@ -433,8 +436,9 @@
     {
      "text": null,
      "clip": "ANTIGRAVITY-rn-09-ToolCallRendering",
-     "filmed": "2026-12-09",
-     "narration": "narration/scripts/ANTIGRAVITY-rn-09-ToolCallRendering.json"
+     "filmed": "2026-12-10",
+     "narration": "narration/scripts/ANTIGRAVITY-rn-09-ToolCallRendering.json",
+     "loom": "https://www.loom.com/share/d30c825e7d6a48558fc0128116fa4853"
     }
    ],
    "finding": {
@@ -475,8 +479,8 @@
     {
      "text": null,
      "clip": "ANTIGRAVITY-rn-10-SharedState",
-     "loom": "https://www.loom.com/share/5dc79bdf1580494e91d370ac937f02bd",
-     "filmed": "2026-12-07"
+     "loom": "https://www.loom.com/share/20e2926ec50b437295c7d3e899302e31",
+     "filmed": "2026-12-10"
     }
    ]
   },
@@ -507,10 +511,10 @@
     {
      "text": "Issue (same as Frontend Tools)",
      "clip": "ANTIGRAVITY-rn-06-FrontendTools",
-     "loom": "https://www.loom.com/share/cc429f71c00d4daf94530d3e5e12ab06",
+     "loom": "https://www.loom.com/share/50c88152189548a593684ba096c3ade6",
      "narration": "narration/scripts/ANTIGRAVITY-rn-06-FrontendTools.json",
      "shared": true,
-     "filmed": "2026-12-07"
+     "filmed": "2026-12-10"
     }
    ],
    "finding": {
@@ -551,8 +555,8 @@
     {
      "text": null,
      "clip": "ANTIGRAVITY-rn-12-AgentReadOnlyContext",
-     "loom": "https://www.loom.com/share/fa32c75eae5745198b049773d58cc025",
-     "filmed": "2026-12-07"
+     "loom": "https://www.loom.com/share/5b419adb771a47cfad99331b980b4663",
+     "filmed": "2026-12-10"
     }
    ]
   },
@@ -582,8 +586,8 @@
     {
      "text": null,
      "clip": "ANTIGRAVITY-rn-13-HitlOverview",
-     "loom": "https://www.loom.com/share/8548c06c04744e3b84198bb7a57945c3",
-     "filmed": "2026-12-07",
+     "loom": "https://www.loom.com/share/48ee8ac5fadc4712a814d1a368f54aa1",
+     "filmed": "2026-12-10",
      "narration": "narration/scripts/ANTIGRAVITY-rn-13-HitlOverview.json"
     }
    ],
@@ -650,8 +654,8 @@
     {
      "text": null,
      "clip": "ANTIGRAVITY-rn-15-HeadlessInterrupts",
-     "loom": "https://www.loom.com/share/ad1a26a4cd4248f1a411fec7ed30832f",
-     "filmed": "2026-12-07"
+     "loom": "https://www.loom.com/share/2aebceaa8a184488b8ade71e92cf39a4",
+     "filmed": "2026-12-10"
     }
    ]
   },
@@ -682,10 +686,10 @@
     {
      "text": "Issue (same as Frontend Tools)",
      "clip": "ANTIGRAVITY-rn-06-FrontendTools",
-     "loom": "https://www.loom.com/share/cc429f71c00d4daf94530d3e5e12ab06",
+     "loom": "https://www.loom.com/share/50c88152189548a593684ba096c3ade6",
      "narration": "narration/scripts/ANTIGRAVITY-rn-06-FrontendTools.json",
      "shared": true,
-     "filmed": "2026-12-07"
+     "filmed": "2026-12-10"
     }
    ],
    "finding": {
@@ -753,8 +757,8 @@
     {
      "text": null,
      "clip": "ANTIGRAVITY-rn-18-SubAgents",
-     "loom": "https://www.loom.com/share/8b0cd8a15f3a4cebb1810cdae65c3a8e",
-     "filmed": "2026-12-08",
+     "loom": "https://www.loom.com/share/d3ed141b79f249f88b7525ffe3921dbb",
+     "filmed": "2026-12-10",
      "narration": "narration/scripts/ANTIGRAVITY-rn-18-SubAgents.json"
     }
    ],
