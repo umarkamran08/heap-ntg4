@@ -19,7 +19,7 @@ export const SKIP_RECORDING: Record<string, string> = {
 
 export const PAGES = definePages([
   {
-    id: 'quickstart',
+    id: 'quickstart', look: 'b', shape: 'doc',
     name: "Quickstart (React Native)",
     videoName: 'Quickstart',
     docPath: '',
@@ -321,7 +321,7 @@ export const PAGES = definePages([
     prompt: "Say hello in one short sentence",
   },
   {
-    id: 'subagents', shape: 'doc', // AUTORECORDER §2b A (owner 2026-12-03)
+    id: 'subagents', look: 'b', shape: 'doc', // AUTORECORDER §2b A (owner 2026-12-03)
     name: "Sub-agents",
     videoName: 'SubAgents',
     docPath: 'multi-agent/subagents',

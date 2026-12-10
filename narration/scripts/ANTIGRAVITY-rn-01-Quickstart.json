@@ -1,69 +1,19 @@
 {
  "clip": "ANTIGRAVITY-rn-01-Quickstart",
+ "mix": "b",
+ "speed": 0.9,
  "segments": [
   {
    "at": "doc",
-   "text": "So this is the React Native quickstart for Google Antigravity, and umm, there's an issue on it I want to report."
+   "text": "I'm on the React Native quickstart for Google Antigravity, and I'm reporting an issue."
   },
   {
    "at": "evidence",
-   "text": "So this is the runtime the page gives you, and it only registers a built in OpenAI agent, uh, there's no Antigravity agent anywhere in it."
+   "text": "The problem is this snippet, it sets up the built-in agent, uh, not the Antigravity one."
   },
   {
    "at": "+",
-   "text": "Yeah, so keep that one in mind, umm, because that's the only agent the whole quickstart ever sets up."
-  },
-  {
-   "at": "ide",
-   "text": "Ok so here's my app, the app file and the chat screen are copied straight from the page."
-  },
-  {
-   "at": "versions",
-   "text": "And these are the versions it installed today, umm, the CopilotKit packages straight from npm."
-  },
-  {
-   "at": "+",
-   "text": "And umm, the server file is the page's runtime, with that same OpenAI model, plus the index file from the page."
-  },
-  {
-   "at": "+",
-   "text": "So nothing in here talks to Antigravity at all, it's, uh, just the OpenAI model from the page."
-  },
-  {
-   "at": "demo",
-   "text": "Alright, let's launch it."
-  },
-  {
-   "at": "action",
-   "text": "So the app's open on the quickstart screen, uh, just the chat from the page, nothing else on it."
-  },
-  {
-   "at": "action#2",
-   "text": "I'm asking it to say hello, so, umm, an Antigravity agent should answer."
-  },
-  {
-   "at": "sent",
-   "text": "Ok, waiting on a reply."
-  },
-  {
-   "at": "waiting",
-   "text": "Hmm, taking a sec."
-  },
-  {
-   "at": "result",
-   "text": "And yeah, it answers, but that's the built in OpenAI agent, not Antigravity."
-  },
-  {
-   "at": "+",
-   "text": "So the chat itself works fine, umm, it's just not the agent this page is supposed to be about."
-  },
-  {
-   "at": "notepad",
-   "text": "So basically, the quickstart should get you chatting with an Antigravity agent, but it never shows how to serve one or hook it into the runtime, so I had to guess the backend."
-  },
-  {
-   "at": "+",
-   "text": "That's what's going on here, could you have a look, thanks."
+   "text": "So please add the Antigravity setup. Thank you."
   }
  ],
  "page": "quickstart"

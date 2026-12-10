@@ -94,7 +94,7 @@
    "child": false,
    "docPath": "",
    "reachable": "sidebar",
-   "status": "❌",
+   "status": "⚠️",
    "findings": [
     1,
     3
@@ -107,7 +107,7 @@
    },
    "added": "2026-11-18",
    "notes": [
-    "Issue: only registers a built-in OpenAI agent, never connects the Antigravity agent."
+    "Issue: works, but only on the built-in agent; the Antigravity setup is missing."
    ],
    "links": [
     {
@@ -122,8 +122,8 @@
     "level": 1,
     "evidence": [
      {
-      "text": "model: \"openai:gpt-6-luna\",",
-      "caption": "Only a built-in OpenAI agent; no Antigravity agent (FINDINGS.md #1)"
+      "text": "default: new BuiltInAgent({",
+      "caption": "Only the built-in agent; the Antigravity setup is missing"
      }
     ],
     "note": [
@@ -618,7 +618,7 @@
    "child": true,
    "docPath": "human-in-the-loop/useInterrupt",
    "reachable": "sidebar",
-   "status": "N/A",
+   "status": "❌",
    "findings": [
     11
    ],
@@ -718,7 +718,7 @@
    "child": false,
    "docPath": "webmcp",
    "reachable": "sidebar",
-   "status": "N/A",
+   "status": "❌",
    "findings": [
     8
    ],
@@ -730,7 +730,7 @@
    },
    "added": "2026-11-18",
    "notes": [
-    "Note: WebMCP is a no-op on React Native."
+    "Note: page says it's not available on React Native (a no-op there)."
    ]
   },
   {
@@ -768,8 +768,9 @@
     "level": 1,
     "evidence": [
      {
-      "text": "On the frontend, the delegation log is a reactive render of the",
-      "caption": "No frontend code for the log (FINDINGS.md #14)"
+      "text": "import React from \"react\";",
+      "clickTab": "Code > delegation-log.tsx",
+      "caption": "The delegation log code is web React, no React Native version"
      }
     ],
     "note": [
