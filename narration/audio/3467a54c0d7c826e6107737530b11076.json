@@ -1,0 +1,11 @@
+{
+ "text": "So the chat works, it's just not talking to Antigravity. Please add that setup. Thank you.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 7.955,
+ "file": "3467a54c0d7c826e6107737530b11076.mp3",
+ "clip": "ANTIGRAVITY-rn-01-Quickstart",
+ "at": "+",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

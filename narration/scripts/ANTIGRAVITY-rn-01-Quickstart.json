@@ -9,11 +9,11 @@
   },
   {
    "at": "evidence",
-   "text": "The problem is this snippet, it sets up the built-in agent, uh, not the Antigravity one."
+   "text": "So the runtime here should register your Antigravity agent. But what it registers is, uh, CopilotKit's own built-in agent."
   },
   {
    "at": "+",
-   "text": "So please add the Antigravity setup. Thank you."
+   "text": "So the chat works, it's just not talking to Antigravity. Please add that setup. Thank you."
   }
  ],
  "page": "quickstart"
