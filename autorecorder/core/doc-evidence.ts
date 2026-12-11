@@ -754,6 +754,14 @@ async function lineSpan(target: Locator, text: string): Promise<TextSpan | null>
         if (Math.abs(r.top - rz.top) > 3) break;
         if (!/\s/.test(full[i])) eBox = r;
       }
+      // A line that runs past its code box's own horizontal scroll: a drag let go outside the box selects the
+      // rest of the page (heap-ntg4 hitl, 2026-12-11). Keep to the evidence text then.
+      for (let e: HTMLElement | null = el as HTMLElement; e && e !== document.body; e = e.parentElement) {
+        const ox = getComputedStyle(e).overflowX;
+        if ((ox !== 'auto' && ox !== 'scroll') || e.scrollWidth <= e.clientWidth + 1) continue;
+        const b = e.getBoundingClientRect();
+        if (eBox.right > b.right - 12 || sBox.left < b.left) return null;
+      }
       return { sx: sBox.left + 1, sy: sBox.top + sBox.height / 2, ex: eBox.right - 1, ey: eBox.top + eBox.height / 2 };
     }, text)
     .catch(() => null);

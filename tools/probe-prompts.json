@@ -117,10 +117,11 @@
         "waitfor": "Tue 9 AM"
       },
       {
-        "wait": 8
+        "voiceLeft": 7500
       },
       {
-        "tap": "Tue 9 AM"
+        "tap": "Tue 9 AM",
+        "result": true
       },
       {
         "wait": 30

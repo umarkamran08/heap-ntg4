@@ -597,7 +597,7 @@
     "level": 1,
     "evidence": [
      {
-      "text": "onPress={() => respond?.({ chosen_time: slot.iso, chosen_label: slot.label })}",
+      "text": "onPress={() => respond?.({ chosen_time: slot.iso",
       "caption": "Tapping a slot never completes (FINDINGS.md #10)"
      }
     ],

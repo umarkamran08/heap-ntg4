@@ -45,7 +45,7 @@
    "text": "Now if I tap one of these times, the agent should, uh, get it and confirm the meeting in the chat."
   },
   {
-   "at": "+",
+   "at": "result#2",
    "text": "But as you can see nothing happens, the card just stays open, and there's no reply."
   },
   {

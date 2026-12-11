@@ -42,7 +42,7 @@ const SEND_LABEL: Record<string, string> = {
 /** Steps after the reply settles: tap a node by its text, wait N seconds, or wait until a text shows up. */
 type ThenStep = { tap?: string; wait?: number; waitfor?: string; timeout?: number; /** device px: x1,y1,x2,y2 */ swipe?: [number, number, number, number];
   /** HARNESS: press Back only while the soft keyboard is up (it covered the swipe area) */ hideKeyboard?: boolean;
-  /** HARNESS: swipe the sheet up (up to N times) until a text field shows; CI's emulator is slower and smaller than the local one */ revealInput?: number };
+  /** HARNESS: swipe the sheet up (up to N times) until a text field shows; CI's emulator is slower and smaller than the local one */ revealInput?: number; /** see runStep */ voiceLeft?: number; /** see runStep */ result?: boolean };
 type PromptCfg = { prompt?: string; tap?: string; settle?: number; timeout?: number; noInput?: boolean; then?: ThenStep[];
   /** steps before typing (e.g. open a modal) */ before?: ThenStep[]; /** which text field is the chat composer */ input?: 'first' | 'last';
   /** HARNESS: hide the soft keyboard before tapping Send (the doc's composer sits under the keyboard; a person closes it first) */ hideKeyboardBeforeSend?: boolean };
@@ -183,6 +183,9 @@ async function waitForText(label: string, timeoutS: number): Promise<UiNode | un
 }
 /** One before/then step: wait for a text, tap a node by its text (glide-click on the mirror), or wait. */
 async function runStep(page: Page, step: ThenStep, ctx: ActionContext): Promise<void> {
+  // Hold until at most this much of the `result` line and its `+` lines is left, so the tap lands under its own line.
+  let tapped = false;
+  if (step.voiceLeft) await sleep(Math.max(0, voiceHoldMs('result') - step.voiceLeft));
   if (step.waitfor) {
     const n = await waitForText(step.waitfor, step.timeout ?? 60);
     logAction('waitfor', step.waitfor, n ? 'ok' : 'timeout');
@@ -190,10 +193,12 @@ async function runStep(page: Page, step: ThenStep, ctx: ActionContext): Promise<
   }
   if (step.tap) {
     const n = await waitForText(step.tap, step.timeout ?? 10);
-    if (n) { const d = deviceSize(dump().nodes); await tapNode(page, n, step.tap, d.w, d.h); }
+    if (n) { const d = deviceSize(dump().nodes); await tapNode(page, n, step.tap, d.w, d.h); tapped = true; }
     else ctx.warn(`No "${step.tap}" on screen to tap`);
     await sleep(1500);
   }
+  // The script's next `result#n` line (e.g. "nothing happens") starts only after this tap, never before it.
+  if (step.result && tapped) { await voiceGate('result'); mark('result', step.tap ?? ''); }
   if (step.hideKeyboard && /mInputShown=true/.test(sh('dumpsys input_method'))) { sh('input keyevent 4'); logAction('key', 'back (hide keyboard)'); await sleep(1000); }
   if (step.swipe) { const [a, b, c, d] = toDevicePx(step.swipe); sh(`input swipe ${a} ${b} ${c} ${d} 600`); logAction('swipe', `${a},${b},${c},${d}`); await sleep(1500); }
   if (step.revealInput) {
