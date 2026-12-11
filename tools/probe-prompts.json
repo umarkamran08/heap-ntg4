@@ -117,6 +117,9 @@
         "waitfor": "Tue 9 AM"
       },
       {
+        "hideKeyboard": true
+      },
+      {
         "voiceLeft": 7500
       },
       {
