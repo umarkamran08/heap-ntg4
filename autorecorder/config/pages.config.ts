@@ -201,7 +201,7 @@ export const PAGES = definePages([
     prompt: "Say hello in one short sentence",
   },
   {
-    id: 'shared-state-rendering',
+    id: 'shared-state-rendering', look: 'b', shape: 'doc', findingFlow: 'v2', // AUTORECORDER §2b A: doc + evidence only (owner 2026-12-12)
     name: "Render agent state in your app",
     videoName: 'RenderAgentStateInYourApp',
     docPath: 'shared-state/rendering-in-app',

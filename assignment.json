@@ -507,7 +507,7 @@
    },
    "added": "2026-11-18",
    "notes": [
-    "Issue: same Worklets crash on every chat reply as Frontend Tools."
+    "Issue: frontend only, nothing on the page for the Antigravity agent to add a task to the board; the chat also hits the same Worklets crash on every reply as Frontend Tools."
    ],
    "links": [
     {
@@ -523,8 +523,13 @@
     "level": 1,
     "evidence": [
      {
-      "text": "A typical layout shows the board as the main screen and the chat in a bottom sheet",
-      "caption": "The bottom-sheet chat this layout uses crashes on every reply today (FINDINGS.md #17)"
+      "text": "Ask the agent to add a task called \"Write the launch post\". A new item appears on the board.",
+      "select": "A new item appears on the board."
+     },
+     {
+      "text": "Each time the agent changes its state, whether from a tool call, a step in your agent",
+      "select": "whether from a tool call, a step in your agent",
+      "caption": "No agent tool or Antigravity setup on the page writes the board's items; the bottom-sheet chat also crashes on every reply today (FINDINGS.md #17)"
      }
     ],
     "note": [
