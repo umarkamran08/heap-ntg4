@@ -113,8 +113,8 @@
     {
      "text": null,
      "clip": "ANTIGRAVITY-rn-01-Quickstart",
-     "loom": "https://www.loom.com/share/ecf3e5b55f96452c9f04269fb7c116dc",
-     "filmed": "2026-12-09",
+     "loom": "https://www.loom.com/share/3fa6de7db1dd40be814d88cde283f40d",
+     "filmed": "2026-12-11",
      "narration": "narration/scripts/ANTIGRAVITY-rn-01-Quickstart.json"
     }
    ],
@@ -597,7 +597,7 @@
     "level": 1,
     "evidence": [
      {
-      "text": "Tap a slot, and the agent confirms the time you picked",
+      "text": "onPress={() => respond?.({ chosen_time: slot.iso, chosen_label: slot.label })}",
       "caption": "Tapping a slot never completes (FINDINGS.md #10)"
      }
     ],
@@ -759,8 +759,8 @@
     {
      "text": null,
      "clip": "ANTIGRAVITY-rn-18-SubAgents",
-     "loom": "https://www.loom.com/share/d3ed141b79f249f88b7525ffe3921dbb",
-     "filmed": "2026-12-09",
+     "loom": "https://www.loom.com/share/142cc345c0034dac83348a04dc6f7050",
+     "filmed": "2026-12-11",
      "narration": "narration/scripts/ANTIGRAVITY-rn-18-SubAgents.json"
     }
    ],

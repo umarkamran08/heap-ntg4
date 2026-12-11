@@ -1,98 +1,56 @@
 {
  "clip": "ANTIGRAVITY-rn-13-HitlOverview",
+ "page": "hitl",
+ "mix": "b",
+ "speed": 0.9,
  "segments": [
   {
    "at": "doc",
-   "text": "So this is the human in the loop page, Google Antigravity on React Native, and umm, it doesn't work the way it says."
+   "text": "I'm on the Human in the Loop page, Antigravity on React Native, and I'm reporting an issue."
   },
   {
    "at": "evidence",
-   "text": "So right here it says, tap a slot, and the agent confirms the time you picked. That's the bit that, uh, never happens."
-  },
-  {
-   "at": "+",
-   "text": "Yeah, so keep that one in mind."
+   "text": "So this line is supposed to send the time I pick back to the agent."
   },
   {
    "at": "ide",
-   "text": "Ok so here's my project, the app and the meeting approval hook are from the page."
-  },
-  {
-   "at": "added",
-   "text": "And this runtime file isn't on the page at all, so, umm, I added one from the quickstart."
-  },
-  {
-   "at": "+",
-   "text": "And there's the meeting approval card, umm, copied the same as the doc, nothing changed in it."
+   "text": "This is my project, so this is the app, and this one is the agent,"
   },
   {
    "at": "versions",
-   "text": "And these are the versions it installed today."
+   "text": "and these are the CopilotKit versions I'm on."
   },
   {
    "at": "demo",
-   "text": "Alright, let's start the app."
+   "text": "So moving to the demo,"
   },
   {
    "at": "action",
-   "text": "So the app's open on the human in the loop screen, uh, just the chat, the slot card should show up in there."
+   "text": "this is the app, it's just a chat, and the card with the times should come up in here."
   },
   {
    "at": "action#2",
-   "text": "I'm asking it to book a meeting with Alex, so the agent should pause and ask me to pick a time."
-  },
-  {
-   "at": "sent",
-   "text": "Ok, umm, let's see."
-  },
-  {
-   "at": "waiting",
-   "text": "Hmm, taking a sec."
+   "text": "So if I ask it to book a meeting with Alex, it should ask me for a time."
   },
   {
    "at": "result",
-   "text": "Ok, the slot card comes up fine, Tuesday nine, Wednesday two, or none of these work."
+   "text": "So the card comes up fine, and it's showing me the times I can pick for the meeting."
   },
   {
    "at": "+",
-   "text": "So now I'll tap one of the slots, and, uh, the agent should come back and confirm the time."
+   "text": "So that part works, the agent did stop and it's waiting for my answer, the way the page says."
   },
   {
    "at": "+",
-   "text": "And, hmm, nothing. No done line, no reply, the card just stays open."
+   "text": "Now if I tap one of these times, the agent should, uh, get it and confirm the meeting in the chat."
   },
   {
    "at": "+",
-   "text": "I'll give it a bit longer, just to be sure it's not, umm, just slow."
+   "text": "But as you can see nothing happens, the card just stays open, and there's no reply."
   },
   {
    "at": "+",
-   "text": "Yeah, still nothing. The tap doesn't send anything back, so the agent never hears which slot I picked."
-  },
-  {
-   "at": "+",
-   "text": "And the run just sits there, paused, waiting for an answer that never comes."
-  },
-  {
-   "at": "+",
-   "text": "I'm, umm, just gonna wait a little more here, so it's clear the agent really isn't coming back."
-  },
-  {
-   "at": "+",
-   "text": "Normally the agent would answer right after the tap, something like, ok, booked for Tuesday at nine."
-  },
-  {
-   "at": "+",
-   "text": "But yeah, uh, the card's still sitting there and the chat hasn't moved at all."
-  },
-  {
-   "at": "notepad",
-   "text": "So basically, picking a slot should send the answer back and get a confirmation, but nothing goes back to the agent and the run stays paused."
-  },
-  {
-   "at": "+",
-   "text": "That's what I found here, could someone take a look, thanks."
+   "text": "So please look into this one. Thank you."
   }
- ],
- "page": "hitl"
+ ]
 }

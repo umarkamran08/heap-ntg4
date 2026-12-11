@@ -1,0 +1,11 @@
+{
+ "text": "So that part works, the agent did stop and it's waiting for my answer, the way the page says.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 6.871,
+ "file": "bca1226a166d47ce145db84f44afc4cf.mp3",
+ "clip": "ANTIGRAVITY-rn-13-HitlOverview",
+ "at": "+",
+ "speed": 0.9,
+ "speedVia": "fish"
+}
