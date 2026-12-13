@@ -10,6 +10,10 @@
    "text": "Right here it says the rendered chat from the components entry has streaming, tool calls and interrupts all wired up, which, uh, is exactly the part that falls over."
   },
   {
+   "at": "also",
+   "text": "And the markdown rendering page has this same issue, umm, its chat throws that same worklets red box on the reply."
+  },
+  {
    "at": "ide",
    "text": "So this is my app, it switches between the page's examples."
   },
@@ -52,10 +56,6 @@
   {
    "at": "+",
    "text": "Uh, same crash as on frontend tools and the other pages using this chat."
-  },
-  {
-   "at": "also",
-   "text": "And the markdown rendering page has this same issue, umm, its chat throws that same worklets red box on the reply."
   },
   {
    "at": "notepad",

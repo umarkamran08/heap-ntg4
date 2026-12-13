@@ -1,12 +1,11 @@
 {
  "root": "react-native/google-antigravity",
- "savedAt": "2026-12-09",
+ "savedAt": "2026-12-13",
  "pages": {
   "/react-native/google-antigravity": [
    "/react-native/google-antigravity/backend/copilot-runtime",
    "/react-native/google-antigravity/build-with-agents",
-   "/react-native/google-antigravity/cli",
-   "/react-native/google-antigravity/inspector"
+   "/react-native/google-antigravity/cli"
   ],
   "/react-native/google-antigravity/multi-agent/subagents": [
    "/react-native/google-antigravity/shared-state",

@@ -723,11 +723,10 @@
    "group": null,
    "child": false,
    "docPath": "webmcp",
-   "reachable": "sidebar",
+   "reachable": "none",
+   "removed": "2026-12-13: doc page gone (308 to the React Native root, WebMCP removed from the sidebar, no new URL); dropped from report and recording, FINDINGS #8 closed (DRIFT section 3)",
    "status": "❌",
-   "findings": [
-    8
-   ],
+   "findings": [],
    "block": null,
    "review": {
     "verdict": null,

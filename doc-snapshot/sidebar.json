@@ -1,6 +1,6 @@
 {
  "root": "react-native/google-antigravity",
- "savedAt": "2026-12-07",
+ "savedAt": "2026-12-13",
  "pages": [
   {
    "url": "/react-native/google-antigravity",
@@ -26,11 +26,6 @@
    "url": "/react-native/google-antigravity/generative-ui",
    "name": "Overview",
    "group": "Generative UI"
-  },
-  {
-   "url": "/react-native/google-antigravity/webmcp",
-   "name": "WebMCP",
-   "group": "Interactivity > Human-in-the-loop"
   },
   {
    "url": "/react-native/google-antigravity/multi-agent/subagents",
@@ -111,16 +106,6 @@
    "url": "/react-native/google-antigravity/human-in-the-loop/governed-actions",
    "name": "Governed Action Approval UI",
    "group": "Interactivity > Human-in-the-loop"
-  },
-  {
-   "url": "/react-native/google-antigravity/inspector",
-   "name": "Inspector",
-   "group": "Backend > Debugging"
-  },
-  {
-   "url": "/react-native/google-antigravity/vs-code-extension",
-   "name": "VS Code Extension",
-   "group": "Backend > Debugging"
   }
  ]
 }

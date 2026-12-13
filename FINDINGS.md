@@ -2,7 +2,7 @@
 
 Open doc defects on the React Native section of the Google Antigravity docs (Android emulator; iOS not testable on Windows).
 
-Stack: @copilotkit/react-native 1.92.0, @copilotkit/runtime 1.92.0 (npm latest, CI 2026-12-09), react-native 0.88.1, zod 3.25.76, react-native-get-random-values 2.1.0, react-native-streamdown 0.3.0, react-native-worklets 0.14.1, react-native-reanimated 4.8.1, expo-file-system 58.0.17 · ag-ui-antigravity 0.2.1, google-antigravity 0.1.24, google-genai 3.8.0 (CI 2026-12-09) · Node 26.7.0, npm 11 · Windows 11 Pro, Android emulator API 36 x86_64 · docs https://docs.copilotkit.ai/react-native/google-antigravity, snapshot 2026-11-18
+Stack: @copilotkit/react-native 1.92.0, @copilotkit/runtime 1.92.0 (npm latest, CI 2026-12-09), react-native 0.88.1, zod 3.25.76, react-native-get-random-values 2.1.0, react-native-streamdown 0.3.0, react-native-worklets 0.14.1, react-native-reanimated 4.8.1, expo-file-system 58.0.17 · ag-ui-antigravity 0.2.1, google-antigravity 0.1.24, google-genai 3.8.0 (CI 2026-12-09) · Node 26.7.0, npm 11 · Windows 11 Pro, Android emulator API 36 x86_64 · docs https://docs.copilotkit.ai/react-native/google-antigravity, snapshot 2026-11-18, drift-checked 2026-12-13
 
 ### [React Native (Quickstart)](https://docs.copilotkit.ai/react-native/google-antigravity)
 
@@ -43,11 +43,6 @@ Stack: @copilotkit/react-native 1.92.0, @copilotkit/runtime 1.92.0 (npm latest, 
 
 **Minor notes**
 - #7 The agent prompt also tells the model to call `render_pie_chart`, which the frontend never registers.
-
-### [WebMCP](https://docs.copilotkit.ai/react-native/google-antigravity/webmcp)
-
-**Build-only**
-- #8 The snippets call `searchOrders(status)` and `deleteOrder(orderId)`, never defined (TS2304); the `DeleteOrder.tsx` snippet (added 2026-12-07) imports the web package `@copilotkit/react-core/v2`. The page itself says WebMCP is a no-op on React Native.
 
 ### [Multimodal Attachments](https://docs.copilotkit.ai/react-native/google-antigravity/multimodal-attachments)
 
