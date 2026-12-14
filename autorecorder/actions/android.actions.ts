@@ -259,7 +259,8 @@ async function attachFile(page: Page, a: NonNullable<ThenStep['attach']>, ctx: A
     if (!(await waitForText(a.pick, 20))) {
       logAction('screen', `picker ${i + 1}: no "${a.pick}"`, 'error', { texts: texts(dump().nodes).slice(0, 20) });
       ctx.warn(`"${a.pick}" never showed in the picker`);
-      sh('input keyevent 4'); await sleep(1500); // close the picker (or a picker that never opened: Back on the page is harmless)
+      // close the picker; when it never opened (the page's own Attach still on screen), Back would leave the app
+      if (!findText(dump().nodes, a.open)) { sh('input keyevent 4'); await sleep(1500); }
       continue;
     }
     await runStep(page, { tap: a.pick }, ctx);
