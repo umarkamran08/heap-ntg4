@@ -675,7 +675,7 @@
    "child": true,
    "docPath": "human-in-the-loop/governed-actions",
    "reachable": "sidebar",
-   "status": "❌",
+   "status": "✅",
    "findings": [
     13,
     17
@@ -688,33 +688,16 @@
    },
    "added": "2026-11-18",
    "notes": [
-    "Issue: same Worklets crash on every chat reply as Frontend Tools."
+    "Note: the page shows only a LangGraph agent; the card works with an Antigravity agent."
    ],
    "links": [
     {
-     "text": "Issue (same as Frontend Tools)",
-     "clip": "ANTIGRAVITY-rn-06-FrontendTools",
-     "loom": "https://www.loom.com/share/50c88152189548a593684ba096c3ade6",
-     "narration": "narration/scripts/ANTIGRAVITY-rn-06-FrontendTools.json",
-     "shared": true,
-     "filmed": "2026-12-09"
+     "text": null,
+     "clip": "ANTIGRAVITY-rn-16-GovernedActionApprovalUi",
+     "loom": "https://www.loom.com/share/dea4e4a071f04c0793939b3fbf7385fc",
+     "filmed": "2026-12-14"
     }
-   ],
-   "finding": {
-    "level": 1,
-    "evidence": [
-     {
-      "text": "draws the card after the last message",
-      "caption": "The rendered chat that should draw the approval card crashes on every reply today (FINDINGS.md #17)"
-     }
-    ],
-    "note": [
-     "page says the rendered chat from components draws the approval card after the last message",
-     "following the install steps today gets the newest copilotkit and every agent reply crashes with a red box, worklets remote function error",
-     "same crash as frontend tools, the same reanimated and worklets peers worked on the older copilotkit",
-     "so the page as written gets u the crash, nothing from the page ever renders"
-    ]
-   }
+   ]
   },
   {
    "id": "webmcp",

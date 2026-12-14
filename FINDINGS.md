@@ -71,6 +71,7 @@ Stack: @copilotkit/react-native 1.92.0, @copilotkit/runtime 1.92.0 (npm latest, 
 ### [Governed Action Approval UI](https://docs.copilotkit.ai/react-native/google-antigravity/human-in-the-loop/governed-actions)
 
 **Minor notes**
+- Owner decision 2026-12-14: kept ✅. The approval card renders (CI 2026-12-14, 2 runs). After REJECT, the Worklets crash (#17) still shows a red box; the clip ends before it.
 - #13 The only agent shown is LangGraph (`interrupt()`, `deliver_email` undefined); a quickstart-style Antigravity agent whose prompt names `approve_governed_action` (`backend/agents/rn_governed_actions.py`, HARNESS) works: REJECT gets "The email was not sent because approval was not granted."
 
 ### [Sub-agents](https://docs.copilotkit.ai/react-native/google-antigravity/multi-agent/subagents)
