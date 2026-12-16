@@ -2,7 +2,7 @@
 
 Open doc defects on the React Native section of the Google Antigravity docs (Android emulator; iOS not testable on Windows).
 
-Stack: @copilotkit/react-native 1.92.0, @copilotkit/runtime 1.92.0 (npm latest, CI 2026-12-09), react-native 0.88.1, zod 3.25.76, react-native-get-random-values 2.1.0, react-native-streamdown 0.3.0, react-native-worklets 0.14.1, react-native-reanimated 4.8.1, expo-file-system 58.0.17 · ag-ui-antigravity 0.2.1, google-antigravity 0.1.24, google-genai 3.8.0 (CI 2026-12-09) · Node 26.7.0, npm 11 · Windows 11 Pro, Android emulator API 36 x86_64 · docs https://docs.copilotkit.ai/react-native/google-antigravity, snapshot 2026-11-18, drift-checked 2026-12-13
+Stack: @copilotkit/react-native 1.93.0, @copilotkit/runtime 1.93.0 (npm latest, CI 2026-12-16), react-native 0.88.1, zod 3.25.76, react-native-get-random-values 2.1.0, react-native-streamdown 0.3.0, react-native-worklets 0.14.1, react-native-reanimated 4.8.1, expo-file-system 58.0.17 · ag-ui-antigravity 0.2.2, google-antigravity 0.1.24, google-genai 3.10.0 (CI 2026-12-16) · Node 26.7.0, npm 11 · Windows 11 Pro, Android emulator API 36 x86_64 · docs https://docs.copilotkit.ai/react-native/google-antigravity, snapshot 2026-11-18, drift-checked 2026-12-13
 
 ### [React Native (Quickstart)](https://docs.copilotkit.ai/react-native/google-antigravity)
 
@@ -56,6 +56,7 @@ Stack: @copilotkit/react-native 1.92.0, @copilotkit/runtime 1.92.0 (npm latest, 
 **#10 Tapping a slot does nothing: no confirmation, card stays open.**
 - **Doc:** "Tap a slot, and the agent confirms the time you picked."
 - **Result:** the card "Pick a time for Launch" with "Tue 9 AM" / "Wed 2 PM" / "None of these work" appears; tapping a slot sends no follow-up request to the agent (only the first `POST /hitl` in the backend log), the card never shows `Done:` and no assistant message appears. Probed 2026-11-20 after the bridge fix: 1/1 with the page's agent (`agents._common.build`), 2/2 with a plain `AntigravityAgent` and the same prompt. The same `useHumanInTheLoop` pattern resolves on Governed Actions, so the gap is in this page's sample on React Native.
+- **2026-12-15/16 (CopilotKit 1.92.1 and 1.93.0, 2 CI runs agree):** the tap now resolves (the card shows `Done: {"chosen_time":...,"chosen_label":"Tue 9 AM"}` and the agent gets the result), then the Worklets red box of #17 covers the app and no confirmation appears. Page still ❌; the 2026-12-14 clip and narration (tap does nothing) need a retake.
 - Minor: `agents._common` is never shown; the agent prompt says `book_call` while the frontend registers `schedule_meeting` (the model still calls it).
 
 ### [Pausing the Agent for Input](https://docs.copilotkit.ai/react-native/google-antigravity/human-in-the-loop/useInterrupt)

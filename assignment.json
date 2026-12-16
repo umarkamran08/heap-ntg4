@@ -5,13 +5,13 @@
  "repo": "Antigravity-ReactNative",
  "docBase": "https://docs.copilotkit.ai/react-native/google-antigravity/",
  "versions": {
-  "@copilotkit/react-native": "1.91.0",
-  "@copilotkit/runtime": "1.91.0",
+  "@copilotkit/react-native": "1.93.0",
+  "@copilotkit/runtime": "1.93.0",
   "react-native": "0.88.1",
   "zod": "3.25.76",
-  "ag-ui-antigravity": "0.2.1",
+  "ag-ui-antigravity": "0.2.2",
   "google-antigravity": "0.1.24",
-  "google-genai": "3.7.0"
+  "google-genai": "3.10.0"
  },
  "testedContext": {
   "os": "Microsoft Windows 11 Pro",
@@ -113,8 +113,8 @@
     {
      "text": null,
      "clip": "ANTIGRAVITY-rn-01-Quickstart",
-     "loom": "https://www.loom.com/share/87480ae247f94067b7c070754877fed7",
-     "filmed": "2026-12-14",
+     "loom": "https://www.loom.com/share/76b73504eb6a4c308835079a6e142a5a",
+     "filmed": "2026-12-16",
      "narration": "narration/scripts/ANTIGRAVITY-rn-01-Quickstart.json"
     }
    ],
@@ -164,9 +164,9 @@
     {
      "text": null,
      "clip": "ANTIGRAVITY-rn-02-PrebuiltComponents",
-     "filmed": "2026-12-14",
+     "filmed": "2026-12-16",
      "narration": "narration/scripts/ANTIGRAVITY-rn-02-PrebuiltComponents.json",
-     "loom": "https://www.loom.com/share/b0ffd2ecd729454a869e2afb05b78f85"
+     "loom": "https://www.loom.com/share/dc27523494d745a7b360536a7572a6e7"
     }
    ],
    "finding": {
@@ -258,8 +258,8 @@
     {
      "text": null,
      "clip": "ANTIGRAVITY-rn-04-HeadlessUi",
-     "loom": "https://www.loom.com/share/e2843ffdd6c24046bb76167601eff344",
-     "filmed": "2026-12-14"
+     "loom": "https://www.loom.com/share/713d5ef654f3459f8e1e5275fd6b622d",
+     "filmed": "2026-12-16"
     }
    ]
   },
@@ -287,8 +287,8 @@
     {
      "text": null,
      "clip": "ANTIGRAVITY-rn-05-MultimodalAttachments",
-     "loom": "https://www.loom.com/share/bf1c4f4a5c0d4ef9b59199a70defad17",
-     "filmed": "2026-12-14"
+     "loom": "https://www.loom.com/share/99d905b27939498c9c0dfc45f60490c4",
+     "filmed": "2026-12-16"
     }
    ]
   },
@@ -320,10 +320,10 @@
     {
      "text": "Issue",
      "clip": "ANTIGRAVITY-rn-06-FrontendTools",
-     "loom": "https://www.loom.com/share/13588b2049134e1ba1ca19e539190563",
+     "loom": "https://www.loom.com/share/2aa88c9d39b44a71bce95556eabb4874",
      "narration": "narration/scripts/ANTIGRAVITY-rn-06-FrontendTools.json",
      "shared": true,
-     "filmed": "2026-12-14"
+     "filmed": "2026-12-16"
     }
    ],
    "finding": {
@@ -391,9 +391,9 @@
     {
      "text": null,
      "clip": "ANTIGRAVITY-rn-08-ComponentsAsTools",
-     "filmed": "2026-12-14",
+     "filmed": "2026-12-16",
      "narration": "narration/scripts/ANTIGRAVITY-rn-08-ComponentsAsTools.json",
-     "loom": "https://www.loom.com/share/21d6441d44a0442086bbab7dfd01c6ad"
+     "loom": "https://www.loom.com/share/4342f8d5c28e42c884d18744d3c4fc53"
     }
    ],
    "finding": {
@@ -439,9 +439,9 @@
     {
      "text": null,
      "clip": "ANTIGRAVITY-rn-09-ToolCallRendering",
-     "filmed": "2026-12-14",
+     "filmed": "2026-12-16",
      "narration": "narration/scripts/ANTIGRAVITY-rn-09-ToolCallRendering.json",
-     "loom": "https://www.loom.com/share/e36680741ab244e9a9b3574757a79b2d"
+     "loom": "https://www.loom.com/share/a08aea13bb3c41708273a2df139a1110"
     }
    ],
    "finding": {
@@ -482,8 +482,8 @@
     {
      "text": null,
      "clip": "ANTIGRAVITY-rn-10-SharedState",
-     "loom": "https://www.loom.com/share/76884161b05847a69fc767a43bb17102",
-     "filmed": "2026-12-14"
+     "loom": "https://www.loom.com/share/cc0d88ea44f044e384093702cf804f9e",
+     "filmed": "2026-12-16"
     }
    ]
   },
@@ -514,10 +514,10 @@
     {
      "text": "Issue (same as Frontend Tools)",
      "clip": "ANTIGRAVITY-rn-06-FrontendTools",
-     "loom": "https://www.loom.com/share/13588b2049134e1ba1ca19e539190563",
+     "loom": "https://www.loom.com/share/2aa88c9d39b44a71bce95556eabb4874",
      "narration": "narration/scripts/ANTIGRAVITY-rn-06-FrontendTools.json",
      "shared": true,
-     "filmed": "2026-12-14"
+     "filmed": "2026-12-16"
     }
    ],
    "finding": {
@@ -563,8 +563,8 @@
     {
      "text": null,
      "clip": "ANTIGRAVITY-rn-12-AgentReadOnlyContext",
-     "loom": "https://www.loom.com/share/414a07e53160499d9beee9133ed14783",
-     "filmed": "2026-12-14"
+     "loom": "https://www.loom.com/share/2ddf23cf22544c5cbb76bcbd354f89e5",
+     "filmed": "2026-12-16"
     }
    ]
   },
@@ -588,7 +588,7 @@
    },
    "added": "2026-11-18",
    "notes": [
-    "Issue: tapping a slot does nothing, no resume request, card stays open."
+    "Issue: tapping a slot resolves the card, then the app crashes (Worklets red box) and no confirmation appears."
    ],
    "links": [
     {
@@ -662,8 +662,8 @@
     {
      "text": null,
      "clip": "ANTIGRAVITY-rn-15-HeadlessInterrupts",
-     "loom": "https://www.loom.com/share/7fa29767898f46619b0892b508cfc412",
-     "filmed": "2026-12-14"
+     "loom": "https://www.loom.com/share/bbfc64f4dbf7498680e6e5ba14f2a340",
+     "filmed": "2026-12-16"
     }
    ]
   },
@@ -747,8 +747,8 @@
     {
      "text": null,
      "clip": "ANTIGRAVITY-rn-18-SubAgents",
-     "loom": "https://www.loom.com/share/dca3b11d544944509c931f69d0867056",
-     "filmed": "2026-12-14",
+     "loom": "https://www.loom.com/share/8a22dd24856e4e77928a5b80d1d1e9bb",
+     "filmed": "2026-12-16",
      "narration": "narration/scripts/ANTIGRAVITY-rn-18-SubAgents.json"
     }
    ],
