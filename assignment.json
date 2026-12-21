@@ -5,13 +5,13 @@
  "repo": "Antigravity-ReactNative",
  "docBase": "https://docs.copilotkit.ai/react-native/google-antigravity/",
  "versions": {
-  "@copilotkit/react-native": "1.93.0",
-  "@copilotkit/runtime": "1.93.0",
+  "@copilotkit/react-native": "1.93.1",
+  "@copilotkit/runtime": "1.93.1",
   "react-native": "0.88.1",
   "zod": "3.25.76",
   "ag-ui-antigravity": "0.2.2",
   "google-antigravity": "0.1.24",
-  "google-genai": "3.10.0"
+  "google-genai": "3.12.0"
  },
  "testedContext": {
   "os": "Microsoft Windows 11 Pro",
@@ -113,8 +113,8 @@
     {
      "text": null,
      "clip": "ANTIGRAVITY-rn-01-Quickstart",
-     "loom": "https://www.loom.com/share/39d31199733644e7aa69c1c7730eb92f",
-     "filmed": "2026-12-18",
+     "loom": "https://www.loom.com/share/67879599909744c9b61cffae7ea2a2fe",
+     "filmed": "2026-12-21",
      "narration": "narration/scripts/ANTIGRAVITY-rn-01-Quickstart.json"
     }
    ],
@@ -164,9 +164,9 @@
     {
      "text": null,
      "clip": "ANTIGRAVITY-rn-02-PrebuiltComponents",
-     "filmed": "2026-12-18",
+     "filmed": "2026-12-21",
      "narration": "narration/scripts/ANTIGRAVITY-rn-02-PrebuiltComponents.json",
-     "loom": "https://www.loom.com/share/13b3be0cc08249b18eb54ebae9a30910"
+     "loom": "https://www.loom.com/share/4beccfb6c8204089a69fd646caf1a298"
     }
    ],
    "finding": {
@@ -258,8 +258,8 @@
     {
      "text": null,
      "clip": "ANTIGRAVITY-rn-04-HeadlessUi",
-     "loom": "https://www.loom.com/share/713d5ef654f3459f8e1e5275fd6b622d",
-     "filmed": "2026-12-16"
+     "loom": "https://www.loom.com/share/3e10873f07474b9b976eed881dc3e469",
+     "filmed": "2026-12-21"
     }
    ]
   },
@@ -287,8 +287,8 @@
     {
      "text": null,
      "clip": "ANTIGRAVITY-rn-05-MultimodalAttachments",
-     "loom": "https://www.loom.com/share/99d905b27939498c9c0dfc45f60490c4",
-     "filmed": "2026-12-16"
+     "loom": "https://www.loom.com/share/b841f53baf9e40c6876dea5b4ed8be99",
+     "filmed": "2026-12-21"
     }
    ]
   },
@@ -320,10 +320,10 @@
     {
      "text": "Issue",
      "clip": "ANTIGRAVITY-rn-06-FrontendTools",
-     "loom": "https://www.loom.com/share/f588cff196054a2b95fb34415f1bd81d",
+     "loom": "https://www.loom.com/share/a8255b93d4c04690b99b611c6294e1b1",
      "narration": "narration/scripts/ANTIGRAVITY-rn-06-FrontendTools.json",
      "shared": true,
-     "filmed": "2026-12-18"
+     "filmed": "2026-12-21"
     }
    ],
    "finding": {
@@ -331,12 +331,12 @@
     "evidence": [
      {
       "text": "needs @gorhom/bottom-sheet, react-native-gesture-handler, react-native-reanimated, and react-native-streamdown",
-      "caption": "Install line the reader follows: today it installs CopilotKit 1.92.0 and every reply crashes; the same reanimated/worklets peers work on 1.89 (FINDINGS.md #17)"
+      "caption": "Install line the reader follows: today it installs the newest CopilotKit and every reply crashes; the same reanimated/worklets peers work on 1.89 (FINDINGS.md #17)"
      }
     ],
     "note": [
      "page says the chat from components needs bottom sheet, gesture handler, reanimated and streamdown",
-     "following the page today installs copilotkit@1.92.0 and every agent reply crashes with a red box, worklets remend processor error",
+     "following the page today installs the newest copilotkit and every agent reply crashes with a red box, worklets remend processor error",
      "the same reanimated and worklets peers work fine on copilotkit@1.89",
      "so its the copilotkit 1.91+ updates that break the prebuilt chat, page as written gets u the crash"
     ]
@@ -391,9 +391,9 @@
     {
      "text": null,
      "clip": "ANTIGRAVITY-rn-08-ComponentsAsTools",
-     "filmed": "2026-12-18",
+     "filmed": "2026-12-21",
      "narration": "narration/scripts/ANTIGRAVITY-rn-08-ComponentsAsTools.json",
-     "loom": "https://www.loom.com/share/a39256cfafd942dab24081e10838bc64"
+     "loom": "https://www.loom.com/share/20eeac2cda5c4e109c1ceeb27c6cbd1d"
     }
    ],
    "finding": {
@@ -401,14 +401,14 @@
     "evidence": [
      {
       "text": "draw registered components for you",
-      "caption": "The rendered chat that should draw the component draws it, then crashes on every reply today (FINDINGS.md #17)"
+      "caption": "The rendered chat that should draw the component crashes on every reply today (FINDINGS.md #17)"
      }
     ],
     "note": [
      "page says the rendered chat from components draws ur registered components",
      "following the install steps today gets the newest copilotkit and every agent reply crashes with a red box, worklets remote function error",
      "same crash as frontend tools, the same reanimated and worklets peers worked on the older copilotkit",
-     "the component or card does render first, then the red box takes over as the text reply streams, so the page is unusable"
+     "the red box takes over as the text reply streams, so u never get to use the component or card and the page is unusable"
     ]
    }
   },
@@ -439,9 +439,9 @@
     {
      "text": null,
      "clip": "ANTIGRAVITY-rn-09-ToolCallRendering",
-     "filmed": "2026-12-18",
+     "filmed": "2026-12-21",
      "narration": "narration/scripts/ANTIGRAVITY-rn-09-ToolCallRendering.json",
-     "loom": "https://www.loom.com/share/31c74d77a7354e05b8dbdc15124490f5"
+     "loom": "https://www.loom.com/share/a9ae80f594884953a8b9502ed1f3a134"
     }
    ],
    "finding": {
@@ -449,14 +449,14 @@
     "evidence": [
      {
       "text": "draw tool calls with your renderers",
-      "caption": "The rendered chat that should draw tool calls draws it, then crashes on every reply today (FINDINGS.md #17)"
+      "caption": "The rendered chat that should draw tool calls crashes on every reply today (FINDINGS.md #17)"
      }
     ],
     "note": [
      "page says the rendered chat from components draws tool calls with ur renderers",
      "following the install steps today gets the newest copilotkit and every agent reply crashes with a red box, worklets remote function error",
      "same crash as frontend tools, the same reanimated and worklets peers worked on the older copilotkit",
-     "the component or card does render first, then the red box takes over as the text reply streams, so the page is unusable"
+     "the red box takes over as the text reply streams, so u never get to use the component or card and the page is unusable"
     ]
    }
   },
@@ -482,8 +482,8 @@
     {
      "text": null,
      "clip": "ANTIGRAVITY-rn-10-SharedState",
-     "loom": "https://www.loom.com/share/cc0d88ea44f044e384093702cf804f9e",
-     "filmed": "2026-12-16"
+     "loom": "https://www.loom.com/share/12c619ba41d24996b2b92d48083405a9",
+     "filmed": "2026-12-21"
     }
    ]
   },
@@ -514,10 +514,10 @@
     {
      "text": "Issue (same as Frontend Tools)",
      "clip": "ANTIGRAVITY-rn-06-FrontendTools",
-     "loom": "https://www.loom.com/share/f588cff196054a2b95fb34415f1bd81d",
+     "loom": "https://www.loom.com/share/a8255b93d4c04690b99b611c6294e1b1",
      "narration": "narration/scripts/ANTIGRAVITY-rn-06-FrontendTools.json",
      "shared": true,
-     "filmed": "2026-12-18"
+     "filmed": "2026-12-21"
     }
    ],
    "finding": {
@@ -563,8 +563,8 @@
     {
      "text": null,
      "clip": "ANTIGRAVITY-rn-12-AgentReadOnlyContext",
-     "loom": "https://www.loom.com/share/2ddf23cf22544c5cbb76bcbd354f89e5",
-     "filmed": "2026-12-16"
+     "loom": "https://www.loom.com/share/565226c95f01491ca5c46f3c47d6bd5e",
+     "filmed": "2026-12-21"
     }
    ]
   },
@@ -594,8 +594,8 @@
     {
      "text": null,
      "clip": "ANTIGRAVITY-rn-13-HitlOverview",
-     "loom": "https://www.loom.com/share/3bbef8c79fd04a86be2f493f0445fd56",
-     "filmed": "2026-12-14",
+     "loom": "https://www.loom.com/share/442ab538412547748ba56101e2d2f64f",
+     "filmed": "2026-12-21",
      "narration": "narration/scripts/ANTIGRAVITY-rn-13-HitlOverview.json"
     }
    ],
@@ -662,8 +662,8 @@
     {
      "text": null,
      "clip": "ANTIGRAVITY-rn-15-HeadlessInterrupts",
-     "loom": "https://www.loom.com/share/bbfc64f4dbf7498680e6e5ba14f2a340",
-     "filmed": "2026-12-16"
+     "loom": "https://www.loom.com/share/543e3aca312f4099ae2766ae6a1cc538",
+     "filmed": "2026-12-21"
     }
    ]
   },
@@ -747,8 +747,8 @@
     {
      "text": null,
      "clip": "ANTIGRAVITY-rn-18-SubAgents",
-     "loom": "https://www.loom.com/share/a01f41f1686c420abf43c44eb01887dd",
-     "filmed": "2026-12-18",
+     "loom": "https://www.loom.com/share/29b82ab6eb254415831246ab56858142",
+     "filmed": "2026-12-21",
      "narration": "narration/scripts/ANTIGRAVITY-rn-18-SubAgents.json"
     }
    ],

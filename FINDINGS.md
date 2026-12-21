@@ -2,7 +2,7 @@
 
 Open doc defects on the React Native section of the Google Antigravity docs (Android emulator; iOS not testable on Windows).
 
-Stack: @copilotkit/react-native 1.93.0, @copilotkit/runtime 1.93.0 (npm latest, CI 2026-12-16), react-native 0.88.1, zod 3.25.76, react-native-get-random-values 2.1.0, react-native-streamdown 0.3.0, react-native-worklets 0.14.1, react-native-reanimated 4.8.1, expo-file-system 58.0.17 · ag-ui-antigravity 0.2.2, google-antigravity 0.1.24, google-genai 3.10.0 (CI 2026-12-16) · Node 26.7.0, npm 11 · Windows 11 Pro, Android emulator API 36 x86_64 · docs https://docs.copilotkit.ai/react-native/google-antigravity, snapshot 2026-11-18, drift-checked 2026-12-13
+Stack: @copilotkit/react-native 1.93.1, @copilotkit/runtime 1.93.1 (npm latest, CI 2026-12-21), react-native 0.88.1, zod 3.25.76, react-native-get-random-values 2.1.0, react-native-streamdown 0.3.0, react-native-worklets 0.14.2, react-native-reanimated 4.8.1, expo-file-system 58.0.18 · ag-ui-antigravity 0.2.2, google-antigravity 0.1.24, google-genai 3.12.0 (CI 2026-12-21) · Node 26.7.0, npm 11 · Windows 11 Pro, Android emulator API 36 x86_64 · docs https://docs.copilotkit.ai/react-native/google-antigravity, snapshot 2026-11-18, drift-checked 2026-12-13
 
 ### [React Native (Quickstart)](https://docs.copilotkit.ai/react-native/google-antigravity)
 
