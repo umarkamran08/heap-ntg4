@@ -30,9 +30,9 @@ fi
 # Sub-agents: the page's agent imports httpx, which its install step never names (rides on --with)
 (cd backend && $PTYRUN ../logs/backend-8158.log --name "uv run uvicorn rn_misc_main:app --port 8158" -- uv run --env-file .env --with httpx uvicorn rn_misc_main:app --port 8158) &
 # Doc: `export OPENAI_API_KEY=sk-...` then `npx tsx server.ts`; the key comes from runtime.env (gitignored).
-(cd MyCopilotApp && set -a && . ../runtime.env && set +a && PORT=8151 $PTYRUN ../logs/runtime-8151.log --name "npx tsx server.ts" -- npx tsx server.ts) &
+(cd MyCopilotApp && set -a && . ../runtime.env && set +a && $PTYRUN ../logs/runtime-8151.log --name "npx tsx server.ts" -- PORT=8151 npx tsx server.ts) &
 # HARNESS: per-page runtimes (harness-runtime.ts) on :8153, at /api/<page-id>/copilotkit
-(cd MyCopilotApp && set -a && . ../runtime.env && set +a && PORT=8153 $PTYRUN ../logs/runtimes-8153.log --name "npx tsx harness-runtime.ts" -- npx tsx harness-runtime.ts) &
+(cd MyCopilotApp && set -a && . ../runtime.env && set +a && $PTYRUN ../logs/runtimes-8153.log --name "npx tsx harness-runtime.ts" -- PORT=8153 npx tsx harness-runtime.ts) &
 (cd MyCopilotApp && $PTYRUN ../logs/metro-8150.log --name "npx react-native start --port 8150" -- npx react-native start --port 8150) &
 
 if [ -z "$NO_EMU" ]; then

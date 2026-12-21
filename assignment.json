@@ -603,8 +603,14 @@
     "level": 1,
     "evidence": [
      {
-      "text": "onPress={() => respond?.({ chosen_time: slot.iso",
-      "caption": "The pick is sent back, then the app crashes before the confirmation (FINDINGS.md #10)"
+      "text": "onPress={() => respond?.({ chosen_time: slot.iso, chosen_label: slot.label })}",
+      "select": "onPress={() => respond?.({ chosen_time: slot.iso, chosen_label: slot.label })}",
+      "caption": "The pick goes back to the agent"
+     },
+     {
+      "text": "Tap a slot, and the agent confirms the time you picked.",
+      "select": "Tap a slot, and the agent confirms the time you picked.",
+      "caption": "The promise; the app crashes before the confirmation, with no warning on the page"
      }
     ],
     "note": [

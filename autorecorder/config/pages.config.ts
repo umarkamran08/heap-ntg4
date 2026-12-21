@@ -238,10 +238,10 @@ export const PAGES = definePages([
     videoName: 'HitlOverview',
     docPath: 'human-in-the-loop',
     route: '?page=hitl',
-    ideFile: 'MyCopilotApp/pages/hitl/App.tsx',
-    startLine: 1,
-    endLine: 23,
-    extraTabs: [{ filePath: 'backend/agents/rn_hitl.py', startLine: 8, endLine: 20 }],
+    ideFile: 'MyCopilotApp/pages/hitl/src/MeetingApproval.tsx',
+    startLine: 27,
+    endLine: 35,
+    extraTabs: [{ filePath: 'backend/agents/rn_hitl.py', startLine: 8, endLine: 13 }],
     // v2 rollout (2026-12-07): the v2 finding flow (AUTORECORDER §2c).
     findingFlow: 'v2',
     // Overridden per take by tools/probe-prompts.json when it has this page.

@@ -1,0 +1,11 @@
+{
+ "text": "And then the agent should confirm that time. But, uh, it never gets that far, the app crashes right after the tap, and there's no warning about it on the page.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 11.773,
+ "file": "e0aeb7ee5060a9fed5e7be312f11fe51.mp3",
+ "clip": "ANTIGRAVITY-rn-13-HitlOverview",
+ "at": "evidence#2",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

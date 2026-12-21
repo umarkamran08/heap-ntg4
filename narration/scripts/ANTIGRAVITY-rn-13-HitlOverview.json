@@ -10,11 +10,15 @@
   },
   {
    "at": "evidence",
-   "text": "So this line is supposed to send the time I pick back to the agent."
+   "text": "So when I tap a time, this line sends my pick back to the agent."
+  },
+  {
+   "at": "evidence#2",
+   "text": "And then the agent should confirm that time. But, uh, it never gets that far, the app crashes right after the tap, and there's no warning about it on the page."
   },
   {
    "at": "ide",
-   "text": "This is my project, so this is the app, and this one is the agent,"
+   "text": "This is my project, so this is that same line in the card, and this one is the agent,"
   },
   {
    "at": "versions",
@@ -54,7 +58,7 @@
   },
   {
    "at": "+",
-   "text": "So please look into this one. Thank you."
+   "text": "So please look into that crash. Thank you."
   }
  ]
 }
