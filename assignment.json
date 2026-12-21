@@ -604,15 +604,15 @@
     "evidence": [
      {
       "text": "onPress={() => respond?.({ chosen_time: slot.iso",
-      "caption": "Tapping a slot never completes (FINDINGS.md #10)"
+      "caption": "The pick is sent back, then the app crashes before the confirmation (FINDINGS.md #10)"
      }
     ],
     "note": [
      "page says tap a slot and the agent confirms the time u picked",
      "the card shows up fine, tue 9 am wed 2 pm none of these work",
-     "but tapping a slot does nothing visible, no done line, no reply, card stays open",
-     "the tap never sends anything back, no second request reaches the agent",
-     "so the run just stays paused"
+     "tapping a slot works, the card shows a done line with the time i picked",
+     "but then the app crashes with a red worklets error",
+     "so the agent never confirms the meeting"
     ]
    }
   },
@@ -775,7 +775,7 @@
    "group": "Debugging",
    "child": false,
    "docPath": "inspector",
-   "reachable": "sidebar",
+   "reachable": "none",
    "status": "N/A",
    "findings": [],
    "block": null,

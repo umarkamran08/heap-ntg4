@@ -53,10 +53,10 @@ Stack: @copilotkit/react-native 1.93.0, @copilotkit/runtime 1.93.0 (npm latest, 
 
 **Dev blockers**
 
-**#10 Tapping a slot does nothing: no confirmation, card stays open.**
+**#10 Tapping a slot resolves the card, then the app crashes (Worklets red box) and no confirmation appears.**
 - **Doc:** "Tap a slot, and the agent confirms the time you picked."
-- **Result:** the card "Pick a time for Launch" with "Tue 9 AM" / "Wed 2 PM" / "None of these work" appears; tapping a slot sends no follow-up request to the agent (only the first `POST /hitl` in the backend log), the card never shows `Done:` and no assistant message appears. Probed 2026-11-20 after the bridge fix: 1/1 with the page's agent (`agents._common.build`), 2/2 with a plain `AntigravityAgent` and the same prompt. The same `useHumanInTheLoop` pattern resolves on Governed Actions, so the gap is in this page's sample on React Native.
-- **2026-12-15/16 (CopilotKit 1.92.1 and 1.93.0, 2 CI runs agree):** the tap now resolves (the card shows `Done: {"chosen_time":...,"chosen_label":"Tue 9 AM"}` and the agent gets the result), then the Worklets red box of #17 covers the app and no confirmation appears. Page still ❌; the 2026-12-14 clip and narration (tap does nothing) need a retake.
+- **Result (2026-11-20, older CopilotKit):** the card "Pick a time for Launch" with "Tue 9 AM" / "Wed 2 PM" / "None of these work" appears; tapping a slot sends no follow-up request to the agent (only the first `POST /hitl` in the backend log), the card never shows `Done:` and no assistant message appears. Probed 2026-11-20 after the bridge fix: 1/1 with the page's agent (`agents._common.build`), 2/2 with a plain `AntigravityAgent` and the same prompt. The same `useHumanInTheLoop` pattern resolves on Governed Actions, so the gap is in this page's sample on React Native.
+- **2026-12-15/16 (CopilotKit 1.92.1 and 1.93.0, 2 CI runs agree):** the tap now resolves (the card shows `Done: {"chosen_time":...,"chosen_label":"Tue 9 AM"}` and the agent gets the result), then the Worklets red box of #17 covers the app and no confirmation appears. Same on 2026-12-17 and 2026-12-18 (1.93.0). Page still ❌; narration rewritten 2026-12-21 to match.
 - Minor: `agents._common` is never shown; the agent prompt says `book_call` while the frontend registers `schedule_meeting` (the model still calls it).
 
 ### [Pausing the Agent for Input](https://docs.copilotkit.ai/react-native/google-antigravity/human-in-the-loop/useInterrupt)
