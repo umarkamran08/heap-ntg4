@@ -11,7 +11,8 @@
   "zod": "3.25.76",
   "ag-ui-antigravity": "0.2.2",
   "google-antigravity": "0.1.24",
-  "google-genai": "3.12.0"
+  "google-genai": "3.12.0",
+  "@babel/core": "7.29.13"
  },
  "testedContext": {
   "os": "Microsoft Windows 11 Pro",
@@ -144,7 +145,7 @@
    "child": true,
    "docPath": "prebuilt-components",
    "reachable": "sidebar",
-   "status": "❌",
+   "status": "✅",
    "findings": [
     4,
     5,
@@ -158,33 +159,15 @@
    },
    "added": "2026-11-18",
    "notes": [
-    "Issue: same Worklets crash on every chat reply as Frontend Tools."
+    "Note: today's newest Babel (7.29.21) crashes every reply (Worklets); works with Babel pinned to 7.29.13."
    ],
    "links": [
     {
      "text": null,
      "clip": "ANTIGRAVITY-rn-02-PrebuiltComponents",
-     "filmed": "2026-12-21",
-     "narration": "narration/scripts/ANTIGRAVITY-rn-02-PrebuiltComponents.json",
-     "loom": "https://www.loom.com/share/4beccfb6c8204089a69fd646caf1a298"
+     "loom": null
     }
-   ],
-   "finding": {
-    "level": 1,
-    "evidence": [
-     {
-      "text": "Streaming, tool calls, and interrupts are wired up",
-      "caption": "The rendered chat this page drops in crashes on every reply with today's install (FINDINGS.md #17)"
-     }
-    ],
-    "note": [
-     "page says the drop in chat from components has streaming tool calls and interrupts wired up",
-     "following the install steps today gets the newest copilotkit and every agent reply crashes with a red box, worklets remote function error",
-     "same crash as frontend tools, the same reanimated and worklets peers worked on the older copilotkit",
-     "so the page as written gets u the crash, nothing from the page ever renders",
-     "also affects markdown rendering, same worklets crash on every reply"
-    ]
-   }
+   ]
   },
   {
    "id": "markdown",
@@ -194,7 +177,7 @@
    "child": true,
    "docPath": "custom-look-and-feel/markdown",
    "reachable": "sidebar",
-   "status": "❌",
+   "status": "✅",
    "findings": [
     4,
     5,
@@ -208,33 +191,15 @@
    },
    "added": "2026-11-18",
    "notes": [
-    "Issue: same Worklets crash on every chat reply as Frontend Tools."
+    "Note: today's newest Babel (7.29.21) crashes every reply (Worklets); works with Babel pinned to 7.29.13."
    ],
    "links": [
     {
      "text": null,
      "clip": "ANTIGRAVITY-rn-03-MarkdownRendering",
-     "filmed": "2026-12-09",
-     "narration": "narration/scripts/ANTIGRAVITY-rn-03-MarkdownRendering.json",
-     "loom": "https://www.loom.com/share/8cf50451dc174585b10890a2c075d071"
+     "loom": null
     }
-   ],
-   "finding": {
-    "level": 1,
-    "evidence": [
-     {
-      "text": "needs the react-native-streamdown peer dependency",
-      "caption": "The streamdown peer pulls in the /components chat, which crashes on every reply today (FINDINGS.md #17)"
-     }
-    ],
-    "note": [
-     "page says copilotmarkdown needs react-native-streamdown, which brings in the components chat",
-     "following the install steps today gets the newest copilotkit and every agent reply crashes with a red box, worklets remote function error",
-     "same crash as frontend tools, the same reanimated and worklets peers worked on the older copilotkit",
-     "so the page as written gets u the crash, nothing from the page ever renders"
-    ]
-   },
-   "sameAs": "prebuilt-components"
+   ]
   },
   {
    "id": "headless-ui",
@@ -300,7 +265,7 @@
    "child": false,
    "docPath": "frontend-tools",
    "reachable": "sidebar",
-   "status": "❌",
+   "status": "✅",
    "findings": [
     4,
     6,
@@ -314,33 +279,15 @@
    },
    "added": "2026-11-18",
    "notes": [
-    "Issue: every chat reply crashes (Worklets remote function error) on today's package versions."
+    "Note: today's newest Babel (7.29.21) crashes every reply (Worklets); works with Babel pinned to 7.29.13."
    ],
    "links": [
     {
-     "text": "Issue",
+     "text": null,
      "clip": "ANTIGRAVITY-rn-06-FrontendTools",
-     "loom": "https://www.loom.com/share/a8255b93d4c04690b99b611c6294e1b1",
-     "narration": "narration/scripts/ANTIGRAVITY-rn-06-FrontendTools.json",
-     "shared": true,
-     "filmed": "2026-12-21"
+     "loom": null
     }
-   ],
-   "finding": {
-    "level": 1,
-    "evidence": [
-     {
-      "text": "needs @gorhom/bottom-sheet, react-native-gesture-handler, react-native-reanimated, and react-native-streamdown",
-      "caption": "Install line the reader follows: today it installs the newest CopilotKit and every reply crashes; the same reanimated/worklets peers work on 1.89 (FINDINGS.md #17)"
-     }
-    ],
-    "note": [
-     "page says the chat from components needs bottom sheet, gesture handler, reanimated and streamdown",
-     "following the page today installs the newest copilotkit and every agent reply crashes with a red box, worklets remend processor error",
-     "the same reanimated and worklets peers work fine on copilotkit@1.89",
-     "so its the copilotkit 1.91+ updates that break the prebuilt chat, page as written gets u the crash"
-    ]
-   }
+   ]
   },
   {
    "id": "generative-ui",
@@ -371,7 +318,7 @@
    "child": true,
    "docPath": "generative-ui/tool-based",
    "reachable": "sidebar",
-   "status": "❌",
+   "status": "✅",
    "findings": [
     4,
     7,
@@ -385,32 +332,15 @@
    },
    "added": "2026-11-18",
    "notes": [
-    "Issue: same Worklets crash on every chat reply as Frontend Tools."
+    "Note: today's newest Babel (7.29.21) crashes every reply (Worklets); works with Babel pinned to 7.29.13."
    ],
    "links": [
     {
      "text": null,
      "clip": "ANTIGRAVITY-rn-08-ComponentsAsTools",
-     "filmed": "2026-12-21",
-     "narration": "narration/scripts/ANTIGRAVITY-rn-08-ComponentsAsTools.json",
-     "loom": "https://www.loom.com/share/20eeac2cda5c4e109c1ceeb27c6cbd1d"
+     "loom": null
     }
-   ],
-   "finding": {
-    "level": 1,
-    "evidence": [
-     {
-      "text": "draw registered components for you",
-      "caption": "The rendered chat that should draw the component crashes on every reply today (FINDINGS.md #17)"
-     }
-    ],
-    "note": [
-     "page says the rendered chat from components draws ur registered components",
-     "following the install steps today gets the newest copilotkit and every agent reply crashes with a red box, worklets remote function error",
-     "same crash as frontend tools, the same reanimated and worklets peers worked on the older copilotkit",
-     "the red box takes over as the text reply streams, so u never get to use the component or card and the page is unusable"
-    ]
-   }
+   ]
   },
   {
    "id": "tool-rendering",
@@ -420,7 +350,7 @@
    "child": true,
    "docPath": "generative-ui/tool-rendering",
    "reachable": "sidebar",
-   "status": "❌",
+   "status": "✅",
    "findings": [
     2,
     17
@@ -433,32 +363,15 @@
    },
    "added": "2026-11-18",
    "notes": [
-    "Issue: same Worklets crash on every chat reply as Frontend Tools."
+    "Note: today's newest Babel (7.29.21) crashes every reply (Worklets); works with Babel pinned to 7.29.13."
    ],
    "links": [
     {
      "text": null,
      "clip": "ANTIGRAVITY-rn-09-ToolCallRendering",
-     "filmed": "2026-12-21",
-     "narration": "narration/scripts/ANTIGRAVITY-rn-09-ToolCallRendering.json",
-     "loom": "https://www.loom.com/share/a9ae80f594884953a8b9502ed1f3a134"
+     "loom": null
     }
-   ],
-   "finding": {
-    "level": 1,
-    "evidence": [
-     {
-      "text": "draw tool calls with your renderers",
-      "caption": "The rendered chat that should draw tool calls crashes on every reply today (FINDINGS.md #17)"
-     }
-    ],
-    "note": [
-     "page says the rendered chat from components draws tool calls with ur renderers",
-     "following the install steps today gets the newest copilotkit and every agent reply crashes with a red box, worklets remote function error",
-     "same crash as frontend tools, the same reanimated and worklets peers worked on the older copilotkit",
-     "the red box takes over as the text reply streams, so u never get to use the component or card and the page is unusable"
-    ]
-   }
+   ]
   },
   {
    "id": "shared-state",
@@ -498,7 +411,7 @@
    "status": "❌",
    "findings": [
     4,
-    17
+    18
    ],
    "block": null,
    "review": {
@@ -508,16 +421,14 @@
    },
    "added": "2026-11-18",
    "notes": [
-    "Issue: frontend only, nothing on the page for the Antigravity agent to add a task to the board; the chat also hits the same Worklets crash on every reply as Frontend Tools."
+    "Issue: frontend only, nothing on the page for the Antigravity agent to add a task to the board."
    ],
    "links": [
     {
-     "text": "Issue (same as Frontend Tools)",
-     "clip": "ANTIGRAVITY-rn-06-FrontendTools",
-     "loom": "https://www.loom.com/share/a8255b93d4c04690b99b611c6294e1b1",
-     "narration": "narration/scripts/ANTIGRAVITY-rn-06-FrontendTools.json",
-     "shared": true,
-     "filmed": "2026-12-21"
+     "text": null,
+     "clip": "ANTIGRAVITY-rn-11-RenderAgentStateInYourApp",
+     "loom": null,
+     "narration": "narration/scripts/ANTIGRAVITY-rn-11-RenderAgentStateInYourApp.json"
     }
    ],
    "finding": {
@@ -530,14 +441,14 @@
      {
       "text": "Each time the agent changes its state, whether from a tool call, a step in your agent",
       "select": "whether from a tool call, a step in your agent",
-      "caption": "No agent tool or Antigravity setup on the page writes the board's items; the bottom-sheet chat also crashes on every reply today (FINDINGS.md #17)"
+      "caption": "No agent tool or Antigravity setup on the page writes the board's items (FINDINGS.md #18)"
      }
     ],
     "note": [
-     "page shows the board as main screen and the chat in a bottom sheet from components",
-     "following the install steps today gets the newest copilotkit and every agent reply crashes with a red box, worklets remote function error",
-     "same crash as frontend tools, the same reanimated and worklets peers worked on the older copilotkit",
-     "so the page as written gets u the crash, nothing from the page ever renders"
+     "page says ask the agent to add a task and a new item appears on the board",
+     "it says a tool call or a step in ur agent changes the state",
+     "but the page only has the react native side, board and chat",
+     "no tool or setup for the antigravity agent, so u dont know what ur agent needs"
     ]
    }
   },
@@ -694,7 +605,8 @@
    },
    "added": "2026-11-18",
    "notes": [
-    "Note: the page shows only a LangGraph agent; the card works with an Antigravity agent."
+    "Note: the page shows only a LangGraph agent; the card works with an Antigravity agent.",
+    "Note: today's newest Babel (7.29.21) crashes every reply (Worklets); works with Babel pinned to 7.29.13."
    ],
    "links": [
     {

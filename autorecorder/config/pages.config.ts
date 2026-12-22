@@ -55,8 +55,6 @@ export const PAGES = definePages([
       { filePath: 'MyCopilotApp/pages/prebuilt-components/runtime.ts', startLine: 1, endLine: 13 },
       { filePath: 'MyCopilotApp/pages/prebuilt-components/src/AssistantPopup.tsx', startLine: 1, endLine: 47 },
     ],
-    // v2 rollout (2026-12-09): the v2 finding flow (AUTORECORDER §2c).
-    findingFlow: 'v2',
     // Overridden per take by tools/probe-prompts.json when it has this page.
     prompt: "Say hello in one short sentence",
   },
@@ -74,8 +72,6 @@ export const PAGES = definePages([
       { filePath: 'MyCopilotApp/pages/markdown/src/AssistantBubble.tsx', startLine: 1, endLine: 19 },
       { filePath: 'MyCopilotApp/pages/markdown/src/ChatScreen.tsx', startLine: 1, endLine: 69 },
     ],
-    // v2 rollout (2026-12-09): the v2 finding flow (AUTORECORDER §2c).
-    findingFlow: 'v2',
     // Overridden per take by tools/probe-prompts.json when it has this page.
     prompt: "Say hello in one short sentence",
   },
@@ -124,8 +120,6 @@ export const PAGES = definePages([
       { filePath: 'MyCopilotApp/pages/frontend-tools/runtime.ts', startLine: 1, endLine: 14 },
       { filePath: 'MyCopilotApp/pages/frontend-tools/src/TaskScreen.tsx', startLine: 1, endLine: 26 },
     ],
-    // Owner trial (2026-12-07): the opt-in v2 finding flow (AUTORECORDER §2c) on this page only.
-    findingFlow: 'v2',
     // Overridden per take by tools/probe-prompts.json when it has this page.
     prompt: "Say hello in one short sentence",
   },
@@ -157,8 +151,6 @@ export const PAGES = definePages([
       { filePath: 'MyCopilotApp/pages/tool-based/src/BarChart.tsx', startLine: 1, endLine: 39 },
       { filePath: 'MyCopilotApp/pages/tool-based/src/ChatScreen.tsx', startLine: 1, endLine: 14 },
     ],
-    // v2 rollout (2026-12-09): the v2 finding flow (AUTORECORDER §2c).
-    findingFlow: 'v2',
     // Overridden per take by tools/probe-prompts.json when it has this page.
     prompt: "Say hello in one short sentence",
   },
@@ -178,8 +170,6 @@ export const PAGES = definePages([
       // HARNESS addition the finding is about: the tools, prompt and build import the page never shows
       { filePath: 'backend/agents/rn_tool_rendering.py', startLine: 1, endLine: 40, addedText: 'from agents._common import build  # HARNESS: import never shown on the page' },
     ],
-    // v2 rollout (2026-12-09): the v2 finding flow (AUTORECORDER §2c).
-    findingFlow: 'v2',
     // Overridden per take by tools/probe-prompts.json when it has this page.
     prompt: "Say hello in one short sentence",
   },
