@@ -114,8 +114,8 @@
     {
      "text": null,
      "clip": "ANTIGRAVITY-rn-01-Quickstart",
-     "loom": "https://www.loom.com/share/67879599909744c9b61cffae7ea2a2fe",
-     "filmed": "2026-12-21",
+     "loom": "https://www.loom.com/share/b2d90bfd8c874103ab31f63066848923",
+     "filmed": "2026-12-22",
      "narration": "narration/scripts/ANTIGRAVITY-rn-01-Quickstart.json"
     }
    ],
@@ -165,7 +165,8 @@
     {
      "text": null,
      "clip": "ANTIGRAVITY-rn-02-PrebuiltComponents",
-     "loom": null
+     "loom": "https://www.loom.com/share/9b1ec29aae9f4afe8553f865cbcf18c8",
+     "filmed": "2026-12-22"
     }
    ]
   },
@@ -197,7 +198,8 @@
     {
      "text": null,
      "clip": "ANTIGRAVITY-rn-03-MarkdownRendering",
-     "loom": null
+     "loom": "https://www.loom.com/share/064b5c95a62e4dcd8940b9f283297df8",
+     "filmed": "2026-12-22"
     }
    ]
   },
@@ -285,7 +287,8 @@
     {
      "text": null,
      "clip": "ANTIGRAVITY-rn-06-FrontendTools",
-     "loom": null
+     "loom": "https://www.loom.com/share/5298e39c83804f9e827a70ccfc2f5897",
+     "filmed": "2026-12-22"
     }
    ]
   },
@@ -338,7 +341,8 @@
     {
      "text": null,
      "clip": "ANTIGRAVITY-rn-08-ComponentsAsTools",
-     "loom": null
+     "loom": "https://www.loom.com/share/064f9214935f4aa196248709efe586ad",
+     "filmed": "2026-12-22"
     }
    ]
   },
@@ -369,7 +373,8 @@
     {
      "text": null,
      "clip": "ANTIGRAVITY-rn-09-ToolCallRendering",
-     "loom": null
+     "loom": "https://www.loom.com/share/5d719a91801b44c88c20d5343a6c1f85",
+     "filmed": "2026-12-22"
     }
    ]
   },
@@ -427,8 +432,9 @@
     {
      "text": null,
      "clip": "ANTIGRAVITY-rn-11-RenderAgentStateInYourApp",
-     "loom": null,
-     "narration": "narration/scripts/ANTIGRAVITY-rn-11-RenderAgentStateInYourApp.json"
+     "loom": "https://www.loom.com/share/ea461cc5189e4dd398100dfa0a500063",
+     "narration": "narration/scripts/ANTIGRAVITY-rn-11-RenderAgentStateInYourApp.json",
+     "filmed": "2026-12-22"
     }
    ],
    "finding": {
@@ -506,7 +512,8 @@
     {
      "text": null,
      "clip": "ANTIGRAVITY-rn-13-HitlOverview",
-     "loom": null
+     "loom": "https://www.loom.com/share/257517fcb0e74c1694086a637b3ecc36",
+     "filmed": "2026-12-22"
     }
    ]
   },
@@ -642,8 +649,8 @@
     {
      "text": null,
      "clip": "ANTIGRAVITY-rn-18-SubAgents",
-     "loom": "https://www.loom.com/share/29b82ab6eb254415831246ab56858142",
-     "filmed": "2026-12-21",
+     "loom": "https://www.loom.com/share/cc96888f90904044bbcb6406f754d1da",
+     "filmed": "2026-12-22",
      "narration": "narration/scripts/ANTIGRAVITY-rn-18-SubAgents.json"
     }
    ],
