@@ -223,7 +223,7 @@ export const PAGES = definePages([
     prompt: "Say hello in one short sentence",
   },
   {
-    id: 'hitl', look: 'b',
+    id: 'hitl',
     name: "HITL Overview",
     videoName: 'HitlOverview',
     docPath: 'human-in-the-loop',
@@ -232,8 +232,6 @@ export const PAGES = definePages([
     startLine: 27,
     endLine: 35,
     extraTabs: [{ filePath: 'backend/agents/rn_hitl.py', startLine: 8, endLine: 13 }],
-    // v2 rollout (2026-12-07): the v2 finding flow (AUTORECORDER §2c).
-    findingFlow: 'v2',
     // Overridden per take by tools/probe-prompts.json when it has this page.
     prompt: "Say hello in one short sentence",
   },

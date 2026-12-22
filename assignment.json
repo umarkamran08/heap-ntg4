@@ -487,9 +487,10 @@
    "child": false,
    "docPath": "human-in-the-loop",
    "reachable": "sidebar",
-   "status": "❌",
+   "status": "✅",
    "findings": [
-    10
+    10,
+    17
    ],
    "block": null,
    "review": {
@@ -499,39 +500,15 @@
    },
    "added": "2026-11-18",
    "notes": [
-    "Issue: tapping a slot resolves the card, then the app crashes (Worklets red box) and no confirmation appears."
+    "Note: today's newest Babel (7.29.21) crashes every reply (Worklets); works with Babel pinned to 7.29.13."
    ],
    "links": [
     {
      "text": null,
      "clip": "ANTIGRAVITY-rn-13-HitlOverview",
-     "loom": "https://www.loom.com/share/442ab538412547748ba56101e2d2f64f",
-     "filmed": "2026-12-21",
-     "narration": "narration/scripts/ANTIGRAVITY-rn-13-HitlOverview.json"
+     "loom": null
     }
-   ],
-   "finding": {
-    "level": 1,
-    "evidence": [
-     {
-      "text": "onPress={() => respond?.({ chosen_time: slot.iso, chosen_label: slot.label })}",
-      "select": "onPress={() => respond?.({ chosen_time: slot.iso, chosen_label: slot.label })}",
-      "caption": "The pick goes back to the agent"
-     },
-     {
-      "text": "Tap a slot, and the agent confirms the time you picked.",
-      "select": "Tap a slot, and the agent confirms the time you picked.",
-      "caption": "The promise; the app crashes before the confirmation, with no warning on the page"
-     }
-    ],
-    "note": [
-     "page says tap a slot and the agent confirms the time u picked",
-     "the card shows up fine, tue 9 am wed 2 pm none of these work",
-     "tapping a slot works, the card shows a done line with the time i picked",
-     "but then the app crashes with a red worklets error",
-     "so the agent never confirms the meeting"
-    ]
-   }
+   ]
   },
   {
    "id": "use-interrupt",
