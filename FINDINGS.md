@@ -28,6 +28,7 @@ Stack: @copilotkit/react-native 1.93.1, @copilotkit/runtime 1.93.1 (npm latest, 
 - #5 `react-native-streamdown` needs its Worklets Bundle Mode setup (`babel.config.js` + `metro.config.js`); the page only says to follow the library's guide. Without it every reply crashes: "[Worklets] Tried to synchronously call a Remote Function". Harness applies the library's README setup.
 - #17 A fresh install today resolves `@babel/core` 7.29.21 / `@babel/traverse` 7.29.20, which makes every reply rendered with `@copilotkit/react-native/components` crash (red box "[Worklets] Tried to synchronously call a Remote Function", on the remend-processor Runtime). Pinned in the harness to 7.29.13 / 7.29.14 (owner 2026-12-21). Same on Markdown Rendering, Frontend Tools, Components as Tools, Tool Call Rendering, Render agent state in your app, HITL Overview and Governed Action Approval UI.
   - CI 2026-12-21, CopilotKit 1.93.1 in both: run 50748663178 with today's Babel crashes on every reply; run 50813546360, same install with only the two Babel packages pinned, replies without a crash on Prebuilt Components, Frontend Tools, Components as Tools and Tool Call Rendering (4 of 4).
+  - Second runs with the pin on the normal daily install (CI 2026-12-22, 51002593872 and, for Markdown Rendering and HITL Overview, 51009078354): all six pages reply without a crash.
   - Earlier runs blamed CopilotKit 1.91 (47786501148 crashed, 47795197267 on the old lockfile worked). That comparison also moved Babel 7.29.13 -> 7.29.17; CopilotKit was not the cause.
 
 ### [Frontend Tools](https://docs.copilotkit.ai/react-native/google-antigravity/frontend-tools)
@@ -56,7 +57,7 @@ Stack: @copilotkit/react-native 1.93.1, @copilotkit/runtime 1.93.1 (npm latest, 
 ### [HITL Overview](https://docs.copilotkit.ai/react-native/google-antigravity/human-in-the-loop)
 
 **Minor notes**
-- #10 (✅ since 2026-12-22, was ❌) Works with Babel pinned (#17): tapping a slot shows `Done:` on the card and the agent confirms the time (CI runs 51002593872 and PENDING, 2026-12-22). With today's Babel the app crashed right after the tap (CI 2026-12-15 to 2026-12-21, last run 50748663178). On older CopilotKit (2026-11-20) the tap sent nothing back to the agent; that is gone.
+- #10 (✅ since 2026-12-22, was ❌) Works with Babel pinned (#17): tapping a slot shows `Done:` on the card and the agent confirms the time (CI runs 51002593872 and 51009078354, 2026-12-22). With today's Babel the app crashed right after the tap (CI 2026-12-15 to 2026-12-21, last run 50748663178). On older CopilotKit (2026-11-20) the tap sent nothing back to the agent; that is gone.
 - `agents._common` is never shown; the agent prompt says `book_call` while the frontend registers `schedule_meeting` (the model still calls it).
 
 ### [Pausing the Agent for Input](https://docs.copilotkit.ai/react-native/google-antigravity/human-in-the-loop/useInterrupt)
