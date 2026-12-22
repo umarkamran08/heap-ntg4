@@ -76,6 +76,7 @@
     "input": "last"
   },
   "multimodal-attachments": {
+    "cleanDev": true,
     "prompt": "what is in this image?",
     "tap": "Send",
     "before": [
@@ -95,11 +96,7 @@
         }
       },
       {
-        "tap": "Dismiss",
-        "timeout": 3
-      },
-      {
-        "wait": 3
+        "wait": 5
       }
     ],
     "hideKeyboardBeforeSend": true

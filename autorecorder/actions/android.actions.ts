@@ -48,7 +48,8 @@ type ThenStep = { tap?: string; wait?: number; waitfor?: string; timeout?: numbe
   attach?: { open: string; pick: string; retries?: number; settle?: number } };
 type PromptCfg = { prompt?: string; tap?: string; settle?: number; timeout?: number; noInput?: boolean; then?: ThenStep[];
   /** steps before typing (e.g. open a modal) */ before?: ThenStep[]; /** which text field is the chat composer */ input?: 'first' | 'last';
-  /** HARNESS: hide the soft keyboard before tapping Send (the doc's composer sits under the keyboard; a person closes it first) */ hideKeyboardBeforeSend?: boolean };
+  /** HARNESS: hide the soft keyboard before tapping Send (the doc's composer sits under the keyboard; a person closes it first) */ hideKeyboardBeforeSend?: boolean;
+  /** HARNESS: set the emulator up so our own dev warnings don't come up (cleanDevSetup) */ cleanDev?: boolean };
 
 /**
  * HARNESS (recorder): screen texts that can count as the agent's reply. Run 47351624680 (2026-12-04): the
@@ -270,9 +271,73 @@ async function attachFile(page: Page, a: NonNullable<ThenStep['attach']>, ctx: A
     while (!ok && Date.now() < until) { await sleep(2000); nodes = dump().nodes; ok = attachmentShown(nodes, a.pick); }
     logAction('screen', `after pick ${i + 1}`, ok ? 'ok' : 'error', { attachment: ok, nodes: bottomNodes(nodes) });
     // HARNESS (recorder): back from the picker, the dev build's Fast Refresh banner may sit over the chat; tap its own Dismiss.
-    if (ok) { await dismissFastRefreshBanner(page, 'after the pick'); return; }
+    if (ok) { await dismissFastRefreshBanner(page, 'after the pick'); await closeOurWarningToast(page); return; }
   }
   ctx.warn(`No attachment chip after ${tries} pick(s) (harness trouble, see the "after pick" screen log)`);
+}
+/**
+ * HARNESS (recorder, 2026-12-22): run 50748663178 (Multimodal) had a LogBox warning toast over the attached photo's
+ * thumbnail. logcat shows its only two warnings, both from our emulator, none from the page's code:
+ *  - "[Reanimated] Reduced motion setting is enabled": CI sets the animation scales to 0. Reanimated reads
+ *    transition_animation_scale at app start, so it gets a near-zero value instead.
+ *  - "Cannot connect to Metro": Android closes a background app's sockets after a few seconds, here while the system
+ *    picker is open. The app goes on the power allowlist, which keeps its network.
+ * Set before the app starts; the scale is put back after the take (restoreDevSetup).
+ */
+let scaleBefore: string | null = null;
+function cleanDevSetup(): void {
+  try {
+    scaleBefore ??= sh('settings get global transition_animation_scale').trim();
+    sh('settings put global transition_animation_scale 0.01');
+    const out = sh('cmd deviceidle whitelist +com.mycopilotapp').trim();
+    logAction('check', 'emulator set up without our own dev warnings', 'ok', { scaleBefore, allowlist: out });
+  } catch (e) { logAction('check', 'emulator dev setup', 'error', { error: String(e).slice(0, 200) }); }
+}
+function restoreDevSetup(): void {
+  if (scaleBefore === null) return;
+  try { sh(`settings put global transition_animation_scale ${/^[\d.]+$/.test(scaleBefore) ? scaleBefore : '1'}`); } catch {}
+  scaleBefore = null;
+}
+/**
+ * The running app's log. CI streams the whole logcat to ci-logs/logcat.log (tools/ci/emulator-record.sh); the device's
+ * own buffer is small and had already dropped both warnings by the end of run 50748663178's take.
+ */
+function appLog(): string {
+  const file = join(process.cwd(), '..', 'ci-logs', 'logcat.log');
+  try {
+    const pid = sh('pidof com.mycopilotapp').trim();
+    if (pid && existsSync(file)) return readFileSync(file, 'utf8').split('\n').filter((l) => new RegExp(`\\(\\s*${pid}\\):`).test(l)).join('\n');
+  } catch {}
+  return logcat();
+}
+/** First line of each JS warning/error in an app log. */
+export function jsWarnings(log: string): string[] {
+  const out: string[] = [];
+  let last = '';
+  for (const line of log.split(/\r?\n/)) {
+    const m = line.match(/^(\S+ \S+) [WE]\/ReactNativeJS\s*\(\s*\d+\): (.*)$/);
+    if (!m) continue;
+    if (m[1] !== last && m[2].trim()) out.push(m[2].trim()); // a multi-line message shares one timestamp
+    last = m[1];
+  }
+  return out;
+}
+const OUR_WARNING = /^(\[Reanimated\] Reduced motion setting is enabled|Cannot connect to Metro)/;
+/** If the toast still comes up: close it with its own X, only when every logged warning is one of ours (above). */
+async function closeOurWarningToast(page: Page): Promise<void> {
+  const nodes = dump().nodes;
+  const toast = nodes.find((n) => LOGBOX_TOAST.test((n.desc || n.text).trim()));
+  const warnings = jsWarnings(appLog());
+  logAction('check', 'JS warnings since the app started', toast ? 'toast on screen' : 'ok', { warnings: warnings.map((w) => w.slice(0, 160)) });
+  if (!toast) return;
+  if (!warnings.length || !warnings.every((w) => OUR_WARNING.test(w))) return; // could be the page's own: it stays
+  const label = nodes.filter((n) => /^Open debugger to view/i.test(n.text.trim())).pop();
+  const [, y1, x2, y2] = toast.bounds;
+  const close = label && nodes.find((n) => n.bounds[0] >= label.bounds[2] && n.bounds[2] <= x2 && n.bounds[1] >= y1 && n.bounds[3] <= y2 && n.bounds[2] > n.bounds[0]);
+  if (!close) { logAction('check', 'warning toast close button', 'error', { error: 'not found' }); return; }
+  const { w, h } = deviceSize(nodes);
+  await tapNode(page, close, 'close the warning toast', w, h);
+  await sleep(1200);
 }
 /** Swipe coords: values <= 1 are fractions of the device screen (CI's emulator is 320x640, the local one 1080x2400). */
 function toDevicePx(v: [number, number, number, number]): [number, number, number, number] {
@@ -352,6 +417,7 @@ export async function prepareDemo(config: Pick<PageRecordConfig, 'id'>, root: st
   prepared = null;
   await withDeviceLock(root, async () => {
     sh('input keyevent 3'); await sleep(1000);
+    if (promptFor(root, config as PageRecordConfig).cleanDev) cleanDevSetup();
     openDeepLink(config.id);
     logAction('deeplink', `copilotqa://page/${config.id} (before the demo)`);
     const until = Date.now() + 150_000;
@@ -382,6 +448,7 @@ export async function runAndroidChat(page: Page, config: PageRecordConfig, root:
       logAction('deeplink', 'page already open (loaded before the demo)');
     } else {
       sh('input keyevent 3'); await sleep(1500);
+      if (cfg.cleanDev) cleanDevSetup();
       openDeepLink(config.id);
       logAction('deeplink', `copilotqa://page/${config.id}`);
       await sleep(6000);
@@ -542,6 +609,7 @@ export async function runAndroidChat(page: Page, config: PageRecordConfig, root:
 
     if (sentAt && await dismissFastRefreshBanner(page, 'before the final check')) await revealReply(afterSend, cfg.prompt);
     const finalNodes = dump().nodes;
+    restoreDevSetup();
     const finalTexts = texts(finalNodes);
     const alive = appAlive();
     const red = finalTexts.filter(isRedbox);
