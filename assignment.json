@@ -220,7 +220,9 @@
     "by": null
    },
    "added": "2026-11-18",
-   "notes": [],
+   "notes": [
+    "Note: The page gives no tool or card to try; you add your own to see a tool card in the chat."
+   ],
    "links": [
     {
      "text": null,
@@ -475,7 +477,9 @@
     "by": null
    },
    "added": "2026-11-18",
-   "notes": [],
+   "notes": [
+    "Note: The page says to change the name in your app but shows no field for it; you add one yourself."
+   ],
    "links": [
     {
      "text": null,
