@@ -37,7 +37,35 @@
   },
   "shared-state": {
     "prompt": "Remember that I love hiking",
-    "tap": "↑"
+    "tap": "↑",
+    "then": [
+      {
+        "waitfor": "•",
+        "timeout": 30
+      },
+      {
+        "hideKeyboard": true
+      },
+      {
+        "wait": 2
+      },
+      {
+        "tap": "Prefer short answers"
+      },
+      {
+        "wait": 2
+      },
+      {
+        "ask": {
+          "prompt": "What tone do I prefer?",
+          "expect": "concise",
+          "timeout": 60
+        }
+      },
+      {
+        "wait": 5
+      }
+    ]
   },
   "shared-state-rendering": {
     "prompt": "Add a task called Write the launch post",
@@ -73,7 +101,32 @@
   "agent-readonly": {
     "prompt": "What is my name?",
     "tap": "↑",
-    "input": "last"
+    "input": "last",
+    "then": [
+      {
+        "wait": 2
+      },
+      {
+        "setText": {
+          "from": "Ada Lovelace",
+          "to": "Grace Hopper",
+          "shows": "Signed in as Grace Hopper"
+        }
+      },
+      {
+        "wait": 2
+      },
+      {
+        "ask": {
+          "prompt": "What is my name?",
+          "expect": "Grace",
+          "timeout": 60
+        }
+      },
+      {
+        "wait": 5
+      }
+    ]
   },
   "multimodal-attachments": {
     "cleanDev": true,

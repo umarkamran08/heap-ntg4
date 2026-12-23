@@ -45,7 +45,9 @@ type ThenStep = { tap?: string; wait?: number; waitfor?: string; timeout?: numbe
   /** HARNESS: press Back only while the soft keyboard is up (it covered the swipe area) */ hideKeyboard?: boolean;
   /** HARNESS: swipe the sheet up (up to N times) until a text field shows; CI's emulator is slower and smaller than the local one */ revealInput?: number; /** see runStep */ voiceLeft?: number; /** see runStep */ result?: boolean;
   /** HARNESS: tap `open`, pick `pick` in the system picker, wait up to `settle` s for the chip; no chip -> reopen the page and pick again (`retries`) */
-  attach?: { open: string; pick: string; retries?: number; settle?: number } };
+  attach?: { open: string; pick: string; retries?: number; settle?: number };
+  /** replace the text of the app field that holds `from` with `to`, then wait until the app shows `shows` */ setText?: { from: string; to: string; shows: string };
+  /** a second chat message, sent once: type it, tap Send, wait up to `timeout` s for a new text holding `expect` */ ask?: { prompt: string; expect: string; timeout?: number } };
 type PromptCfg = { prompt?: string; tap?: string; settle?: number; timeout?: number; noInput?: boolean; then?: ThenStep[];
   /** steps before typing (e.g. open a modal) */ before?: ThenStep[]; /** which text field is the chat composer */ input?: 'first' | 'last';
   /** HARNESS: hide the soft keyboard before tapping Send (the doc's composer sits under the keyboard; a person closes it first) */ hideKeyboardBeforeSend?: boolean;
@@ -176,7 +178,7 @@ async function revealReply(baseline: string[], prompt: string | undefined): Prom
   for (let k = 0; k < 2; k++) {
     const nodes = dump().nodes;
     const { w, h } = deviceSize(nodes);
-    const input = nodes.find((n) => n.cls.endsWith('EditText'));
+    const input = nodes.filter((n) => n.cls.endsWith('EditText')).pop(); // the composer is the last field (agent-readonly has a name field on top)
     const bottom = input ? input.bounds[1] : h;
     const fresh = nodes.filter((n) => !n.cls.endsWith('EditText') && n.bounds[2] > n.bounds[0]
       && !!n.text && !DEV_OVERLAY.test(n.text.trim()) && !baseline.includes(n.text) && n.text !== prompt);
@@ -239,7 +241,67 @@ async function runStep(page: Page, step: ThenStep, ctx: ActionContext, pageId = 
       sh(`input swipe ${a} ${b} ${c} ${d} 600`); logAction('swipe', `reveal input ${i + 1}`); await sleep(2500);
     }
   }
+  if (step.setText) await setFieldText(page, step.setText, ctx);
+  if (step.ask) await askAgain(page, step.ask, ctx);
   if (step.wait) await sleep(step.wait * 1000);
+}
+
+/** A person editing a field of the app (e.g. the name on Agent Read-Only Context): tap it, clear it, type the new text. */
+async function setFieldText(page: Page, s: NonNullable<ThenStep['setText']>, ctx: ActionContext): Promise<void> {
+  const nodes = dump().nodes, { w, h } = deviceSize(nodes);
+  const field = nodes.find((n) => n.cls.endsWith('EditText') && n.text === s.from);
+  if (!field) { ctx.fail(`Harness: no text field holding "${s.from}" on screen`); return; }
+  await tapNode(page, field, `field "${s.from}"`, w, h);
+  await sleep(800);
+  sh('input keyevent 123'); // cursor to the end
+  sh(`input keyevent ${Array(s.from.length + 2).fill('67').join(' ')}`); // backspace over the old text
+  await sleep(800);
+  mark('action', `type: ${s.to}`);
+  inputText(s.to);
+  const shown = await waitForText(s.shows, 15);
+  logAction('check', `app shows "${s.shows}"`, shown ? 'ok' : 'timeout');
+  if (!shown) ctx.fail(`Harness: the app never showed "${s.shows}" after the edit`);
+}
+
+/** The second message of a page whose promise needs one. Sent once: Send is tapped again only while the text is still in the composer. */
+async function askAgain(page: Page, a: NonNullable<ThenStep['ask']>, ctx: ActionContext): Promise<void> {
+  const prompt = typedPrompt(a.prompt);
+  const composer = (nodes: UiNode[]): UiNode | undefined => nodes.filter((n) => n.cls.endsWith('EditText')).pop();
+  let nodes = dump().nodes;
+  const { w, h } = deviceSize(nodes), input = composer(nodes);
+  if (!input) { ctx.fail('Harness: no composer for the second message'); return; }
+  await tapNode(page, input, 'composer', w, h, tapPointClearOfLogBox(nodes, input)?.at);
+  await sleep(1000);
+  mark('action', `type: ${prompt}`);
+  await pastePrompt(prompt);
+  await sleep(700);
+  nodes = dump().nodes;
+  const typed = (n: UiNode | undefined): boolean => n?.text.trim().toLowerCase() === prompt.toLowerCase();
+  if (!typed(composer(nodes))) { ctx.fail(`Harness: the second message was not typed into the composer (it holds "${composer(nodes)?.text ?? ''}")`); return; }
+  const before = replyTexts(nodes);
+  for (let k = 0; k < 2; k++) {
+    const btn = byLabel(nodes, 'Send') ?? byLabel(nodes, '↑');
+    if (!btn) { ctx.fail('Harness: no Send button for the second message'); return; }
+    await tapNode(page, btn, 'send (second message)', w, h, tapPointClearOfLogBox(nodes, btn)?.at);
+    await sleep(2000);
+    nodes = dump().nodes;
+    if (!typed(composer(nodes))) break;
+    if (k) { ctx.fail('Harness: the Send tap for the second message never went through'); return; }
+  }
+  if (/mInputShown=true/.test(sh('dumpsys input_method'))) { sh('input keyevent 4'); logAction('key', 'back (hide keyboard)'); }
+  // The answer streams in: poll until a new text holds the expected word, or the timeout.
+  const until = Date.now() + (a.timeout ?? 60) * 1000;
+  let fresh: string[] = [], hit: string | undefined;
+  for (;;) {
+    fresh = replyTexts(dump().nodes).filter((t) => !before.includes(t) && t.trim().toLowerCase() !== prompt.toLowerCase());
+    hit = fresh.find((t) => t.toLowerCase().includes(a.expect.toLowerCase()));
+    if (hit || Date.now() > until) break;
+    await sleep(1500);
+  }
+  void checkpoint('second-reply', `a new answer with "${a.expect}"`, () => hit ?? null);
+  if (hit) { mark('result', 'second answer'); return; }
+  if (fresh.length) ctx.warn(`The second answer never showed "${a.expect}" (new on screen: ${fresh.join(' | ').slice(0, 200)})`);
+  else ctx.fail('The agent never answered the second message');
 }
 /**
  * HARNESS (recorder): the Attach -> system picker -> chip round trip, ported from heap-asp4 (its run 47351624680,
