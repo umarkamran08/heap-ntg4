@@ -2,6 +2,7 @@
 // ("Configure them once, anywhere under the provider"), but no App/provider. Provider = quickstart App.tsx.
 import { CopilotKitProvider, useConfigureSuggestions } from "@copilotkit/react-native/headless";
 import { ChatScreen } from "./src/ChatScreen";
+import { WeatherTool } from "./src/WeatherTool"; // HARNESS: added for this demo, not in the doc
 
 const runtimeUrl = "http://10.0.2.2:8153/api/headless-ui/copilotkit"; // HARNESS: harness runtime host
 
@@ -20,6 +21,7 @@ export default function App() {
   return (
     <CopilotKitProvider runtimeUrl={runtimeUrl}>
       <Suggestions />
+      <WeatherTool />{/* HARNESS: added for this demo, not in the doc */}
       <ChatScreen />
     </CopilotKitProvider>
   );

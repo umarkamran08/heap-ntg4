@@ -11,10 +11,11 @@ import { ProfileScreen } from "./src/ProfileScreen";
 const runtimeUrl = "http://10.0.2.2:8153/api/agent-readonly/copilotkit";
 
 export default function App() {
-  const [userName, setUserName] = useState("Ada Lovelace"); // HARNESS: sample props
+  const [userName, setUserName] = useState("Ada Lovelace"); // HARNESS: added for this demo, not in the doc
   return (
     <CopilotKitProvider runtimeUrl={runtimeUrl}>
       <View style={{ flex: 1 }}>
+        {/* HARNESS: name field added for this demo, not in the doc ("Change the name in your app") */}
         <TextInput
           value={userName}
           onChangeText={setUserName}
