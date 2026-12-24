@@ -444,12 +444,23 @@
     "evidence": [
      {
       "text": "Ask the agent to add a task called \"Write the launch post\". A new item appears on the board.",
-      "select": "A new item appears on the board."
+      "select": "A new item appears on the board.",
+      "caption": "What the page promises"
      },
      {
       "text": "Each time the agent changes its state, whether from a tool call, a step in your agent",
       "select": "whether from a tool call, a step in your agent",
-      "caption": "No agent tool or Antigravity setup on the page writes the board's items (FINDINGS.md #18)"
+      "caption": "No agent code on the page (FINDINGS.md #18)",
+      "quickScroll": true
+     },
+     {
+      "text": "tools=[set_notes],",
+      "select": "tools=[set_notes],",
+      "caption": "Shared State: the Antigravity agent only has a tool that writes notes, not the board's items",
+      "page": "shared-state",
+      "endAt": {
+       "text": "experimental_set_state({**experimental_get_state(), \"notes\": notes})"
+      }
      }
     ],
     "note": [

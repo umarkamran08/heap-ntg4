@@ -1,0 +1,11 @@
+{
+ "text": "It says a tool call can change that state. But, uh, this page only has the app code.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 7.232,
+ "file": "208806d2b563edb7e750062039bd389f.mp3",
+ "clip": "ANTIGRAVITY-rn-11-RenderAgentStateInYourApp",
+ "at": "evidence#2",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

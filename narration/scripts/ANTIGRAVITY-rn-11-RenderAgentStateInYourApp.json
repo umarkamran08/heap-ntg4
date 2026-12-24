@@ -6,19 +6,23 @@
  "segments": [
   {
    "at": "doc",
-   "text": "I'm on the Render Agent State in Your App page, Antigravity on React Native, and I'm reporting an issue."
+   "text": "I'm on the Render Agent State page, Antigravity on React Native, and I'm reporting an issue."
   },
   {
    "at": "evidence",
-   "text": "So if you ask the agent to add a task, a new item's supposed to show up on the board."
+   "text": "So you ask the agent to add a task, and a new item should show up on the board."
   },
   {
    "at": "evidence#2",
-   "text": "It says a tool call changes that state. But, uh, there's no tool here for the Antigravity agent."
+   "text": "It says a tool call can change that state. But, uh, this page only has the app code."
+  },
+  {
+   "at": "evidence#3",
+   "text": "And on the Shared State page, the only Antigravity tool is for notes, not for tasks."
   },
   {
    "at": "+",
-   "text": "So you don't know what your agent needs. Please add that. Thank you."
+   "text": "So nothing adds your task. Please add an Antigravity tool that writes the board's items. Thank you."
   }
  ]
 }
