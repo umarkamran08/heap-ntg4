@@ -159,7 +159,7 @@
    },
    "added": "2026-11-18",
    "notes": [
-    "Note: today's newest Babel (7.29.21) crashes every reply (Worklets); works with Babel pinned to 7.29.13."
+    "Note: newest Babel (7.29.21) crashes replies; pin 7.29.13."
    ],
    "links": [
     {
@@ -191,9 +191,7 @@
     "by": null
    },
    "added": "2026-11-18",
-   "notes": [
-    "Note: today's newest Babel (7.29.21) crashes every reply (Worklets); works with Babel pinned to 7.29.13."
-   ],
+   "notes": [],
    "links": [
     {
      "text": null,
@@ -282,9 +280,7 @@
     "by": null
    },
    "added": "2026-11-18",
-   "notes": [
-    "Note: today's newest Babel (7.29.21) crashes every reply (Worklets); works with Babel pinned to 7.29.13."
-   ],
+   "notes": [],
    "links": [
     {
      "text": null,
@@ -336,9 +332,7 @@
     "by": null
    },
    "added": "2026-11-18",
-   "notes": [
-    "Note: today's newest Babel (7.29.21) crashes every reply (Worklets); works with Babel pinned to 7.29.13."
-   ],
+   "notes": [],
    "links": [
     {
      "text": null,
@@ -368,9 +362,7 @@
     "by": null
    },
    "added": "2026-11-18",
-   "notes": [
-    "Note: today's newest Babel (7.29.21) crashes every reply (Worklets); works with Babel pinned to 7.29.13."
-   ],
+   "notes": [],
    "links": [
     {
      "text": null,
@@ -520,9 +512,7 @@
     "by": null
    },
    "added": "2026-11-18",
-   "notes": [
-    "Note: today's newest Babel (7.29.21) crashes every reply (Worklets); works with Babel pinned to 7.29.13."
-   ],
+   "notes": [],
    "links": [
     {
      "text": null,
@@ -604,8 +594,7 @@
    },
    "added": "2026-11-18",
    "notes": [
-    "Note: the page shows only a LangGraph agent; the card works with an Antigravity agent.",
-    "Note: today's newest Babel (7.29.21) crashes every reply (Worklets); works with Babel pinned to 7.29.13."
+    "Note: the page shows only a LangGraph agent; the card works with an Antigravity agent."
    ],
    "links": [
     {
